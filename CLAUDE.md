@@ -35,6 +35,8 @@ Responda sempre em português.
 
 ## Tipografia (vale para os três perfis)
 - Luiza: fonte principal Playfair Display, com a família inteira, do regular ao black e do itálico ao negrito. Fonte secundária Inter, também com a família inteira.
+- Números sempre alinhados (lining): todos da mesma altura. Os números antigos da Playfair, que sobem e descem (3 e 9 abaixo da linha, 8 acima), são proibidos. Usar o arquivo `PlayfairDisplay-Lining-VF.ttf`, que já vem com os números alinhados.
+- Texto que aparece escrito num objeto (caderno, post-it, quadro) tem que parecer escrito de verdade: letra manuscrita em tinta, seguindo a inclinação e as linhas do papel, uma linha de texto por pauta.
 - Brincar com a família da fonte: itálico no meio do título, negrito em uma palavra, mistura de pesos. Isso vale para Kifer, Luiza e Nick.
 
 ## Elementos fixos da Luiza (marca dela, sempre iguais)
@@ -82,7 +84,7 @@ Responda sempre em português.
 
 ## Estilos aprovados
 - Kifer: bege com linhas de caderno, terracota e marrom, título pesado com uma palavra em destaque.
-- Luiza, estilo B (diário): creme #f6efe4, cacau #3b2a22, rosa #b5574b, sálvia #7d8b6a. Títulos em serifa (Fraunces) e detalhes manuscritos.
+- Luiza, estilo B (diário): creme #f6efe4, cacau #3b2a22, rosa #b5574b, sálvia #7d8b6a. Títulos em Playfair Display e texto em Inter, com detalhes manuscritos.
 - Nick, estilo A: escuro com laranja #ff5a1f e títulos condensados. Está em revisão porque ele quer testar outras paletas, fontes e estéticas.
 
 ## Repositório
