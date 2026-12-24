@@ -27,6 +27,7 @@ Responda sempre em português.
 
 ## Capas
 - Toda capa tem cara de capa de revista: chamativa, criativa, com uma imagem principal forte.
+- Na Luiza, toda capa leva a marca d'água @souluizakifer.
 - Não repetir a mesma receita de capa. Pode repetir só a cada 10 ou 15 posts.
 - Variar de verdade a composição: posição do título, tamanho da figura, cena completa ou objeto.
 - Não fugir das referências aprovadas. Variar dentro do clima delas, não trocar de estética.
