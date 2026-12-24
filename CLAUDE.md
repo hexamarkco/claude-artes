@@ -49,6 +49,8 @@ Responda sempre em português.
 - Kifer: educativo e sem confronto com as operadoras ("sou corretora, não sou advogada"). Não citar Tinder. Nunca usar "portabilidade".
 - Luiza e Nick: pegada de autoridade, sem tentar vender plano em todo post.
   - Luiza: também é influencer. Rotina de mãe de três, casa, diário de obra, recebidos.
+  - Rotina real da Luiza: não toma café. Bebe achocolatado com caramelo de cápsula. Manhã com café da manhã e clientes. Ao meio-dia arruma as crianças e dá almoço, porque elas estudam à tarde. Das 13h às 17h trabalha focada. Às 17h busca na escola e segue até 18h ou 19h. Das 19h às 22h janta e tempo com os filhos, que dormem por volta das 22h ou 23h.
+  - Filhos: Laura, Zoe e Oliver. O Oliver começa na escolinha em 2027. Não citar os nomes nas artes sem confirmar.
   - Nick: programador e IA. Criou o CRM e a extensão da Kifer, que podem virar um SaaS para corretores sem precisar da API do WhatsApp. Também mostra a rotina de pai em home office.
 - Números da Kifer para usar: +545 vidas, +165 contratos, +3.500 contatos.
 
