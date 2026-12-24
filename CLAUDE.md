@@ -23,7 +23,8 @@ Responda sempre em português.
   - tipografia limpa com hierarquia forte
   - fundos que alternam de cor entre os slides
   - componentes de informação: cards com ícone, checklist, tabela, passo a passo, números grandes, etiquetas
-- Gerar o slide inteiro como uma imagem única, já com o texto, funciona bem para a Luiza. Use o tamanho 1088x1360 e reduza para 1080x1350. Sempre conferir a ortografia.
+- A IA gera só a imagem, sem nenhum texto, deixando espaço livre para a tipografia. Tamanho 1088x1360, reduzido para 1080x1350.
+- Todo texto é diagramado depois com as fontes reais da marca (Playfair Display e Inter na Luiza), nunca desenhado pela IA. Sempre conferir a ortografia.
 
 ## Capas
 - Toda capa tem cara de capa de revista: chamativa, criativa, com uma imagem principal forte.
