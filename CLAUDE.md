@@ -1,0 +1,66 @@
+# Preferências de arte e conteúdo: Kifer Saúde, Luiza e Nick
+
+Valem para os três perfis: @kifer.saude, @souluizakifer e @sounickmartins.
+Responda sempre em português.
+
+## Fluxo de aprovação
+- Mostrar a prévia de cada arte e a legenda antes de agendar. Só agendar com "aprovado".
+- Produzir arte a arte, ou em lotes de 5 quando for pedido, e esperar os ajustes.
+- O agendamento é feito pelo CRM da Kifer Saúde, como rascunho seguido de envio para aprovação. O Metricool não é mais usado.
+- Antes de propor um tema, conferir a agenda no CRM para não repetir assunto.
+
+## Nível de qualidade (o mais importante)
+- A referência de qualidade são as artes da Kifer Saúde em `dez/` e `fev/`. Luiza e Nick precisam ter o mesmo nível.
+- Tem que parecer feito por um designer profissional, nunca por alguém montando no Canva.
+- Erros que deixaram as artes com cara de amadoras:
+  - objetos recortados colados num fundo chapado
+  - todos os slides no mesmo molde
+  - parágrafo pequeno com muito espaço vazio
+  - muitos objetos pequenos espalhados
+  - texto solto sem hierarquia
+- O que funciona:
+  - cenas completas, com luz, fumaça e profundidade integradas
+  - tipografia limpa com hierarquia forte
+  - fundos que alternam de cor entre os slides
+  - componentes de informação: cards com ícone, checklist, tabela, passo a passo, números grandes, etiquetas
+- Gerar o slide inteiro como uma imagem única, já com o texto, funciona bem para a Luiza. Use o tamanho 1088x1360 e reduza para 1080x1350. Sempre conferir a ortografia.
+
+## Capas
+- Toda capa tem cara de capa de revista: chamativa, criativa, com uma imagem principal forte.
+- Não repetir a mesma receita de capa. Pode repetir só a cada 10 ou 15 posts.
+- Variar de verdade a composição: posição do título, tamanho da figura, cena completa ou objeto.
+- Não fugir das referências aprovadas. Variar dentro do clima delas, não trocar de estética.
+
+## Slides
+- Os slides precisam ser contínuos e conectados: um elemento atravessa a divisa entre os slides, não só na capa.
+- Objetos grandes, com presença, ligados ao assunto do slide. Nada minúsculo no canto.
+- No máximo 1 ou 2 objetos por slide. Nada de chuva de elementos.
+- Evitar sempre o mesmo retângulo branco com texto dentro. Variar os layouts.
+- Nada de efeito escorrendo ou derretendo no topo.
+- Só texto fica enjoativo: cada slide precisa de imagem ou de um componente visual.
+
+## Pessoas
+- Nunca gerar o rosto da Luiza do zero. Usar só fotos reais dela, ou editar fotos reais.
+- Nick: usar fotos reais editadas. Nunca deixar ele sorrindo, porque não há referência dele sorrindo. Cabelo baixinho com fade lateral.
+- Pessoas geradas por IA são sempre genéricas. No perfil da Luiza, evitar criança gerada de frente, porque pode parecer filho dela.
+
+## Tom
+- Kifer: educativo e sem confronto com as operadoras ("sou corretora, não sou advogada"). Não citar Tinder. Nunca usar "portabilidade".
+- Luiza e Nick: pegada de autoridade, sem tentar vender plano em todo post.
+  - Luiza: também é influencer. Rotina de mãe de três, casa, diário de obra, recebidos.
+  - Nick: programador e IA. Criou o CRM e a extensão da Kifer, que podem virar um SaaS para corretores sem precisar da API do WhatsApp. Também mostra a rotina de pai em home office.
+- Números da Kifer para usar: +545 vidas, +165 contratos, +3.500 contatos.
+
+## Legenda
+- Sem travessão e sem dois-pontos. Escrever "para", nunca "pra". Usar a voz "a gente".
+- Estrutura: gancho, 2 a 4 parágrafos curtos, "Chama a Kifer no WhatsApp pelo link da bio" e 3 a 5 hashtags.
+- Conferir fatos de saúde e regras da ANS nas fontes oficiais antes de escrever.
+
+## Estilos aprovados
+- Kifer: bege com linhas de caderno, terracota e marrom, título pesado com uma palavra em destaque.
+- Luiza, estilo B (diário): creme #f6efe4, cacau #3b2a22, rosa #b5574b, sálvia #7d8b6a. Títulos em serifa (Fraunces) e detalhes manuscritos.
+- Nick, estilo A: escuro com laranja #ff5a1f e títulos condensados. Está em revisão porque ele quer testar outras paletas, fontes e estéticas.
+
+## Repositórios
+- kifer-artes guarda as artes da Kifer, organizadas por mês (`dez/`, `jan/`, `fev/`).
+- nick-artes e luiza-artes vão guardar as artes de cada perfil, para virarem referência própria. Precisam ser públicos para o CRM conseguir puxar as imagens.
