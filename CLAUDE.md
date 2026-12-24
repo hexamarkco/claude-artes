@@ -32,6 +32,22 @@ Responda sempre em português.
 - Variar de verdade a composição: posição do título, tamanho da figura, cena completa ou objeto.
 - Não fugir das referências aprovadas. Variar dentro do clima delas, não trocar de estética.
 
+## Tipografia (vale para os três perfis)
+- Luiza: fonte principal Playfair Display, com a família inteira, do regular ao black e do itálico ao negrito. Fonte secundária Inter, também com a família inteira.
+- Brincar com a família da fonte: itálico no meio do título, negrito em uma palavra, mistura de pesos. Isso vale para Kifer, Luiza e Nick.
+
+## Elementos fixos da Luiza (marca dela, sempre iguais)
+- Marca d'água @souluizakifer: Inter SemiBold, 28 px, espaçamento de 1,5 px, a 64 px das bordas. Creme em fundo escuro, cacau em fundo claro. Fica na capa e no slide final. A posição pode variar, mas a fonte e o tamanho nunca mudam.
+- Número de página: Inter SemiBold, 24 px, no formato 02/06, no canto inferior direito, a 64 px das bordas.
+- A IA não desenha a marca d'água nem o número de página. Os dois são aplicados depois pelo script `lumarca.py`, para ficarem sempre iguais.
+- Slide final padrão em todo post (CTA): "Antes de ir", "Gostou? Então não perde.", com Salva, Comenta e Manda, a fita de marcador terracota e a faixa cacau "Me segue para mais bastidores de mãe e de corretora". Só a frase do Comenta muda conforme o post. Gerado pelo script `lucta.py`.
+
+## Composição
+- Gostar de um post não é motivo para copiar. Cada post explora uma ideia nova, bem trabalhada, mas todos precisam parecer do mesmo feed: mesma paleta, mesmas fontes, mesmos elementos fixos.
+- Deixar livres os cantos de baixo (uns 140 px) para a marca d'água e o número de página.
+- Carrossel conectado: gerar os slides 1 a 3 numa imagem panorâmica de 3264x1360 e estender a partir do slide 3 para criar o 4 e o 5. Os objetos atravessam as divisas, e o texto nunca.
+- Exemplo aprovado: "Mãe de três e corretora" (07/01). Capa com cena completa, transições fortes e a luminária da mesa atravessando os slides 4 e 5.
+
 ## Slides
 - Os slides precisam ser contínuos e conectados: um elemento atravessa a divisa entre os slides, não só na capa.
 - Objetos grandes, com presença, ligados ao assunto do slide. Nada minúsculo no canto.
