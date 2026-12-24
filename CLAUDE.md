@@ -10,7 +10,7 @@ Responda sempre em português.
 - Antes de propor um tema, conferir a agenda no CRM para não repetir assunto.
 
 ## Nível de qualidade (o mais importante)
-- A referência de qualidade são as artes da Kifer Saúde em `dez/` e `fev/`. Luiza e Nick precisam ter o mesmo nível.
+- A referência de qualidade são as artes da Kifer Saúde em `kifer-saude/dez/` e `kifer-saude/fev/`. Luiza e Nick precisam ter o mesmo nível.
 - Tem que parecer feito por um designer profissional, nunca por alguém montando no Canva.
 - Erros que deixaram as artes com cara de amadoras:
   - objetos recortados colados num fundo chapado
@@ -61,6 +61,9 @@ Responda sempre em português.
 - Luiza, estilo B (diário): creme #f6efe4, cacau #3b2a22, rosa #b5574b, sálvia #7d8b6a. Títulos em serifa (Fraunces) e detalhes manuscritos.
 - Nick, estilo A: escuro com laranja #ff5a1f e títulos condensados. Está em revisão porque ele quer testar outras paletas, fontes e estéticas.
 
-## Repositórios
-- kifer-artes guarda as artes da Kifer, organizadas por mês (`dez/`, `jan/`, `fev/`).
-- nick-artes e luiza-artes vão guardar as artes de cada perfil, para virarem referência própria. Precisam ser públicos para o CRM conseguir puxar as imagens.
+## Repositório
+- Tudo fica no repositório claude-artes, que antes se chamava kifer-artes. Ele precisa ser público para o CRM conseguir puxar as imagens.
+- `kifer-saude/`: artes da Kifer, organizadas por mês (`dez/`, `jan/`, `fev/`) e `destaques/`.
+- `luiza-kifer/`: artes da Luiza, organizadas por mês.
+- `nick-martins/`: artes do Nick, organizadas por mês. As fotos de referência ficam em `ref/`.
+- Só artes aprovadas entram no repositório. Com o tempo, elas viram a referência própria de cada perfil.
