@@ -44,6 +44,7 @@ Responda sempre em português.
 - Slide final padrão em todo post (CTA): "Antes de ir", "Gostou? Então não perde.", com Salva, Comenta e Manda, a fita de marcador terracota e a faixa cacau "Me segue para mais bastidores de mãe e de corretora". Só a frase do Comenta muda conforme o post. Gerado pelo script `lucta.py`.
 
 ## Composição
+- Processo, igual ao da Kifer: texto, slide final e componentes montados em HTML com as fontes reais e convertidos em imagem pelo `carrossel_render.py`. Na Luiza, o fundo é a cena gerada pela IA, sem texto, cobrindo os slides. A marca d'água e os números de página entram por último, com o `lumarca.py`.
 - Gostar de um post não é motivo para copiar. Cada post explora uma ideia nova, bem trabalhada, mas todos precisam parecer do mesmo feed: mesma paleta, mesmas fontes, mesmos elementos fixos.
 - Deixar livres os cantos de baixo (uns 140 px) para a marca d'água e o número de página.
 - Carrossel conectado: gerar os slides 1 a 3 numa imagem panorâmica de 3264x1360 e estender a partir do slide 3 para criar o 4 e o 5. Os objetos atravessam as divisas, e o texto nunca.
