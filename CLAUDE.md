@@ -46,6 +46,9 @@ Responda sempre em português.
 ## Composição
 - Processo, igual ao da Kifer: texto, slide final e componentes montados em HTML com as fontes reais e convertidos em imagem pelo `carrossel_render.py`. Na Luiza, o fundo é a cena gerada pela IA, sem texto, cobrindo os slides. A marca d'água e os números de página entram por último, com o `lumarca.py`.
 - Gostar de um post não é motivo para copiar. Cada post explora uma ideia nova, bem trabalhada, mas todos precisam parecer do mesmo feed: mesma paleta, mesmas fontes, mesmos elementos fixos.
+- Alinhamento rigoroso: todo texto de um slide começa na mesma linha vertical da marca d'água e do número de página (margem de 64 px). Desalinhamento é erro.
+- Gerar o fundo já sem texto. Apagar texto depois e corrigir slide por slide estraga as divisas, porque o objeto muda de cor ou fica borrado de um lado.
+- Nas divisas: o objeto que atravessa é um só, com a mesma cor, textura e foco dos dois lados. Papel rasgado sempre completo, nunca virando corte reto. Foto em janela de papel rasgado não encosta na borda do slide.
 - Deixar livres os cantos de baixo (uns 140 px) para a marca d'água e o número de página.
 - Carrossel conectado: gerar os slides 1 a 3 numa imagem panorâmica de 3264x1360 e estender a partir do slide 3 para criar o 4 e o 5. Os objetos atravessam as divisas, e o texto nunca.
 - Exemplo aprovado: "Mãe de três e corretora" (07/01). Capa com cena completa, transições fortes e a luminária da mesa atravessando os slides 4 e 5.
