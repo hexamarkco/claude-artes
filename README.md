@@ -1,2 +1,20 @@
 # kifer-artes
 
+Artes separadas por perfil do Instagram e, dentro de cada perfil, por ano e mês de publicação.
+
+```
+<perfil>/<ano-mês>/<tema>/01.jpg, 02.jpg...
+```
+
+Exemplo: `kifer.saude/2027-01/dengue/01.jpg`
+
+- `kifer.saude/`
+- `souluizakifer/`
+- `sounickmartins/`
+
+## Regras
+
+- A pasta fica no perfil que publica o post. Colaboração não gera cópia nos outros perfis.
+- O mês é o da publicação, não o da criação da arte.
+- O nome do tema não repete o mês (`dengue`, não `jan-dengue`).
+- Capas e stories fixos dos destaques ficam em `<perfil>/destaques/`, sem mês.
