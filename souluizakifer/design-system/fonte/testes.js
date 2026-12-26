@@ -67,20 +67,19 @@ const P={
  // Post único: o almoço mora em cima do teclado.
  'almocar-sentada':{mes:'2027-01',n:1,h:()=>img('sanduiche.jpg',0,-1130,1080,'transform:scaleY(-1)')+img('sanduiche.jpg',0,220,1080)+'<div class="ab topo"></div>'
   +lam(0,1,'META DE 2027',`<div class="h" style="font-size:158px;line-height:.96;margin-top:-20px">Almoçar<br><strong>sentada.</strong></div><p class="b" style="margin-top:24px">Se der, com a comida quente.</p>`)},
- // Bolsa vista de cima: o título está dentro dela e os objetos se espalham pela camurça.
+ // Bolsa vista de cima. Em cada lâmina um objeto gigante carrega o texto dentro dele, como na capa.
  'minha-bolsa':{mes:'2027-01',n:6,h:()=>{
-  const e=(x,y,a,b)=>`<div class="ab et" style="left:${x}px;top:${y}px"><b>${a}</b>${b?`<span>${b}</span>`:''}</div>`;
-  const t=(n,rot,h,b)=>lam(n,6,'',`<div class="rot">${rot}</div><div class="h">${h}</div><p class="b">${b}</p>`);
+  const t=(n,c,h)=>lam(n,6,'','')+`<div class="ab den ${c}" style="left:${n*W}px">${h}</div>`;
   return '<div class="bolsa">'+img('pan-camurca.jpg',0,0,3240,'filter:brightness(1.35)')+img('pan-camurca.jpg',3240,0,3240,'transform:scaleX(-1);filter:brightness(1.35)')
-  +obj('bolsa',-272,262,1624)+obj('item-carregador',1210,690,290,-8)+obj('item-caderno',1590,690,310,5)+obj('item-caneta',2120,640,68,-32)
-  +obj('item-lenco',2440,730,215,-6)+obj('item-carrinho-roda',2730,930,310,7)+obj('item-biscoito',2960,570,400,-8)
-  +obj('batom-grande',3400,735,1180,-11)+obj('pedra-grande',4640,700,950,6)
+  +obj('bolsa',-272,262,1624)+obj('g-caderno',1130,170,980)+obj('g-pacote',2285,165,930)
+  +obj('g-espelho',3285,190,990)+'<img class="ab couro" src="couro.jpg">'+obj('g-pedra',4275,250,1200,4)
+  +obj('g-caneta',1640,1190,780,-12)+obj('item-carrinho-roda',3070,1085,340,6)+obj('batom-grande',3700,1075,930,-9)
   +lam(0,6,'INVENTÁRIO','')+`<div class="ab boca"><div class="h">O que<br>tem na<br>minha<br><strong>bolsa</strong></div></div>`
-  +t(1,'DO TRABALHO','O kit reunião','Tudo aqui funciona, inclusive a caneta.')+e(1230,1200,'Carregador')+e(1590,1200,'Caderno')+e(1800,1200,'A caneta boa')
-  +t(2,'DOS FILHOS','O kit sobrevivência','Serve para fila, sala de espera e trajeto com mais de dez minutos.')+e(2470,1180,'Lenço')+e(2730,1180,'Carrinho','uma roda a menos')+e(2752,665,'Já aberto')
-  +t(3,'MEU','Um batom','Fica no fundo. Procurando bem, aparece.')+e(3336,1170,'Última vez visto:','antes da reunião')
-  +t(4,'DE NINGUÉM','A pedra','Ganhei de presente, com muita cerimônia. Não posso jogar fora.')+e(4416,1170,'Valor estimado:','inestimável')
-  +lam(5,6,'',`<div class="h xg">E na<br>sua?</div><p class="b m">Qual foi a coisa mais estranha que já saiu da sua bolsa?</p>${cta('Conta nos comentários','sem arrumar antes')}`)+'</div>'}}
+  +t(1,'cad',`<div class="rot">DO TRABALHO</div><div class="h">Um caderno<br>muito sério</div><ul>${[['Retorno da proposta',1],['Reunião às 10h',1],['Comprar cola bastão'],['Fantasia da escola: é amanhã']].map(([x,f])=>`<li${f?' class="f"':''}>${x}</li>`).join('')}</ul>`)
+  +t(2,'pac',`<div class="rot">DOS FILHOS</div><div class="h">Biscoito,<br>já aberto</div><div class="nut"><b>Informação nutricional</b><small>Porção: 1 trajeto até a escola</small>${[['Silêncio no carro','4 min'],['Farelo no banco','100%'],['Volta para a bolsa','metade']].map(([x,y])=>`<p><span>${x}</span><span>${y}</span></p>`).join('')}</div>`)
+  +t(3,'esp',`<div class="rot">MEU</div><div class="h">Cadê o<br>meu batom?</div><p>Fica no fundo. Procurando<br>bem, aparece.</p>`)
+  +t(4,'ped',`<div class="rot">DE NINGUÉM</div><div class="h">A pedra</div><p>Ganhei de presente, com muita<br>cerimônia. Não posso jogar fora.</p>`)
+  +lam(5,6,'',`<div class="h xg">E na sua?</div><p class="b m">Qual foi a coisa mais estranha que já saiu da sua bolsa?</p>${cta('Conta nos comentários','sem arrumar antes')}`,'cr')+'</div>'}}
 };
 const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Display';font-style:italic;font-weight:400;letter-spacing:-.03em;line-height:1.02;font-variant-numeric:lining-nums}p{margin:0}.h b{font-weight:900;font-style:normal}.h strong{font-weight:900}.num{font-size:1.7em;line-height:.8;letter-spacing:-.05em}
 .fx .ob{position:absolute;filter:drop-shadow(0 16px 20px rgba(0,0,0,.45)) brightness(.95)}
@@ -118,8 +117,13 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
 .cordao{position:absolute;left:535px;top:0;width:10px;height:260px;border-radius:5px;background:linear-gradient(90deg,#8a642c,#e0bd7d,#7d5820);z-index:2;box-shadow:6px 8px 10px rgba(0,0,0,.3)}
 .aro{left:196px;top:300px;width:680px;text-align:center;color:#17301F}.aro .h{font-size:186px;line-height:.92}.aro p{font-size:38px;line-height:1.35;margin-top:30px}
 .topo{left:0;top:0;width:1080px;height:760px;background:linear-gradient(rgba(10,30,21,.75),transparent)}
-.bolsa .rot{color:#E2C182}.bolsa .sl .h{margin-top:18px}.boca{left:290px;top:575px;width:500px;text-align:center}.boca .h{font-size:158px;line-height:.98}
-.et{background:linear-gradient(160deg,#FBF1DC,#EFDFC0);color:#17301F;padding:14px 26px;border-radius:8px;box-shadow:0 12px 26px rgba(0,0,0,.45);font-size:30px;line-height:1.35;white-space:nowrap}.et b{display:block}
+.couro{left:5320px;top:-60px;width:1240px;border-radius:70px 0 0 70px;filter:brightness(.82) drop-shadow(-18px 10px 26px rgba(0,0,0,.6))}.cr .top,.cr .at{color:#FBF1DC}
+.den{width:1080px;top:0}.den .rot,.den .h,.den>p,.den ul,.nut{position:relative}.den>p{font-size:38px;line-height:1.4}
+.cad{padding:262px 0 0 150px;color:#17301F}.cad .h{font-size:138px;margin-top:20px}.cad ul{list-style:none;margin:44px 0 0;padding:0;width:760px;font-size:42px;line-height:1.2}.cad li{padding:24px 0;border-bottom:2px solid #D5C196}.cad .f{text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:#8A5F1C;color:#6B5A36}
+.pac{padding:350px 0 0 205px;color:#17301F}.pac .rot{color:#5E4306}.pac .h{font-size:146px;margin-top:16px}.nut{width:620px;margin-top:44px;border:5px solid #17301F;padding:22px 28px 10px;font-size:34px;line-height:1.3}.nut b{display:block;font-size:42px}.nut small{display:block;font-size:28px;padding-bottom:14px;border-bottom:12px solid #17301F}.nut p{display:flex;justify-content:space-between;font-weight:600;padding:13px 0;border-top:2px solid #17301F}.nut small+p{border:0}
+.esp{padding-top:400px;text-align:center;color:#5A2A22}.esp .rot{color:#7A4A30}.esp .h{font-size:158px;line-height:.98;color:#A5101E;margin:22px 0 34px;transform:rotate(-4deg)}
+.ped{padding-top:440px;text-align:center;color:#2A2620;text-shadow:0 2px 1px rgba(255,255,255,.45)}.ped .rot{color:#40382C}.ped .h{font-size:220px;margin:8px 0 34px}.ped>p{font-weight:600}
+.boca{left:290px;top:575px;width:500px;text-align:center}.boca .h{font-size:158px;line-height:.98}
 .tag{left:328px;top:478px;width:388px;text-align:center;color:#1D3B2E}.tag hr{border:0;border-top:3px solid #C9A25C;width:120px;margin:44px auto}.at{font-family:Poppins;font-weight:600;letter-spacing:0;color:#E2C182}.top .at{font-size:27px}.pe-at{top:1240px;width:1080px;text-align:center;font-size:27px}.dia .at{color:inherit}`;
 (async()=>{
  const b=await chromium.launch(process.env.HTTPS_PROXY?{proxy:{server:process.env.HTTPS_PROXY}}:{});
@@ -130,10 +134,10 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
   const erros=await p.evaluate(async([fs,H])=>{await Promise.all([...document.fonts].map(f=>f.load().catch(()=>0)));await document.fonts.ready;
    const er=[...fs.filter(f=>![...document.fonts].some(x=>x.family.replace(/"/g,'')==f&&x.status=='loaded')),...[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src)];
    // mede cada texto pela tinta: margem de 90, pé de 60 e nada de objeto por cima de texto solto
-   const obs=[...document.querySelectorAll('.ob:not([src*="body-liso"],[src*="argola"],[src*="/bolsa.png"])')].map(o=>[o.src.split('/').pop(),o.getBoundingClientRect()]);
+   const obs=[...document.querySelectorAll('.ob:not([src*="body-liso"],[src*="argola"])')].map(o=>[o.src.split('/').pop(),o.getBoundingClientRect()]);
    const w=document.createTreeWalker(document.querySelector('.fx'),4);let t;while(t=w.nextNode()){if(!t.data.trim()||t.parentElement.closest('svg'))continue;const r=document.createRange();r.selectNodeContents(t);
     for(const q of r.getClientRects()){const i=Math.floor((q.left+q.right)/2/1080);if(q.left<i*1080+84||q.right>(i+1)*1080-88||q.bottom>H-60)er.push('margem: '+t.data);
-     if(!t.parentElement.closest('.papel,.cta,.et'))obs.forEach(([f,o])=>{if(q.left<o.right-20&&q.right>o.left+20&&q.top<o.bottom-20&&q.bottom>o.top+20)er.push(f+' x '+t.data)})}}
+     if(!t.parentElement.closest('.papel,.cta'))obs.forEach(([f,o])=>{if(!(f.startsWith('g-')&&f!='g-caneta.png')&&f!='bolsa.png'&&q.left<o.right-20&&q.right>o.left+20&&q.top<o.bottom-20&&q.bottom>o.top+20)er.push(f+' x '+t.data)})}}
    document.querySelectorAll('.fx,.fx *').forEach(e=>{const f=getComputedStyle(e).fontFamily.replace(/"/g,'');if(!fs.includes(f))er.push('fonte: '+f)});return [...new Set(er)]},[FONTES,H]);
   if(erros.length)console.log(k,'ATENÇÃO',erros);
   const dir=a.mes?path.join(__dirname,'../..',a.mes,k):path.join(__dirname,'..','testes-assinatura',k);fs.mkdirSync(dir,{recursive:true});
