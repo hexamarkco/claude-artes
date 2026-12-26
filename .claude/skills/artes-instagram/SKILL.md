@@ -52,8 +52,12 @@ O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatr
 
 - **Fixo (a marca):** verde garrafa, dourado, creme e marrom escuro; só **Playfair Display + Poppins**; marca d'água **@souluizakifer**; foto quente de cinema com grão.
 - **A Luiza não tem logo.** A marca d'água é o @souluizakifer em Poppins, pequeno, em toda lâmina, post e story. Não use "Luiza Kifer" como assinatura nem monograma "L".
-- **Tipografia:** o Nick pediu para "usar e abusar" dos itálicos e das espessuras das duas fontes. Todo título mistura pelo menos duas vozes: Playfair itálico fino, Playfair reto black, Playfair itálico black ou Poppins light. No texto, Poppins com negrito no que importa e itálico no comentário. Não use Montserrat, Pinyon Script nem outra manuscrita.
-- O peso segue o sentido: a palavra pesada é a que a pessoa precisa lembrar. Varie a combinação entre os posts.
+- **Tipografia: variação só quando faz sentido.** O Nick pediu para "usar e abusar" de itálicos e espessuras; quando toda linha ganhou uma variação, ele disse "abusou demais, faça quando fizer sentido". Então:
+  - Título em Playfair itálico regular. Texto em Poppins regular.
+  - No máximo **um** destaque por lâmina, na palavra que carrega o post (o `18h`, o `30`, o `mãe`). Muitas lâminas ficam sem nenhum.
+  - Negrito no texto só para a informação decisiva ("sem cumprir carência") ou a ação ("Salva este post"). Rótulo e item de lista podem ser negrito.
+  - Trocar de fonte dentro do conteúdo só com motivo, como duas pessoas conversando.
+  - Não use Montserrat, Pinyon Script nem outra manuscrita.
 - **Livre (muda a cada post):** todo o resto. A fórmula "linha pequena + palavra gigante + placa verde + sala escura + L ao fundo" já cansou; não use como padrão.
 - Cena de carrossel: gere foto panorâmica (21:9) pensada para a ideia, com espaço vazio para o texto.
 - Gerador: `souluizakifer/design-system/fonte/testes.js`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. Servem de régua de criatividade, não de molde.
