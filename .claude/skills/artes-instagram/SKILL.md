@@ -42,6 +42,7 @@ Antes de desenhar, responda para cada post:
 - **O fundo também varia:** cor, textura, lugar e luz. Duas capas seguidas com o mesmo fundo verde já são repetição. Na Luiza, alterne verde, dourado, creme e marrom.
 - **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia.
 - **O fundo faz parte da ideia.** O Nick detestou a boia em cima de mesa de madeira e pediu areia de praia. Escolha o lugar onde os objetos fariam sentido de verdade. Tampo de madeira genérico, não. O cenário pode evoluir entre os slides, como o mar que chega no último.
+- **Texto direto no fundo tem que ornar com ele.** Verde chapado em cima da areia pareceu colado. Tire a cor do texto do próprio cenário (areia molhada na areia) e, quando fizer sentido, dê o efeito do material, como o filtro `riscado` do gerador. Efeito leve, sem deformar a Playfair.
 - **As lâminas de dentro seguem a capa.** O Nick gostou da capa da bolsa (título dentro do objeto gigante) e achou "todo o resto ruim": título solto em cima e objetos pequenos com etiqueta embaixo, tipo catálogo. O que substituiu: um objeto gigante por lâmina, com o texto morando nele do jeito que aquele objeto pede (título no furo da boia, combinado na tampa da lancheira, recado em cada bandeira).
 - Asset dourado some em fundo dourado; confira o contraste.
 

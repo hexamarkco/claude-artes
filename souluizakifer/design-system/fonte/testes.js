@@ -70,7 +70,7 @@ const P={
  // Praia vista de cima, e o mar chega no último slide. Um objeto de piscina ou praia por lâmina, com o texto dentro.
  'ferias-escolares':{mes:'2027-01',n:5,h:()=>{
   const t=(n,c,h)=>lam(n,5,'','')+`<div class="ab den ${c}" style="left:${n*W}px">${h}</div>`;
-  return '<div class="ferias">'+img('praia.jpg',0,0,5400)
+  return '<svg width="0" height="0" style="position:absolute"><filter id="riscado" x="-5%" y="-10%" width="110%" height="125%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius=".7" result="g"/><feTurbulence type="fractalNoise" baseFrequency=".35" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="g" in2="n" scale="3.5" result="f"/><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .16  0 0 0 0 .05  .7 .7 0 0 -.3"/><feComposite in2="f" operator="in" result="grao"/><feFlood flood-color="#7E4D1B" flood-opacity=".86"/><feComposite in2="f" operator="in" result="fundo"/><feOffset in="f" dx="3" dy="4"/><feGaussianBlur stdDeviation="2.5" result="o"/><feFlood flood-color="#3A1F08" flood-opacity=".8"/><feComposite in2="o" operator="out"/><feComposite in2="f" operator="in" result="dentro"/><feOffset in="f" dx="2" dy="3"/><feGaussianBlur stdDeviation="1.6" result="p"/><feFlood flood-color="#FFF3D2" flood-opacity=".85"/><feComposite in2="p" operator="in" result="borda"/><feMerge><feMergeNode in="borda"/><feMergeNode in="fundo"/><feMergeNode in="grao"/><feMergeNode in="dentro"/></feMerge></filter></svg><div class="ferias">'+img('praia.jpg',0,0,5400)
   +obj('g-boia',-50,185,1240)
   +obj('g-lancheira',1255,175,810)+obj('pc-bola',1985,1000,360)
   +obj('g-vermelha',2235,205,1060)+obj('g-verde',2235,745,1060)
@@ -118,7 +118,7 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
 .aro{left:196px;top:300px;width:680px;text-align:center;color:#17301F}.aro .h{font-size:186px;line-height:.92}.aro p{font-size:38px;line-height:1.35;margin-top:30px}
 .topo{left:0;top:0;width:1080px;height:760px;background:linear-gradient(rgba(10,30,21,.75),transparent)}
 .den{width:1080px;top:0}.den .rot,.den .h,.den>p,.den ul,.nut{position:relative}.den>p{font-size:38px;line-height:1.4}.den .rot{font-size:28px}
-.ferias .top,.ferias .at,.ferias .h{color:#17301F}.ferias .b,.ferias .den>p{color:#17301F}
+.ferias .h{color:#17301F}.ferias .top,.ferias .at{color:#4A2A0C}.furo .h,.ferias .cr .h{filter:url(#riscado)}.ferias .furo p,.ferias .cr .m{color:#4A2A0C;font-weight:600}.ferias .b,.ferias .den>p{color:#17301F}
 .furo{left:180px;top:462px;width:780px;text-align:center;color:#17301F}.furo .h{font-size:150px;line-height:1.1}.furo p{font-size:36px;line-height:1.4;margin-top:26px}
 .lan{padding:415px 0 0 285px}.lan .rot{color:#5E4306}.lan .h{font-size:138px;margin:18px 0 30px}.lan>p{width:590px}
 .ban .v{position:absolute;left:180px;top:285px;width:800px}.ban .v+.v{top:852px}.ferias .ban .h{color:#FBF1DC;font-size:120px;line-height:1}.ban .rot{color:#FFE9C4;margin-bottom:16px}.ban p{color:#FBF1DC;font-size:38px;margin-top:20px}
