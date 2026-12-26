@@ -18,8 +18,18 @@ Quando o Nick corrigir uma arte ou disser uma preferência nova, acrescente aqui
 | Perfil | Quem é |
 |---|---|
 | `kifer.saude` | Kifer Saúde, planos de saúde. Siga o visual das artes que já estão na pasta |
-| `souluizakifer` | Luiza: mulher empreendedora, mãe, sócia da Kifer Saúde. Estilos em `souluizakifer/design-system/` |
+| `souluizakifer` | Luiza: mulher empreendedora, mãe, sócia da Kifer Saúde. **Estilo escolhido: Assinatura, paleta Ouro e verde** (veja abaixo) |
 | `sounickmartins` | Nick. Ainda sem design system |
+
+## Estilo da Luiza: Assinatura, Ouro e verde
+
+O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatro sem pedido.
+
+- Cena escura e quente que atravessa vários slides: gere foto panorâmica (21:9), com o terço de cima vazio para o título.
+- "L" caligráfico dourado na capa e "Kifer" em caligrafia, bem apagado, cruzando o meio do carrossel.
+- Linha curta em Montserrat caixa alta + uma palavra enorme em Playfair Display itálico + placa verde com uma frase curta.
+- Créditos pequenos nos cantos de cima. Objetos com fundo transparente em cima dos cortes.
+- Gerador e exemplos: `souluizakifer/design-system/fonte/testes.js` (avisa quando texto encosta em objeto ou sai da margem) e `souluizakifer/design-system/testes-assinatura/`.
 
 ## Gosto visual (referências que o Nick mandou para a Luiza)
 
@@ -41,7 +51,7 @@ Quando o Nick corrigir uma arte ou disser uma preferência nova, acrescente aqui
 ## Texto
 
 - Não invente fato, número ou história. Texto de exemplo vai marcado como exemplo.
-- **A confirmar:** o Nick falou em quatro filhos, e um post dele no CRM fala em três. Pergunte antes de publicar.
+- **A confirmar:** o Nick falou em quatro filhos, e um post dele no CRM fala em três. Pergunte antes de publicar; até lá, não cite o número.
 
 ## Arquivos
 

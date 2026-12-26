@@ -12,6 +12,20 @@ Estudo para escolher a identidade do `@souluizakifer`, feito a partir de cinco r
 | `4-assinatura` | Nome em caligrafia atravessando o carrossel | Playfair Display + Pinyon Script + Montserrat | Só na capa |
 | `5-movimento` | Cena borrada, como quem está correndo | Inter Tight + Mr Dafoe | Só na capa |
 
+## Escolhido: Assinatura, Ouro e verde
+
+Testes do estilo, em `testes-assinatura/`, todos sem foto da Luiza e com texto de exemplo:
+
+| Pasta | Formato | Assunto |
+|---|---|---|
+| `trabalho-em-casal` | carrossel, 5 lâminas | trabalhar com o marido |
+| `bebe-no-plano` | carrossel, 5 lâminas | incluir o recém-nascido no plano |
+| `culpa` | carrossel, 5 lâminas | culpa de mãe |
+| `post-descanso` | post único | descanso |
+| `story-cafe` | story 1080 x 1920 | enquete, com espaço livre para a figurinha |
+
+Para gerar: `node fonte/testes.js` ou `node fonte/testes.js culpa`.
+
 ## Continuidade
 
 Cada carrossel é uma faixa de 6480 x 1350 cortada em seis. As fotos se dissolvem uma na outra, e os objetos ficam em cima dos cortes. Texto de leitura não cruza corte.

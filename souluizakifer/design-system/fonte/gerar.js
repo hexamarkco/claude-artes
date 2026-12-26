@@ -1,10 +1,7 @@
 // node gerar.js [estilo] -> ../<n>-<estilo>/<paleta>/01..06.jpg (faixa contínua cortada em 6)
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const {E}=require('./estilos.js'),T=require('./tokens.json');
-const fam=['Inter+Tight:wght@400;500;700','Monsieur+La+Doulaise','Instrument+Sans:ital,wght@0,400;0,700;1,400;1,700','Playfair+Display:ital,wght@1,400;1,700','Instrument+Serif:ital@0;1','Figtree:wght@400;700','Pinyon+Script','Montserrat:wght@400;700','Mr+Dafoe'].map(f=>'family='+f).join('&');
-const base=`*{box-sizing:border-box;margin:0}.fx{position:relative;width:6480px;height:1350px;overflow:hidden;color:var(--txt);background:var(--bg)}.ab{position:absolute}.fit{display:inline-block;white-space:nowrap}
-.ft{position:absolute;top:0;height:1350px;overflow:hidden}.ft img{position:absolute;left:0}.tom{position:absolute;inset:0;background:var(--tom);mix-blend-mode:color;opacity:var(--f)}.rec{filter:brightness(.93) contrast(1.04) saturate(.9)}.ob{display:block;position:relative;filter:brightness(.88) saturate(.92)}
-.sb{position:absolute;left:4%;right:4%;height:60px;background:radial-gradient(closest-side,rgba(0,0,0,.65),transparent)}.grao{position:absolute;inset:0;background:url(grao.png);opacity:.42;mix-blend-mode:overlay}`;
+const {fam,base}=require('./base.js');
 (async()=>{
  const b=await chromium.launch(process.env.HTTPS_PROXY?{proxy:{server:process.env.HTTPS_PROXY}}:{});
  const jobs=Object.keys(T).flatMap((k,i)=>process.argv[2]&&process.argv[2]!=k?[]:Object.entries(T[k].paletas).map(([pk,c])=>[i,k,pk,c]));
