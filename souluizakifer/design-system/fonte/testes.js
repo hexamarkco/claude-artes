@@ -35,7 +35,7 @@ const P={
   +cartao(1,'O PRAZO','<b class="num">30</b> dias','É o tempo para incluir o bebê como dependente <b>sem cumprir carência</b>.',`<div class="dias">${Array.from({length:30},(_,i)=>`<i class="${i==29?'u':''}">${i+1}</i>`).join('')}</div>`,'O prazo conta a partir do nascimento.')
   +cartao(2,'O QUE SEPARAR','Três documentos','Com eles na mão, o pedido anda mais rápido.',`<ol class="ls">${[['Certidão de nascimento','do bebê'],['CPF','do bebê'],['Carteirinha','do titular do plano']].map(([a,b],i)=>`<li><i>${i+1}</i><div><b>${a}</b><span>${b}</span></div></li>`).join('')}</ol>`,'A operadora pode pedir outros.')
   +cartao(3,'DEPOIS DO DIA 30','Perdeu o prazo?','Ainda dá para pedir a inclusão, mas muda a regra.','<div class="dois"><div><small>ATÉ 30 DIAS</small><b>Sem carência</b><span>usa o plano desde a inclusão</span></div><div class="v"><small>DEPOIS</small><b>Com carência</b><span>o bebê pode ter que esperar</span></div></div>','Guarde sempre o protocolo do pedido.')
-  +cartao(4,'ANTES DE CONTAR COM ISSO','Confira<br>o contrato','A isenção depende destes pontos.',`<ol class="ls">${[['Cobertura de parto','o plano precisa ter obstetrícia'],['Carência do titular','já cumprida por quem é o titular'],['Adoção','o prazo conta a partir dela']].map(([a,b])=>`<li><i>✓</i><div><b>${a}</b><span>${b}</span></div></li>`).join('')}</ol>`,'Base: Lei 9.656/98, art. 12.')
+  +cartao(4,'ANTES DE CONTAR COM ISSO','Confira<br>o contrato','A isenção depende destes pontos.',`<ol class="ls">${[['Cobertura de parto','o plano precisa ter obstetrícia'],['Carência do titular','já cumprida por quem é o titular'],['Adoção','o prazo conta a partir dela']].map(([a,b])=>`<li><i>✓</i><div><b>${a}</b><span>${b}</span></div></li>`).join('')}</ol>`,'Conforme a Lei 9.656/98, art. 12.')
   +lam(5,6,'',`<div class="fim"><div class="h g">Tem bebê<br>a caminho?</div><p class="b m"><b>Salva este post agora.</b> No dia do parto, ninguém lembra de prazo.</p>${cta('Me chama no direct','eu confiro o seu contrato com você')}</div>`)}},
  // A culpa é um contato: tela bloqueada, conversa e bloqueio.
  'culpa':{n:5,h:()=>{
@@ -63,7 +63,7 @@ const P={
   +et(2,'A DO ESCRITÓRIO','Aqui eu<br>sou sócia','Na Kifer Saúde, ajudo famílias a escolher o plano.',li([['Ouvir a família',1],['Comparar as opções',1],['Explicar sem enrolar',1]]))
   +et(3,'A DO CARRO','Aqui é o meu<br>meio do caminho','Entre a escola e o escritório, eu troco de turno.',`<div class="dois"><div class="v"><small>NA FRENTE</small><b>A bolsa</b><span>e o notebook</span></div><div class="v"><small>ATRÁS</small><b>Migalhas</b><span>e um pé de meia</span></div></div>`)
   +et(4,'A OUTRA','Esta ninguém<br>sabe de onde é','Toda casa tem uma. A minha também.',li([['Portão antigo'],['Cadeado que sumiu'],['Melhor guardar',1]]))
-  +lam(5,6,'',`<div class="h" style="font-size:166px">Pode entrar,<br>a casa é sua</div><p class="b m">Por aqui tem trabalho, filhos e a parte que não sai bonita na foto.</p>${cta('Me segue por aqui','e me conta: qual chave pesa mais?')}`)+'</div>'}},
+  +lam(5,6,'',`<div class="h" style="font-size:166px">Pode entrar,<br>a casa é sua</div><p class="b m">Por aqui tem trabalho, filhos e a parte que não sai bonita na foto.</p>${cta('Me segue por aqui','e me conta qual chave pesa mais')}`)+'</div>'}},
  // Post único: o almoço mora em cima do teclado.
  'almocar-sentada':{mes:'2027-01',n:1,h:()=>img('sanduiche.jpg',0,-1130,1080,'transform:scaleY(-1)')+img('sanduiche.jpg',0,220,1080)+'<div class="ab topo"></div>'
   +lam(0,1,'META DE 2027',`<div class="h" style="font-size:158px;line-height:.96;margin-top:-20px">Almoçar<br><strong>sentada.</strong></div><p class="b" style="margin-top:24px">Se der, com a comida quente.</p>`)},
@@ -72,12 +72,12 @@ const P={
   const t=(n,c,h)=>lam(n,6,'','')+`<div class="ab den ${c}" style="left:${n*W}px">${h}</div>`;
   return '<div class="bolsa">'+img('pan-camurca.jpg',0,0,3240,'filter:brightness(1.35)')+img('pan-camurca.jpg',3240,0,3240,'transform:scaleX(-1);filter:brightness(1.35)')
   +obj('bolsa',-272,262,1624)+obj('g-caderno',1130,170,980)+obj('g-pacote',2285,165,930)
-  +'<img class="ab couro" src="couro.jpg">'+obj('g-espelho',4390,190,940)+obj('g-pedra',3236,262,1160,4)
-  +obj('g-caneta',1640,1190,780,-12)+obj('item-carrinho-roda',3070,1085,340,6)+obj('batom-grande',4740,1070,930,-9)
+  +'<img class="ab couro" src="couro.jpg">'+obj('g-espelho',4390,190,940)+obj('g-van',3178,365,1215)
+  +obj('g-caneta',1640,1190,780,-12)+obj('batom-grande',4740,1070,930,-9)
   +lam(0,6,'INVENTÁRIO','')+`<div class="ab boca"><div class="h">A bolsa<br>é minha.<br>O que tem<br>dentro, <strong>não.</strong></div></div>`
-  +t(1,'cad',`<div class="rot">CADERNO</div><div class="h">Era para ser<br>do trabalho</div><ul>${[['Retorno da proposta',1],['Reunião às 10h',1],['Comprar cola bastão'],['Fantasia da escola: é amanhã']].map(([x,f])=>`<li${f?' class="f"':''}>${x}</li>`).join('')}</ul>`)
-  +t(2,'pac',`<div class="rot">DO MEU FILHO</div><div class="h">Mordeu e<br>me devolveu</div><div class="nut"><b>Informação nutricional</b><small>Porção: 1 trajeto até a escola</small>${[['Silêncio no carro','4 min'],['Farelo no banco','100%'],['Volta para a bolsa','metade']].map(([x,y])=>`<p><span>${x}</span><span>${y}</span></p>`).join('')}</div>`)
-  +t(3,'ped',`<div class="rot">TAMBÉM DO MEU FILHO</div><div class="h">“É pra você,<br>mamãe.”</div><p>Ele achou essa pedra no chão<br>e me deu de presente.<br>Como joga fora?</p>`)
+  +t(1,'cad',`<div class="rot">CADERNO</div><div class="h">Era para ser<br>do trabalho</div><ul>${[['Retorno da proposta',1],['Reunião às 10h',1],['Comprar cola bastão'],['Fantasia da escola é amanhã']].map(([x,f])=>`<li${f?' class="f"':''}>${x}</li>`).join('')}</ul>`)
+  +t(2,'pac',`<div class="rot">DO MEU FILHO</div><div class="h">Mordeu e<br>me devolveu</div><div class="nut"><b>Informação nutricional</b><small>Porção de 1 trajeto até a escola</small>${[['Silêncio no carro','4 min'],['Farelo no banco','100%'],['Volta para a bolsa','metade']].map(([x,y])=>`<p><span>${x}</span><span>${y}</span></p>`).join('')}</div>`)
+  +t(3,'van',`<div class="rot">TAMBÉM DO MEU FILHO</div><div class="h">“Segura pra<br>mim, mamãe?”</div><p>Ele brincou dois minutos.<br>Eu carrego o dia inteiro.</p>`)
   +t(4,'esp',`<div class="rot">ENFIM</div><div class="h">Uma coisa<br>minha.</div><p>O meu batom.<br>Estava lá no fundo.</p>`)
   +lam(5,6,'',`<div class="h xg">E na sua?</div><p class="b m">O que tem na sua bolsa que é seu de verdade?</p>${cta('Conta nos comentários','um batom no fundo já vale')}`,'cr')+'</div>'}}
 };
@@ -122,7 +122,7 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
 .cad{padding:262px 0 0 150px;color:#17301F}.cad .h{font-size:138px;margin-top:20px}.cad ul{list-style:none;margin:44px 0 0;padding:0;width:760px;font-size:42px;line-height:1.2}.cad li{padding:24px 0;border-bottom:2px solid #D5C196}.cad .f{text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:#8A5F1C;color:#6B5A36}
 .pac{padding:350px 0 0 205px;color:#17301F}.pac .rot{color:#5E4306}.pac .h{font-size:134px;margin-top:16px}.nut{width:620px;margin-top:44px;border:5px solid #17301F;padding:22px 28px 10px;font-size:34px;line-height:1.3}.nut b{display:block;font-size:42px}.nut small{display:block;font-size:28px;padding-bottom:14px;border-bottom:12px solid #17301F}.nut p{display:flex;justify-content:space-between;font-weight:600;padding:13px 0;border-top:2px solid #17301F}.nut small+p{border:0}
 .esp{padding-top:400px;text-align:center;color:#5A2A22}.esp .rot{color:#7A4A30}.esp .h{font-size:158px;line-height:.98;color:#A5101E;margin:22px 0 34px;transform:rotate(-4deg)}
-.ped{padding-top:385px;text-align:center;color:#2A2620;text-shadow:0 2px 1px rgba(255,255,255,.45)}.ped .rot{color:#40382C}.ped .h{font-size:146px;margin:14px 0 26px}.ped>p{font-weight:600}
+.van{padding:470px 0 0 298px;color:#FBF1DC}.van .rot{color:#FFE0A8}.van .h{font-size:112px;margin:18px 0 26px}
 .boca{left:240px;top:600px;width:600px;text-align:center}.boca .h{font-size:128px;line-height:.98}
 .tag{left:328px;top:478px;width:388px;text-align:center;color:#1D3B2E}.tag hr{border:0;border-top:3px solid #C9A25C;width:120px;margin:44px auto}.at{font-family:Poppins;font-weight:600;letter-spacing:0;color:#E2C182}.top .at{font-size:27px}.pe-at{top:1240px;width:1080px;text-align:center;font-size:27px}.dia .at{color:inherit}`;
 (async()=>{
@@ -135,7 +135,7 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
    const er=[...fs.filter(f=>![...document.fonts].some(x=>x.family.replace(/"/g,'')==f&&x.status=='loaded')),...[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src)];
    // mede cada texto pela tinta: margem de 90, pé de 60 e nada de objeto por cima de texto solto
    const obs=[...document.querySelectorAll('.ob:not([src*="body-liso"],[src*="argola"])')].map(o=>[o.src.split('/').pop(),o.getBoundingClientRect()]);
-   const w=document.createTreeWalker(document.querySelector('.fx'),4);let t;while(t=w.nextNode()){if(!t.data.trim()||t.parentElement.closest('svg'))continue;const r=document.createRange();r.selectNodeContents(t);
+   const w=document.createTreeWalker(document.querySelector('.fx'),4);let t;while(t=w.nextNode()){if(!t.data.trim()||t.parentElement.closest('svg'))continue;if(/[—–]|:(?!\d)/.test(t.data))er.push('pontuação: '+t.data);const r=document.createRange();r.selectNodeContents(t);
     for(const q of r.getClientRects()){const i=Math.floor((q.left+q.right)/2/1080);if(q.left<i*1080+84||q.right>(i+1)*1080-88||q.bottom>H-60)er.push('margem: '+t.data);
      if(!t.parentElement.closest('.papel,.cta'))obs.forEach(([f,o])=>{if(!(f.startsWith('g-')&&f!='g-caneta.png')&&f!='bolsa.png'&&q.left<o.right-20&&q.right>o.left+20&&q.top<o.bottom-20&&q.bottom>o.top+20)er.push(f+' x '+t.data)})}}
    document.querySelectorAll('.fx,.fx *').forEach(e=>{const f=getComputedStyle(e).fontFamily.replace(/"/g,'');if(!fs.includes(f))er.push('fonte: '+f)});return [...new Set(er)]},[FONTES,H]);
