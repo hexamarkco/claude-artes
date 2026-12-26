@@ -18,9 +18,9 @@ Testes do estilo, em `testes-assinatura/`, sem foto da Luiza e com texto de exem
 
 | Pasta | Formato | Ideia |
 |---|---|---|
-| `trabalho-em-casal` | carrossel, 5 lâminas | combinados em papéis sobre uma toalha, que começa escritório e termina jantar |
-| `bebe-no-plano` | carrossel, 6 lâminas | cada informação é um cartão preso no varal, entre as roupinhas |
-| `culpa` | carrossel, 5 lâminas | a culpa é um contato que manda mensagem de madrugada |
+| `trabalho-em-casal` | carrossel, 5 lâminas | capa com prato-relógio marcando 18h; combinados em papéis sobre a toalha dourada |
+| `bebe-no-plano` | carrossel, 6 lâminas | capa com o título no peito de um body gigante; cada informação é um cartão no varal |
+| `culpa` | carrossel, 5 lâminas | capa com um celular gigante; a culpa é um contato que manda mensagem de madrugada |
 | `post-descanso` | post único | plaquinha na maçaneta |
 | `story-cafe` | story 1080 x 1920 | xícara com texto na borda e espaço para a enquete |
 

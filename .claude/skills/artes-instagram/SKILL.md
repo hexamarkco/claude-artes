@@ -32,6 +32,17 @@ Antes de desenhar, responda para cada post:
 3. **O que muda em relação aos últimos posts?** Mude pelo menos quatro: ângulo da câmera, lugar, hora do dia, cor dominante, tamanho e posição do texto, estrutura da narrativa.
 4. **Teste da miniatura:** ponha as capas lado a lado. Se duas parecerem o mesmo post, refaça uma.
 
+## Capas e fundos: o asset pode ser o protagonista
+
+"Asset" é como o Nick chama os itens gerados para compor a arte. Ele pediu criatividade nas capas e nos fundos: "nem sempre os assets vão ser sutis, ele pode ser grande parte da arte".
+
+- **Capa:** comece por um asset gigante, ocupando mais da metade da lâmina, sangrando para fora ou passando para a segunda. Objeto pequeno no canto é a segunda opção, não o padrão.
+- **O asset conta a ideia**, não enfeita. Exemplos: prato que é relógio com garfo e faca marcando 18h; body com o título estampado no peito; celular gigante com a notificação da Culpa.
+- **O título pode morar no asset** ou ser cortado por ele, desde que continue legível.
+- **O fundo também varia:** cor, textura, lugar e luz. Duas capas seguidas com o mesmo fundo verde já são repetição. Na Luiza, alterne verde, dourado, creme e marrom.
+- **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia. Lâmina de conteúdo costuma pedir asset menor, para o texto respirar.
+- Asset dourado some em fundo dourado; confira o contraste.
+
 ## Acabamento: a régua é a Kifer Saúde
 
 O Nick reprovou uma leva da Luiza: "horríveis, textos fora do lugar, cadê a qualidade que temos na Kifer Saúde". Antes de desenhar para qualquer perfil, abra três carrosséis de `kifer.saude/` e compare no fim.
