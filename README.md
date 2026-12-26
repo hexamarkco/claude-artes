@@ -18,3 +18,6 @@ Exemplo: `kifer.saude/2027-01/dengue/01.jpg`
 - O mês é o da publicação, não o da criação da arte.
 - O nome do tema não repete o mês (`dengue`, não `jan-dengue`).
 - Capas e stories fixos dos destaques ficam em `<perfil>/destaques/`, sem mês.
+- Estudos de identidade ficam em `<perfil>/design-system/`, sem mês.
+- Nos três perfis, os slides de um carrossel são integrados: a arte é uma faixa contínua cortada em lâminas, e algo sempre passa de uma para a outra.
+- As preferências de criação ficam na skill `.claude/skills/artes-instagram/`.
