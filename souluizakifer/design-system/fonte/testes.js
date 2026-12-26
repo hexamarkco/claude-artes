@@ -72,14 +72,14 @@ const P={
   const t=(n,c,h)=>lam(n,6,'','')+`<div class="ab den ${c}" style="left:${n*W}px">${h}</div>`;
   return '<div class="bolsa">'+img('pan-camurca.jpg',0,0,3240,'filter:brightness(1.35)')+img('pan-camurca.jpg',3240,0,3240,'transform:scaleX(-1);filter:brightness(1.35)')
   +obj('bolsa',-272,262,1624)+obj('g-caderno',1130,170,980)+obj('g-pacote',2285,165,930)
-  +obj('g-espelho',3285,190,990)+'<img class="ab couro" src="couro.jpg">'+obj('g-pedra',4275,250,1200,4)
-  +obj('g-caneta',1640,1190,780,-12)+obj('item-carrinho-roda',3070,1085,340,6)+obj('batom-grande',3700,1075,930,-9)
-  +lam(0,6,'INVENTÁRIO','')+`<div class="ab boca"><div class="h">O que<br>tem na<br>minha<br><strong>bolsa</strong></div></div>`
-  +t(1,'cad',`<div class="rot">DO TRABALHO</div><div class="h">Um caderno<br>muito sério</div><ul>${[['Retorno da proposta',1],['Reunião às 10h',1],['Comprar cola bastão'],['Fantasia da escola: é amanhã']].map(([x,f])=>`<li${f?' class="f"':''}>${x}</li>`).join('')}</ul>`)
-  +t(2,'pac',`<div class="rot">DOS FILHOS</div><div class="h">Biscoito,<br>já aberto</div><div class="nut"><b>Informação nutricional</b><small>Porção: 1 trajeto até a escola</small>${[['Silêncio no carro','4 min'],['Farelo no banco','100%'],['Volta para a bolsa','metade']].map(([x,y])=>`<p><span>${x}</span><span>${y}</span></p>`).join('')}</div>`)
-  +t(3,'esp',`<div class="rot">MEU</div><div class="h">Cadê o<br>meu batom?</div><p>Fica no fundo. Procurando<br>bem, aparece.</p>`)
-  +t(4,'ped',`<div class="rot">DE NINGUÉM</div><div class="h">A pedra</div><p>Ganhei de presente, com muita<br>cerimônia. Não posso jogar fora.</p>`)
-  +lam(5,6,'',`<div class="h xg">E na sua?</div><p class="b m">Qual foi a coisa mais estranha que já saiu da sua bolsa?</p>${cta('Conta nos comentários','sem arrumar antes')}`,'cr')+'</div>'}}
+  +'<img class="ab couro" src="couro.jpg">'+obj('g-espelho',4390,190,940)+obj('g-pedra',3236,262,1160,4)
+  +obj('g-caneta',1640,1190,780,-12)+obj('item-carrinho-roda',3070,1085,340,6)+obj('batom-grande',4740,1070,930,-9)
+  +lam(0,6,'INVENTÁRIO','')+`<div class="ab boca"><div class="h">A bolsa<br>é minha.<br>O que tem<br>dentro, <strong>não.</strong></div></div>`
+  +t(1,'cad',`<div class="rot">CADERNO</div><div class="h">Era para ser<br>do trabalho</div><ul>${[['Retorno da proposta',1],['Reunião às 10h',1],['Comprar cola bastão'],['Fantasia da escola: é amanhã']].map(([x,f])=>`<li${f?' class="f"':''}>${x}</li>`).join('')}</ul>`)
+  +t(2,'pac',`<div class="rot">DO MEU FILHO</div><div class="h">Mordeu e<br>me devolveu</div><div class="nut"><b>Informação nutricional</b><small>Porção: 1 trajeto até a escola</small>${[['Silêncio no carro','4 min'],['Farelo no banco','100%'],['Volta para a bolsa','metade']].map(([x,y])=>`<p><span>${x}</span><span>${y}</span></p>`).join('')}</div>`)
+  +t(3,'ped',`<div class="rot">TAMBÉM DO MEU FILHO</div><div class="h">“É pra você,<br>mamãe.”</div><p>Ele achou essa pedra no chão<br>e me deu de presente.<br>Como joga fora?</p>`)
+  +t(4,'esp',`<div class="rot">ENFIM</div><div class="h">Uma coisa<br>minha.</div><p>O meu batom.<br>Estava lá no fundo.</p>`)
+  +lam(5,6,'',`<div class="h xg">E na sua?</div><p class="b m">O que tem na sua bolsa que é seu de verdade?</p>${cta('Conta nos comentários','um batom no fundo já vale')}`,'cr')+'</div>'}}
 };
 const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Display';font-style:italic;font-weight:400;letter-spacing:-.03em;line-height:1.02;font-variant-numeric:lining-nums}p{margin:0}.h b{font-weight:900;font-style:normal}.h strong{font-weight:900}.num{font-size:1.7em;line-height:.8;letter-spacing:-.05em}
 .fx .ob{position:absolute;filter:drop-shadow(0 16px 20px rgba(0,0,0,.45)) brightness(.95)}
@@ -118,12 +118,12 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
 .aro{left:196px;top:300px;width:680px;text-align:center;color:#17301F}.aro .h{font-size:186px;line-height:.92}.aro p{font-size:38px;line-height:1.35;margin-top:30px}
 .topo{left:0;top:0;width:1080px;height:760px;background:linear-gradient(rgba(10,30,21,.75),transparent)}
 .couro{left:5320px;top:-60px;width:1240px;border-radius:70px 0 0 70px;filter:brightness(.82) drop-shadow(-18px 10px 26px rgba(0,0,0,.6))}.cr .top,.cr .at{color:#FBF1DC}
-.den{width:1080px;top:0}.den .rot,.den .h,.den>p,.den ul,.nut{position:relative}.den>p{font-size:38px;line-height:1.4}
+.den{width:1080px;top:0}.den .rot,.den .h,.den>p,.den ul,.nut{position:relative}.den>p{font-size:38px;line-height:1.4}.den .rot{font-size:28px}
 .cad{padding:262px 0 0 150px;color:#17301F}.cad .h{font-size:138px;margin-top:20px}.cad ul{list-style:none;margin:44px 0 0;padding:0;width:760px;font-size:42px;line-height:1.2}.cad li{padding:24px 0;border-bottom:2px solid #D5C196}.cad .f{text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:#8A5F1C;color:#6B5A36}
-.pac{padding:350px 0 0 205px;color:#17301F}.pac .rot{color:#5E4306}.pac .h{font-size:146px;margin-top:16px}.nut{width:620px;margin-top:44px;border:5px solid #17301F;padding:22px 28px 10px;font-size:34px;line-height:1.3}.nut b{display:block;font-size:42px}.nut small{display:block;font-size:28px;padding-bottom:14px;border-bottom:12px solid #17301F}.nut p{display:flex;justify-content:space-between;font-weight:600;padding:13px 0;border-top:2px solid #17301F}.nut small+p{border:0}
+.pac{padding:350px 0 0 205px;color:#17301F}.pac .rot{color:#5E4306}.pac .h{font-size:134px;margin-top:16px}.nut{width:620px;margin-top:44px;border:5px solid #17301F;padding:22px 28px 10px;font-size:34px;line-height:1.3}.nut b{display:block;font-size:42px}.nut small{display:block;font-size:28px;padding-bottom:14px;border-bottom:12px solid #17301F}.nut p{display:flex;justify-content:space-between;font-weight:600;padding:13px 0;border-top:2px solid #17301F}.nut small+p{border:0}
 .esp{padding-top:400px;text-align:center;color:#5A2A22}.esp .rot{color:#7A4A30}.esp .h{font-size:158px;line-height:.98;color:#A5101E;margin:22px 0 34px;transform:rotate(-4deg)}
-.ped{padding-top:440px;text-align:center;color:#2A2620;text-shadow:0 2px 1px rgba(255,255,255,.45)}.ped .rot{color:#40382C}.ped .h{font-size:220px;margin:8px 0 34px}.ped>p{font-weight:600}
-.boca{left:290px;top:575px;width:500px;text-align:center}.boca .h{font-size:158px;line-height:.98}
+.ped{padding-top:385px;text-align:center;color:#2A2620;text-shadow:0 2px 1px rgba(255,255,255,.45)}.ped .rot{color:#40382C}.ped .h{font-size:146px;margin:14px 0 26px}.ped>p{font-weight:600}
+.boca{left:240px;top:600px;width:600px;text-align:center}.boca .h{font-size:128px;line-height:.98}
 .tag{left:328px;top:478px;width:388px;text-align:center;color:#1D3B2E}.tag hr{border:0;border-top:3px solid #C9A25C;width:120px;margin:44px auto}.at{font-family:Poppins;font-weight:600;letter-spacing:0;color:#E2C182}.top .at{font-size:27px}.pe-at{top:1240px;width:1080px;text-align:center;font-size:27px}.dia .at{color:inherit}`;
 (async()=>{
  const b=await chromium.launch(process.env.HTTPS_PROXY?{proxy:{server:process.env.HTTPS_PROXY}}:{});

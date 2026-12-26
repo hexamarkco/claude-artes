@@ -93,6 +93,7 @@ O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatr
 
 ## Texto
 
+- **O post tem que ser entendido por quem nunca ouviu a ideia.** O Nick não entendeu a primeira versão da bolsa ("aquela pedra? que porra é aquela?"): a graça dependia de saber que a pedra era presente do filho, e o slide não dizia. Antes de desenhar, escreva o post em uma frase ("a bolsa é minha, o que tem dentro não"). Cada slide avança essa frase, e nenhuma piada depende de explicação de fora.
 - Não invente fato, número ou história. Texto de exemplo vai marcado como exemplo.
 - **A confirmar:** o Nick falou em quatro filhos, e um post dele no CRM fala em três. Pergunte antes de publicar; até lá, não cite o número.
 
