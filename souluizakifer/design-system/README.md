@@ -14,7 +14,7 @@ Estudo para escolher a identidade do `@souluizakifer`, feito a partir de cinco r
 
 ## Escolhido: Assinatura, Ouro e verde
 
-Testes do estilo, em `testes-assinatura/`, sem foto da Luiza e com texto de exemplo. Cores, fontes e assinatura são fixas; a ideia visual muda em cada post:
+Testes do estilo, em `testes-assinatura/`, sem foto da Luiza e com texto de exemplo. Cores, fontes e a marca d'água `@souluizakifer` são fixas (a Luiza não tem logo); a ideia visual muda em cada post:
 
 | Pasta | Formato | Ideia |
 |---|---|---|
@@ -23,6 +23,8 @@ Testes do estilo, em `testes-assinatura/`, sem foto da Luiza e com texto de exem
 | `culpa` | carrossel, 5 lâminas | a culpa é um contato que manda mensagem de madrugada |
 | `post-descanso` | post único | plaquinha na maçaneta |
 | `story-cafe` | story 1080 x 1920 | xícara com texto na borda e espaço para a enquete |
+
+Fontes: **Playfair Display + Poppins**, com itálicos e espessuras misturados no mesmo título. Substituem Pinyon Script e Montserrat, que ficaram só na amostra original em `4-assinatura/`.
 
 Grade, tamanhos e estrutura seguem o acabamento das artes da Kifer Saúde.
 

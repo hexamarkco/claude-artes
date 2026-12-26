@@ -50,7 +50,10 @@ O Nick reprovou uma leva da Luiza: "horríveis, textos fora do lugar, cadê a qu
 
 O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatro sem pedido.
 
-- **Fixo (a marca):** verde garrafa, dourado, creme e marrom escuro; Playfair Display itálico, Montserrat e Pinyon Script; assinatura "Luiza Kifer"; foto quente de cinema com grão.
+- **Fixo (a marca):** verde garrafa, dourado, creme e marrom escuro; só **Playfair Display + Poppins**; marca d'água **@souluizakifer**; foto quente de cinema com grão.
+- **A Luiza não tem logo.** A marca d'água é o @souluizakifer em Poppins, pequeno, em toda lâmina, post e story. Não use "Luiza Kifer" como assinatura nem monograma "L".
+- **Tipografia:** o Nick pediu para "usar e abusar" dos itálicos e das espessuras das duas fontes. Todo título mistura pelo menos duas vozes: Playfair itálico fino, Playfair reto black, Playfair itálico black ou Poppins light. No texto, Poppins com negrito no que importa e itálico no comentário. Não use Montserrat, Pinyon Script nem outra manuscrita.
+- O peso segue o sentido: a palavra pesada é a que a pessoa precisa lembrar. Varie a combinação entre os posts.
 - **Livre (muda a cada post):** todo o resto. A fórmula "linha pequena + palavra gigante + placa verde + sala escura + L ao fundo" já cansou; não use como padrão.
 - Cena de carrossel: gere foto panorâmica (21:9) pensada para a ideia, com espaço vazio para o texto.
 - Gerador: `souluizakifer/design-system/fonte/testes.js`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. Servem de régua de criatividade, não de molde.
@@ -61,7 +64,7 @@ O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatr
 - Texto creme grande, misturando letra reta com serifa itálica ou manuscrita.
 - Uma palavra gigante por lâmina.
 - Profundidade: letra atrás ou na frente da pessoa, mão por cima da palavra.
-- Etiqueta colorida inclinada com contorno fino, crédito pequeno nos cantos, assinatura, monograma.
+- Etiqueta colorida inclinada com contorno fino, crédito pequeno nos cantos.
 
 **Ele odiou** a primeira leva da Luiza: mural de geladeira, revista, cartaz de cor chapada, recorte de papel e diário. Evite ilustração infantil, formas chapadas e fundo claro com desenho.
 
