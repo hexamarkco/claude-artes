@@ -41,7 +41,7 @@ Antes de desenhar, responda para cada post:
 - **O título pode morar no asset** ou ser cortado por ele, desde que continue legível.
 - **O fundo também varia:** cor, textura, lugar e luz. Duas capas seguidas com o mesmo fundo verde já são repetição. Na Luiza, alterne verde, dourado, creme e marrom.
 - **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia.
-- **As lâminas de dentro seguem a capa.** O Nick gostou da capa da bolsa (título dentro do objeto gigante) e achou "todo o resto ruim": título solto em cima e objetos pequenos com etiqueta embaixo, tipo catálogo. O que substituiu: um objeto gigante por lâmina, com o texto morando nele do jeito que aquele objeto pede (lista no caderno, tabela nutricional no pacote, batom no espelho, na lateral do carrinho).
+- **As lâminas de dentro seguem a capa.** O Nick gostou da capa da bolsa (título dentro do objeto gigante) e achou "todo o resto ruim": título solto em cima e objetos pequenos com etiqueta embaixo, tipo catálogo. O que substituiu: um objeto gigante por lâmina, com o texto morando nele do jeito que aquele objeto pede (título no furo da boia, combinado na tampa da lancheira, recado em cada bandeira).
 - Asset dourado some em fundo dourado; confira o contraste.
 
 ## Acabamento: a régua é a Kifer Saúde
@@ -95,6 +95,7 @@ O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatr
 
 - **Sem travessão e sem dois pontos** em arte, legenda e roteiro. O Nick não gosta. Use ponto, vírgula ou quebra de linha. Horário (03:07) pode. O gerador avisa se algum passar.
 - **O post tem que ser entendido por quem nunca ouviu a ideia.** O Nick não entendeu a primeira versão da bolsa ("aquela pedra? que porra é aquela?"): a graça dependia de saber que a pedra era presente do filho, e o slide não dizia. Antes de desenhar, escreva o post em uma frase ("a bolsa é minha, o que tem dentro não"). Cada slide avança essa frase, e nenhuma piada depende de explicação de fora.
+- **O post da bolsa foi descartado** mesmo depois de várias versões ("definitivamente não tá rolando"). Era uma piada por objeto e não deixava nada útil. Prefira tema que a mãe reconhece só pela capa e que entrega algo para usar. Se um tema não funcionar em duas rodadas, ofereça outros temas em uma frase cada, em vez de seguir remendando.
 - Não invente fato, número ou história. Texto de exemplo vai marcado como exemplo.
 - **A confirmar:** o Nick falou em quatro filhos, e um post dele no CRM fala em três. Pergunte antes de publicar; até lá, não cite o número.
 
