@@ -32,6 +32,20 @@ Antes de desenhar, responda para cada post:
 3. **O que muda em relação aos últimos posts?** Mude pelo menos quatro: ângulo da câmera, lugar, hora do dia, cor dominante, tamanho e posição do texto, estrutura da narrativa.
 4. **Teste da miniatura:** ponha as capas lado a lado. Se duas parecerem o mesmo post, refaça uma.
 
+## Acabamento: a régua é a Kifer Saúde
+
+O Nick reprovou uma leva da Luiza: "horríveis, textos fora do lugar, cadê a qualidade que temos na Kifer Saúde". Antes de desenhar para qualquer perfil, abra três carrosséis de `kifer.saude/` e compare no fim.
+
+- **Mesma grade em todas as lâminas:** margem de 96 px dos dois lados, rótulo e numeração (`02 / 05`) sempre na mesma altura. Nada de recuo diferente por lâmina.
+- **Texto em fluxo, nunca solto por coordenada:** rótulo, título, explicação e componente, nessa ordem, alinhados na mesma linha vertical.
+- **Lâmina interna tem conteúdo:** título, uma frase e um componente (lista, tabela, calendário, comparação, conversa). Uma frase pequena perdida na foto não é lâmina.
+- **Tamanho mínimo:** título 100 px, texto 38 px, apoio 27 px. Só horário e rótulo podem ser menores.
+- **Texto longo mora em papel, cartão ou balão**, com contraste garantido. Objeto não encosta em texto solto.
+- **Objeto é recorte limpo e no mesmo ângulo da cena.** Confira furos, halo e lente embaçada no tamanho real.
+- **Última lâmina fecha** com chamada em cartão.
+- Sem palavra sozinha na última linha de título, balão ou cartão.
+- **Olhe cada lâmina sozinha em 1080 px**, não só a faixa. O aviso automático do gerador não substitui isso.
+
 ## Estilo da Luiza: Assinatura, Ouro e verde
 
 O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatro sem pedido.

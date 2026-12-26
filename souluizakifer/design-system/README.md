@@ -18,11 +18,13 @@ Testes do estilo, em `testes-assinatura/`, sem foto da Luiza e com texto de exem
 
 | Pasta | Formato | Ideia |
 |---|---|---|
-| `trabalho-em-casal` | carrossel, 5 lâminas | toalha vista de cima, que começa escritório e termina jantar |
-| `bebe-no-plano` | carrossel, 5 lâminas | varal que esvazia enquanto o prazo de 30 dias acaba |
+| `trabalho-em-casal` | carrossel, 5 lâminas | combinados em papéis sobre uma toalha, que começa escritório e termina jantar |
+| `bebe-no-plano` | carrossel, 6 lâminas | cada informação é um cartão preso no varal, entre as roupinhas |
 | `culpa` | carrossel, 5 lâminas | a culpa é um contato que manda mensagem de madrugada |
 | `post-descanso` | post único | plaquinha na maçaneta |
 | `story-cafe` | story 1080 x 1920 | xícara com texto na borda e espaço para a enquete |
+
+Grade, tamanhos e estrutura seguem o acabamento das artes da Kifer Saúde.
 
 Para gerar: `node fonte/testes.js` ou `node fonte/testes.js culpa`.
 
