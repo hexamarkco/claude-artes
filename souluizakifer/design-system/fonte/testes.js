@@ -67,19 +67,19 @@ const P={
  // Post único: o almoço mora em cima do teclado.
  'almocar-sentada':{mes:'2027-01',n:1,h:()=>img('sanduiche.jpg',0,-1130,1080,'transform:scaleY(-1)')+img('sanduiche.jpg',0,220,1080)+'<div class="ab topo"></div>'
   +lam(0,1,'META DE 2027',`<div class="h" style="font-size:158px;line-height:.96;margin-top:-20px">Almoçar<br><strong>sentada.</strong></div><p class="b" style="margin-top:24px">Se der, com a comida quente.</p>`)},
- // Bolsa vista de cima. Em cada lâmina um objeto gigante carrega o texto dentro dele, como na capa.
- 'minha-bolsa':{mes:'2027-01',n:6,h:()=>{
-  const t=(n,c,h)=>lam(n,6,'','')+`<div class="ab den ${c}" style="left:${n*W}px">${h}</div>`;
-  return '<div class="bolsa">'+img('pan-camurca.jpg',0,0,3240,'filter:brightness(1.35)')+img('pan-camurca.jpg',3240,0,3240,'transform:scaleX(-1);filter:brightness(1.35)')
-  +obj('bolsa',-272,262,1624)+obj('g-caderno',1130,170,980)+obj('g-pacote',2285,165,930)
-  +'<img class="ab couro" src="couro.jpg">'+obj('g-espelho',4390,190,940)+obj('g-van',3178,365,1215)
-  +obj('g-caneta',1640,1190,780,-12)+obj('batom-grande',4740,1070,930,-9)
-  +lam(0,6,'INVENTÁRIO','')+`<div class="ab boca"><div class="h">A bolsa<br>é minha.<br>O que tem<br>dentro, <strong>não.</strong></div></div>`
-  +t(1,'cad',`<div class="rot">CADERNO</div><div class="h">Era para ser<br>do trabalho</div><ul>${[['Retorno da proposta',1],['Reunião às 10h',1],['Comprar cola bastão'],['Fantasia da escola é amanhã']].map(([x,f])=>`<li${f?' class="f"':''}>${x}</li>`).join('')}</ul>`)
-  +t(2,'pac',`<div class="rot">DO MEU FILHO</div><div class="h">Mordeu e<br>me devolveu</div><div class="nut"><b>Informação nutricional</b><small>Porção de 1 trajeto até a escola</small>${[['Silêncio no carro','4 min'],['Farelo no banco','100%'],['Volta para a bolsa','metade']].map(([x,y])=>`<p><span>${x}</span><span>${y}</span></p>`).join('')}</div>`)
-  +t(3,'van',`<div class="rot">TAMBÉM DO MEU FILHO</div><div class="h">“Segura pra<br>mim, mamãe?”</div><p>Ele brincou dois minutos.<br>Eu carrego o dia inteiro.</p>`)
-  +t(4,'esp',`<div class="rot">ENFIM</div><div class="h">Uma coisa<br>minha.</div><p>O meu batom.<br>Estava lá no fundo.</p>`)
-  +lam(5,6,'',`<div class="h xg">E na sua?</div><p class="b m">O que tem na sua bolsa que é seu de verdade?</p>${cta('Conta nos comentários','um batom no fundo já vale')}`,'cr')+'</div>'}}
+ // Mesa de trabalho invadida pelas férias. Um objeto de piscina ou praia por lâmina, com o texto dentro.
+ 'ferias-escolares':{mes:'2027-01',n:5,h:()=>{
+  const t=(n,c,h)=>lam(n,5,'','')+`<div class="ab den ${c}" style="left:${n*W}px">${h}</div>`;
+  return '<div class="ferias">'+img('mesa-ferias.jpg',0,0,3150)+img('mesa-ferias.jpg',3150,0,3150,'transform:scaleX(-1)')
+  +obj('g-boia',-50,185,1240)
+  +obj('g-lancheira',1255,175,810)+obj('pc-bola',1985,1000,360)
+  +obj('g-vermelha',2235,205,1060)+obj('g-verde',2235,745,1060)
+  +obj('g-toalha',3400,175,800)+obj('g-boia',4165,985,900,20)
+  +lam(0,5,'JANEIRO','')+`<div class="ab furo"><div class="h">As férias<br>são só<br><strong>deles</strong></div><p>Três combinados para trabalhar<br>com criança em casa</p></div>`
+  +t(1,'lan',`<div class="rot">COMBINADO 1</div><div class="h">Lanche<br>antes da<br>reunião</div><p>Deixe ao alcance deles. A fome sempre chega quando você abre o microfone.</p>`)
+  +t(2,'ban',`<div class="v"><div class="rot">COMBINADO 2, BANDEIRA NA PORTA</div><div class="h">Vermelha,<br>agora não</div></div><div class="v"><div class="h">Verde,<br>pode entrar</div><p>Até quem ainda não lê entende.</p></div>`)
+  +t(3,'toa',`<div class="rot">COMBINADO 3</div><div class="h">Uma hora<br>só deles</div><p>Marcada na agenda e com o celular longe. Fica mais fácil esperar quando eles sabem que a vez deles vem.</p>`)
+  +lam(4,5,'',`<div class="h xg">E na sua casa?</div><p class="b m">Qual combinado salva o seu dia de trabalho nas férias?</p>${cta('Conta nos comentários','outra mãe vai usar amanhã')}`,'cr')+'</div>'}}
 };
 const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Display';font-style:italic;font-weight:400;letter-spacing:-.03em;line-height:1.02;font-variant-numeric:lining-nums}p{margin:0}.h b{font-weight:900;font-style:normal}.h strong{font-weight:900}.num{font-size:1.7em;line-height:.8;letter-spacing:-.05em}
 .fx .ob{position:absolute;filter:drop-shadow(0 16px 20px rgba(0,0,0,.45)) brightness(.95)}
@@ -117,13 +117,12 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
 .cordao{position:absolute;left:535px;top:0;width:10px;height:260px;border-radius:5px;background:linear-gradient(90deg,#8a642c,#e0bd7d,#7d5820);z-index:2;box-shadow:6px 8px 10px rgba(0,0,0,.3)}
 .aro{left:196px;top:300px;width:680px;text-align:center;color:#17301F}.aro .h{font-size:186px;line-height:.92}.aro p{font-size:38px;line-height:1.35;margin-top:30px}
 .topo{left:0;top:0;width:1080px;height:760px;background:linear-gradient(rgba(10,30,21,.75),transparent)}
-.couro{left:5320px;top:-60px;width:1240px;border-radius:70px 0 0 70px;filter:brightness(.82) drop-shadow(-18px 10px 26px rgba(0,0,0,.6))}.cr .top,.cr .at{color:#FBF1DC}
 .den{width:1080px;top:0}.den .rot,.den .h,.den>p,.den ul,.nut{position:relative}.den>p{font-size:38px;line-height:1.4}.den .rot{font-size:28px}
-.cad{padding:262px 0 0 150px;color:#17301F}.cad .h{font-size:138px;margin-top:20px}.cad ul{list-style:none;margin:44px 0 0;padding:0;width:760px;font-size:42px;line-height:1.2}.cad li{padding:24px 0;border-bottom:2px solid #D5C196}.cad .f{text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:#8A5F1C;color:#6B5A36}
-.pac{padding:350px 0 0 205px;color:#17301F}.pac .rot{color:#5E4306}.pac .h{font-size:134px;margin-top:16px}.nut{width:620px;margin-top:44px;border:5px solid #17301F;padding:22px 28px 10px;font-size:34px;line-height:1.3}.nut b{display:block;font-size:42px}.nut small{display:block;font-size:28px;padding-bottom:14px;border-bottom:12px solid #17301F}.nut p{display:flex;justify-content:space-between;font-weight:600;padding:13px 0;border-top:2px solid #17301F}.nut small+p{border:0}
-.esp{padding-top:400px;text-align:center;color:#5A2A22}.esp .rot{color:#7A4A30}.esp .h{font-size:158px;line-height:.98;color:#A5101E;margin:22px 0 34px;transform:rotate(-4deg)}
-.van{padding:470px 0 0 298px;color:#FBF1DC}.van .rot{color:#FFE0A8}.van .h{font-size:112px;margin:18px 0 26px}
-.boca{left:240px;top:600px;width:600px;text-align:center}.boca .h{font-size:128px;line-height:.98}
+.ferias .top,.ferias .at,.ferias .h{color:#17301F}.ferias .b,.ferias .den>p{color:#17301F}
+.furo{left:180px;top:462px;width:780px;text-align:center;color:#17301F}.furo .h{font-size:150px;line-height:1.1}.furo p{font-size:36px;line-height:1.4;margin-top:26px}
+.lan{padding:415px 0 0 285px}.lan .rot{color:#5E4306}.lan .h{font-size:138px;margin:18px 0 30px}.lan>p{width:590px}
+.ban .v{position:absolute;left:180px;top:285px;width:800px}.ban .v+.v{top:852px}.ferias .ban .h{color:#FBF1DC;font-size:120px;line-height:1}.ban .rot{color:#FFE9C4;margin-bottom:16px}.ban p{color:#FBF1DC;font-size:38px;margin-top:20px}
+.toa{padding:430px 0 0 240px}.toa .rot{color:#6B4A14}.toa .h{font-size:138px;margin:18px 0 30px}.toa>p{width:620px}
 .tag{left:328px;top:478px;width:388px;text-align:center;color:#1D3B2E}.tag hr{border:0;border-top:3px solid #C9A25C;width:120px;margin:44px auto}.at{font-family:Poppins;font-weight:600;letter-spacing:0;color:#E2C182}.top .at{font-size:27px}.pe-at{top:1240px;width:1080px;text-align:center;font-size:27px}.dia .at{color:inherit}`;
 (async()=>{
  const b=await chromium.launch(process.env.HTTPS_PROXY?{proxy:{server:process.env.HTTPS_PROXY}}:{});
