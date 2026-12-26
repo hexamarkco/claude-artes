@@ -54,7 +54,7 @@ O Nick reprovou uma leva da Luiza: "horríveis, textos fora do lugar, cadê a qu
 - **Tamanho mínimo:** título 100 px, texto 38 px, apoio 27 px. Só horário e rótulo podem ser menores.
 - **Texto longo mora em papel, cartão ou balão**, com contraste garantido. Objeto não encosta em texto solto.
 - **Objeto é recorte limpo e no mesmo ângulo da cena.** Confira furos, halo e lente embaçada no tamanho real.
-- **Última lâmina fecha** com chamada em cartão.
+- **Última lâmina fecha** com chamada em cartão. Só texto: sem "@" nem símbolo em círculo ao lado, o Nick não entendeu para que servia. Todo elemento precisa ter função clara.
 - Sem palavra sozinha na última linha de título, balão ou cartão.
 - **Olhe cada lâmina sozinha em 1080 px**, não só a faixa. O aviso automático do gerador não substitui isso.
 
