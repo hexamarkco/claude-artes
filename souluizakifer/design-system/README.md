@@ -14,15 +14,15 @@ Estudo para escolher a identidade do `@souluizakifer`, feito a partir de cinco r
 
 ## Escolhido: Assinatura, Ouro e verde
 
-Testes do estilo, em `testes-assinatura/`, todos sem foto da Luiza e com texto de exemplo:
+Testes do estilo, em `testes-assinatura/`, sem foto da Luiza e com texto de exemplo. Cores, fontes e assinatura são fixas; a ideia visual muda em cada post:
 
-| Pasta | Formato | Assunto |
+| Pasta | Formato | Ideia |
 |---|---|---|
-| `trabalho-em-casal` | carrossel, 5 lâminas | trabalhar com o marido |
-| `bebe-no-plano` | carrossel, 5 lâminas | incluir o recém-nascido no plano |
-| `culpa` | carrossel, 5 lâminas | culpa de mãe |
-| `post-descanso` | post único | descanso |
-| `story-cafe` | story 1080 x 1920 | enquete, com espaço livre para a figurinha |
+| `trabalho-em-casal` | carrossel, 5 lâminas | toalha vista de cima, que começa escritório e termina jantar |
+| `bebe-no-plano` | carrossel, 5 lâminas | varal que esvazia enquanto o prazo de 30 dias acaba |
+| `culpa` | carrossel, 5 lâminas | a culpa é um contato que manda mensagem de madrugada |
+| `post-descanso` | post único | plaquinha na maçaneta |
+| `story-cafe` | story 1080 x 1920 | xícara com texto na borda e espaço para a enquete |
 
 Para gerar: `node fonte/testes.js` ou `node fonte/testes.js culpa`.
 

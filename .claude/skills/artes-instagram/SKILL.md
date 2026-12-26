@@ -21,15 +21,25 @@ Quando o Nick corrigir uma arte ou disser uma preferência nova, acrescente aqui
 | `souluizakifer` | Luiza: mulher empreendedora, mãe, sócia da Kifer Saúde. **Estilo escolhido: Assinatura, paleta Ouro e verde** (veja abaixo) |
 | `sounickmartins` | Nick. Ainda sem design system |
 
+## Cada post tem uma ideia visual própria
+
+O Nick reprovou uma leva em que só o assunto mudava: "tudo mais do mesmo, cadê a criatividade, quero diferenciação entre cada post". Trocar foto e texto sobre o mesmo layout **não** é um post novo.
+
+Antes de desenhar, responda para cada post:
+
+1. **Qual é a ideia?** Uma metáfora ou situação que só serve para aquele assunto. Exemplos: o prazo acabando vira varal esvaziando; a culpa vira contato que manda mensagem de madrugada.
+2. **O texto mora na cena?** Prefira texto na plaquinha, na borda da xícara, no balão, a texto solto por cima da foto.
+3. **O que muda em relação aos últimos posts?** Mude pelo menos quatro: ângulo da câmera, lugar, hora do dia, cor dominante, tamanho e posição do texto, estrutura da narrativa.
+4. **Teste da miniatura:** ponha as capas lado a lado. Se duas parecerem o mesmo post, refaça uma.
+
 ## Estilo da Luiza: Assinatura, Ouro e verde
 
 O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatro sem pedido.
 
-- Cena escura e quente que atravessa vários slides: gere foto panorâmica (21:9), com o terço de cima vazio para o título.
-- "L" caligráfico dourado na capa e "Kifer" em caligrafia, bem apagado, cruzando o meio do carrossel.
-- Linha curta em Montserrat caixa alta + uma palavra enorme em Playfair Display itálico + placa verde com uma frase curta.
-- Créditos pequenos nos cantos de cima. Objetos com fundo transparente em cima dos cortes.
-- Gerador e exemplos: `souluizakifer/design-system/fonte/testes.js` (avisa quando texto encosta em objeto ou sai da margem) e `souluizakifer/design-system/testes-assinatura/`.
+- **Fixo (a marca):** verde garrafa, dourado, creme e marrom escuro; Playfair Display itálico, Montserrat e Pinyon Script; assinatura "Luiza Kifer"; foto quente de cinema com grão.
+- **Livre (muda a cada post):** todo o resto. A fórmula "linha pequena + palavra gigante + placa verde + sala escura + L ao fundo" já cansou; não use como padrão.
+- Cena de carrossel: gere foto panorâmica (21:9) pensada para a ideia, com espaço vazio para o texto.
+- Gerador: `souluizakifer/design-system/fonte/testes.js`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. Servem de régua de criatividade, não de molde.
 
 ## Gosto visual (referências que o Nick mandou para a Luiza)
 
