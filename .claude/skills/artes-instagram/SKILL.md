@@ -71,7 +71,7 @@ O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatr
   - Não use Montserrat, Pinyon Script nem outra manuscrita.
 - **Livre (muda a cada post):** todo o resto. A fórmula "linha pequena + palavra gigante + placa verde + sala escura + L ao fundo" já cansou; não use como padrão.
 - Cena de carrossel: gere foto panorâmica (21:9) pensada para a ideia, com espaço vazio para o texto.
-- Gerador: `souluizakifer/design-system/fonte/testes.js`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. **Aprovados pelo Nick em 26/12/2026** como padrão visual da Luiza (os textos ainda são exemplo). Servem de régua de criatividade e acabamento, não de molde.
+- Gerador: `souluizakifer/design-system/fonte/testes.js`. Post com `mes` sai em `souluizakifer/<mes>/<tema>/`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. **Aprovados pelo Nick em 26/12/2026** como padrão visual da Luiza (os textos ainda são exemplo). Servem de régua de criatividade e acabamento, não de molde.
 
 ## Gosto visual (referências que o Nick mandou para a Luiza)
 

@@ -1,4 +1,4 @@
-// node testes.js [tema] -> ../testes-assinatura/<tema>/01.jpg...
+// node testes.js [tema] -> ../testes-assinatura/<tema>/01.jpg... ou ../../<mes>/<tema>/ quando o post tem `mes`
 // Estilo Assinatura, Ouro e verde. Estrutura igual à da Kifer Saúde: margem de 96, rótulo e
 // numeração na mesma altura, título + explicação + componente em cada lâmina, chamada no fim.
 // O texto fica em fluxo (nunca solto por coordenada) e mora em papel, cartão ou balão.
@@ -51,7 +51,36 @@ const P={
  'post-descanso':{n:1,h:()=>img('porta.jpg',-145,-60,1350,'filter:brightness(1.1)')+`<div class="ab tag"><p style="font-size:27px;letter-spacing:.16em;font-weight:800">NÃO PERTURBE</p><p class="pf" style="font-size:164px;font-weight:900;margin:14px 0 0 -10px">mãe</p><p style="font-size:37px;letter-spacing:-.01em;margin-top:18px;white-space:nowrap">em manutenção</p><hr><p style="font-size:31px;line-height:1.4">Volto assim que<br>o episódio acabar.</p><hr><p class="at" style="color:#8A5F1C;font-size:32px">@souluizakifer</p></div>`},
  'story-cafe':{n:1,alt:1920,h:()=>img('xicara.jpg',0,0,1080,'filter:brightness(1.12)')
   +`<svg class="ab" style="left:0;top:0" width="1080" height="1920"><path id="b" fill="none" d="M519 543m-300 0a300 300 0 1 1 600 0a300 300 0 1 1 -600 0"/><text font-family="Poppins" font-weight="700" font-size="32" fill="#C9A25C" textLength="1878" lengthAdjust="spacing"><textPath href="#b">ESQUENTEI · ESQUECI · ESQUENTEI DE NOVO · ESQUECI DE NOVO · </textPath></text></svg>`
-  +`<div class="ab" style="left:219px;top:425px;width:600px;text-align:center"><div class="pf" style="font-size:116px;font-weight:900">de novo?</div><p style="font-size:36px;margin:22px 0 0">o café, no caso</p></div><div class="ab" style="left:96px;top:1100px;width:888px;text-align:center"><div class="pf" style="font-size:92px;line-height:1.06">Em qual esquentada<br>você está hoje?</div></div><div class="ab" style="left:0;top:1590px;width:1080px;text-align:center;font-size:34px">${AT}</div>`}
+  +`<div class="ab" style="left:219px;top:425px;width:600px;text-align:center"><div class="pf" style="font-size:116px;font-weight:900">de novo?</div><p style="font-size:36px;margin:22px 0 0">o café, no caso</p></div><div class="ab" style="left:96px;top:1100px;width:888px;text-align:center"><div class="pf" style="font-size:92px;line-height:1.06">Em qual esquentada<br>você está hoje?</div></div><div class="ab" style="left:0;top:1590px;width:1080px;text-align:center;font-size:34px">${AT}</div>`},
+ // Janeiro de 2027. Cada chave do molho abre um papel da Luiza; as etiquetas pendem do teto.
+ 'prazer-luiza':{mes:'2027-01',n:6,h:()=>{
+  const et=(n,...a)=>lam(n,6,'',`<i class="cordao"></i>${papel(...a)}`);
+  const li=l=>`<ul class="ck">${l.map(([t,x])=>`<li><i>${x?'✓':''}</i>${t}</li>`).join('')}</ul>`;
+  return '<div class="ouro chv">'+img('pan-parede.jpg',0,0,3240)+img('pan-parede.jpg',3240,0,3240,'transform:scaleX(-1)')
+  +obj('chaves-argola',-128,166,1400)+obj('chave-casa',2045,905,225,-78)+obj('chave-aco',3135,930,205,-104)+obj('chave-carro',4215,900,212,-72)+obj('chave-antiga',5300,915,205,-100)
+  +lam(0,6,'MUITO PRAZER','')+`<div class="ab aro"><div class="h">Prazer,<br><strong>Luiza.</strong></div><p>Estas são as<br>minhas chaves.</p></div>`
+  +et(1,'A DE CASA','Aqui eu<br>sou mãe','É o cargo com mais reunião e menos pauta.',li([['Quem viu o meu tênis?'],['O que tem para jantar?'],['Só mais cinco minutos']]))
+  +et(2,'A DO ESCRITÓRIO','Aqui eu<br>sou sócia','Na Kifer Saúde, ajudo famílias a escolher o plano.',li([['Ouvir a família',1],['Comparar as opções',1],['Explicar sem enrolar',1]]))
+  +et(3,'A DO CARRO','Aqui é o meu<br>meio do caminho','Entre a escola e o escritório, eu troco de turno.',`<div class="dois"><div class="v"><small>NA FRENTE</small><b>A bolsa</b><span>e o notebook</span></div><div class="v"><small>ATRÁS</small><b>Migalhas</b><span>e um pé de meia</span></div></div>`)
+  +et(4,'A OUTRA','Esta ninguém<br>sabe de onde é','Toda casa tem uma. A minha também.',li([['Portão antigo'],['Cadeado que sumiu'],['Melhor guardar',1]]))
+  +lam(5,6,'',`<div class="h" style="font-size:166px">Pode entrar,<br>a casa é sua</div><p class="b m">Por aqui tem trabalho, filhos e a parte que não sai bonita na foto.</p>${cta('Me segue por aqui','e me conta: qual chave pesa mais?')}`)+'</div>'}},
+ // Post único: o almoço mora em cima do teclado.
+ 'almocar-sentada':{mes:'2027-01',n:1,h:()=>img('sanduiche.jpg',0,-1130,1080,'transform:scaleY(-1)')+img('sanduiche.jpg',0,220,1080)+'<div class="ab topo"></div>'
+  +lam(0,1,'META DE 2027',`<div class="h" style="font-size:158px;line-height:.96;margin-top:-20px">Almoçar<br><strong>sentada.</strong></div><p class="b" style="margin-top:24px">Se der, com a comida quente.</p>`)},
+ // Bolsa vista de cima: o título está dentro dela e os objetos se espalham pela camurça.
+ 'minha-bolsa':{mes:'2027-01',n:6,h:()=>{
+  const e=(x,y,a,b)=>`<div class="ab et" style="left:${x}px;top:${y}px"><b>${a}</b>${b?`<span>${b}</span>`:''}</div>`;
+  const t=(n,rot,h,b)=>lam(n,6,'',`<div class="rot">${rot}</div><div class="h">${h}</div><p class="b">${b}</p>`);
+  return '<div class="bolsa">'+img('pan-camurca.jpg',0,0,3240,'filter:brightness(1.35)')+img('pan-camurca.jpg',3240,0,3240,'transform:scaleX(-1);filter:brightness(1.35)')
+  +obj('bolsa',-272,262,1624)+obj('item-carregador',1210,690,290,-8)+obj('item-caderno',1590,690,310,5)+obj('item-caneta',2120,640,68,-32)
+  +obj('item-lenco',2440,730,215,-6)+obj('item-carrinho-roda',2730,930,310,7)+obj('item-biscoito',2960,570,400,-8)
+  +obj('batom-grande',3400,735,1180,-11)+obj('pedra-grande',4640,700,950,6)
+  +lam(0,6,'INVENTÁRIO','')+`<div class="ab boca"><div class="h">O que<br>tem na<br>minha<br><strong>bolsa</strong></div></div>`
+  +t(1,'DO TRABALHO','O kit reunião','Tudo aqui funciona, inclusive a caneta.')+e(1230,1200,'Carregador')+e(1590,1200,'Caderno')+e(1800,1200,'A caneta boa')
+  +t(2,'DOS FILHOS','O kit sobrevivência','Serve para fila, sala de espera e trajeto com mais de dez minutos.')+e(2470,1180,'Lenço')+e(2730,1180,'Carrinho','uma roda a menos')+e(2752,665,'Já aberto')
+  +t(3,'MEU','Um batom','Fica no fundo. Procurando bem, aparece.')+e(3336,1170,'Última vez visto:','antes da reunião')
+  +t(4,'DE NINGUÉM','A pedra','Ganhei de presente, com muita cerimônia. Não posso jogar fora.')+e(4416,1170,'Valor estimado:','inestimável')
+  +lam(5,6,'',`<div class="h xg">E na<br>sua?</div><p class="b m">Qual foi a coisa mais estranha que já saiu da sua bolsa?</p>${cta('Conta nos comentários','sem arrumar antes')}`)+'</div>'}}
 };
 const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Display';font-style:italic;font-weight:400;letter-spacing:-.03em;line-height:1.02;font-variant-numeric:lining-nums}p{margin:0}.h b{font-weight:900;font-style:normal}.h strong{font-weight:900}.num{font-size:1.7em;line-height:.8;letter-spacing:-.05em}
 .fx .ob{position:absolute;filter:drop-shadow(0 16px 20px rgba(0,0,0,.45)) brightness(.95)}
@@ -85,6 +114,12 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
 .fone{left:140px;top:120px;width:840px;height:1560px;border-radius:112px;transform:rotate(-6deg);background:linear-gradient(120deg,#d9b777,#6e5426 30%,#c9a25c 60%,#574118);padding:9px;box-shadow:0 50px 90px rgba(0,0,0,.7),0 0 120px rgba(150,240,200,.22)}
 .fone .lock{height:100%;border-radius:104px;border:17px solid #050906;padding:104px 34px 0;display:flex;flex-direction:column;background:linear-gradient(170deg,#2E7A5B,#12402E 45%,#08201A);position:relative}.fone .lock:before{content:'';position:absolute;top:30px;left:50%;margin-left:-105px;width:210px;height:54px;border-radius:30px;background:#050906}
 .fone .lock>p{font-size:33px}.fone .hora{font-size:262px;margin:0 0 34px}.fone .not{width:100%;padding:22px 26px;gap:22px;margin-bottom:16px}.fone .not span{font-size:30px}.fone .lock .h{font-size:98px;margin:44px 0 40px}.fone .at{font-size:29px}
+.chv .papel{background:linear-gradient(160deg,#24503D,#16332680),#173527;color:#F6EBD2;border-radius:44px;padding:104px 64px 56px;margin-top:18px;border:3px solid rgba(201,162,92,.6);position:relative}.chv .papel:before{content:'';position:absolute;left:50%;top:30px;width:52px;height:52px;margin-left:-26px;border-radius:50%;background:#B98B45;box-shadow:inset 0 0 0 11px #D9B777,inset 0 6px 10px 11px rgba(0,0,0,.45)}.chv .papel .b{color:#F6EBD2}.chv .rot{color:#E2C182}.chv .ck i{border-color:#C9A25C;color:#E2C182;font:700 32px/36px Poppins;text-align:center}.chv .ck li{border-color:rgba(201,162,92,.4)}.chv .dois .v{color:#F6EBD2;border-color:#C9A25C}.chv .dois .v small{color:#E2C182}
+.cordao{position:absolute;left:535px;top:0;width:10px;height:260px;border-radius:5px;background:linear-gradient(90deg,#8a642c,#e0bd7d,#7d5820);z-index:2;box-shadow:6px 8px 10px rgba(0,0,0,.3)}
+.aro{left:196px;top:300px;width:680px;text-align:center;color:#17301F}.aro .h{font-size:186px;line-height:.92}.aro p{font-size:38px;line-height:1.35;margin-top:30px}
+.topo{left:0;top:0;width:1080px;height:760px;background:linear-gradient(rgba(10,30,21,.75),transparent)}
+.bolsa .rot{color:#E2C182}.bolsa .sl .h{margin-top:18px}.boca{left:290px;top:575px;width:500px;text-align:center}.boca .h{font-size:158px;line-height:.98}
+.et{background:linear-gradient(160deg,#FBF1DC,#EFDFC0);color:#17301F;padding:14px 26px;border-radius:8px;box-shadow:0 12px 26px rgba(0,0,0,.45);font-size:30px;line-height:1.35;white-space:nowrap}.et b{display:block}
 .tag{left:328px;top:478px;width:388px;text-align:center;color:#1D3B2E}.tag hr{border:0;border-top:3px solid #C9A25C;width:120px;margin:44px auto}.at{font-family:Poppins;font-weight:600;letter-spacing:0;color:#E2C182}.top .at{font-size:27px}.pe-at{top:1240px;width:1080px;text-align:center;font-size:27px}.dia .at{color:inherit}`;
 (async()=>{
  const b=await chromium.launch(process.env.HTTPS_PROXY?{proxy:{server:process.env.HTTPS_PROXY}}:{});
@@ -95,13 +130,13 @@ const css=`.fx{font-family:Poppins;color:#F6EBD2}.pf,.h{font-family:'Playfair Di
   const erros=await p.evaluate(async([fs,H])=>{await Promise.all([...document.fonts].map(f=>f.load().catch(()=>0)));await document.fonts.ready;
    const er=[...fs.filter(f=>![...document.fonts].some(x=>x.family.replace(/"/g,'')==f&&x.status=='loaded')),...[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src)];
    // mede cada texto pela tinta: margem de 90, pé de 60 e nada de objeto por cima de texto solto
-   const obs=[...document.querySelectorAll('.ob:not([src*="body-liso"])')].map(o=>[o.src.split('/').pop(),o.getBoundingClientRect()]);
+   const obs=[...document.querySelectorAll('.ob:not([src*="body-liso"],[src*="argola"],[src*="/bolsa.png"])')].map(o=>[o.src.split('/').pop(),o.getBoundingClientRect()]);
    const w=document.createTreeWalker(document.querySelector('.fx'),4);let t;while(t=w.nextNode()){if(!t.data.trim()||t.parentElement.closest('svg'))continue;const r=document.createRange();r.selectNodeContents(t);
     for(const q of r.getClientRects()){const i=Math.floor((q.left+q.right)/2/1080);if(q.left<i*1080+84||q.right>(i+1)*1080-88||q.bottom>H-60)er.push('margem: '+t.data);
-     if(!t.parentElement.closest('.papel,.cta'))obs.forEach(([f,o])=>{if(q.left<o.right-20&&q.right>o.left+20&&q.top<o.bottom-20&&q.bottom>o.top+20)er.push(f+' x '+t.data)})}}
+     if(!t.parentElement.closest('.papel,.cta,.et'))obs.forEach(([f,o])=>{if(q.left<o.right-20&&q.right>o.left+20&&q.top<o.bottom-20&&q.bottom>o.top+20)er.push(f+' x '+t.data)})}}
    document.querySelectorAll('.fx,.fx *').forEach(e=>{const f=getComputedStyle(e).fontFamily.replace(/"/g,'');if(!fs.includes(f))er.push('fonte: '+f)});return [...new Set(er)]},[FONTES,H]);
   if(erros.length)console.log(k,'ATENÇÃO',erros);
-  const dir=path.join(__dirname,'..','testes-assinatura',k);fs.mkdirSync(dir,{recursive:true});
+  const dir=a.mes?path.join(__dirname,'../..',a.mes,k):path.join(__dirname,'..','testes-assinatura',k);fs.mkdirSync(dir,{recursive:true});
   for(let n=0;n<a.n;n++)await p.screenshot({path:path.join(dir,`0${n+1}.jpg`),type:'jpeg',quality:92,clip:{x:n*W,y:0,width:W,height:H}});
   console.log(k,'ok')}finally{fs.unlinkSync(tmp);await p.close()}}));
  await b.close();
