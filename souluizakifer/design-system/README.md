@@ -45,3 +45,12 @@ Textos e layouts estão em `fonte/estilos.js`, cores em `fonte/tokens.json`. Pre
 ```bash
 node fonte/gerar.js
 ```
+
+## Referências vistas no Pinterest
+
+- [Carrossel criativo Instagram](https://br.pinterest.com/ideas/carrossel-criativo-instagram/911030918995/)
+- [Carrossel social media](https://br.pinterest.com/ideas/carrossel-social-media/954300729893/)
+- [Carousel Instagram, pasta de regiane9127](https://br.pinterest.com/regiane9127/carousel-instagram/)
+- [Posts Digi.Girls e empreendedorismo](https://br.pinterest.com/digi_girls/posts-digigirls/)
+
+O que aparece mais: foto da própria pessoa na capa, título grande sobre a foto, serifa itálica misturada com letra reta, pessoa recortada com contorno branco e etiquetas coloridas. Os estilos foram desenhados antes de ver estas páginas e não copiam nenhuma delas.
