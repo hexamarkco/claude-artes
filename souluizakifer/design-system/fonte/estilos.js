@@ -1,116 +1,130 @@
-// Texto único usado em todos os estilos. Conteúdo de exemplo: revisar com a Luiza.
-const DIA=[['Manhã','Lancheira, uniforme e o primeiro cliente no WhatsApp.'],['Tarde','Cotação, reunião e corrida até a escola.'],['Noite','Janta, banho e o silêncio que demora a chegar.']];
-const TEMAS=[['Maternidade','sem filtro','sapato'],['Trabalho em casal','eu e o Nick','laptop'],['Nossa casa','em obra','casa'],['Plano de saúde','sem complicação','caneca']];
-const BIO='Mãe de quatro, corretora de planos de saúde e sócia da Kifer Saúde com o Nick.';
-const BIO2='Aqui eu mostro como é tocar tudo isso ao mesmo tempo. Inclusive o que sai do controle.';
-const ARROBA='@souluizakifer';
-const seta=(w=90,c='currentColor')=>`<svg class="seta" width="${w}" viewBox="0 0 90 40" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22C28 16 52 17 82 20M66 6l17 14-15 14"/></svg>`;
-// Objetos (200x200)
-const O={
- caneca:`<path d="M140 78h14c36 0 36 58 0 58h-16" fill="none" stroke="var(--a)" stroke-width="14"/><path d="M40 62h106v76c0 24-14 36-36 36H76c-22 0-36-12-36-36z" fill="var(--a)"/><path d="M118 62h28v76c0 24-14 36-36 36h-8c12-8 16-20 16-36z" fill="var(--ink)" opacity=".18"/><ellipse cx="93" cy="62" rx="53" ry="13" fill="var(--paper)"/><ellipse cx="93" cy="64" rx="43" ry="8" fill="var(--ink)"/><path d="M78 40c-10-12 10-18 0-32M108 40c-10-12 10-18 0-32" stroke="var(--ink)" stroke-width="5" fill="none" stroke-linecap="round" opacity=".5"/>`,
- sapato:`<path d="M26 82c0-10 8-14 16-12l28 8c8 26 30 34 62 40 28 5 42 14 42 34H34c-10 0-12-8-12-18 0-20 4-32 4-52z" fill="var(--b)"/><path d="M130 118c28 5 44 14 44 34h-44c-8-12-8-24 0-34z" fill="var(--paper)"/><path d="M20 146h156c2 14-4 22-16 22H36c-12 0-18-8-16-22z" fill="var(--ink)"/><path d="M78 104l22-16M94 114l20-17M112 120l16-16" stroke="var(--paper)" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="112" r="11" fill="var(--a)"/>`,
- laptop:`<path d="M38 44h124c6 0 10 4 10 10v84H28V54c0-6 4-10 10-10z" fill="var(--ink)"/><path d="M40 56h120v72H40z" fill="var(--paper)"/><path d="M52 70h50v9H52zM52 88h72v7H52zM52 103h60v7H52z" fill="var(--d)"/><circle cx="138" cy="80" r="13" fill="var(--a)"/><path d="M10 138h180l-8 18c-2 5-5 7-10 7H28c-5 0-8-2-10-7z" fill="var(--b)"/><path d="M80 138h40l-4 8H84z" fill="var(--ink)" opacity=".35"/>`,
- casa:`<path d="M42 92h116v84H42z" fill="var(--c)"/><path d="M118 92h40v84h-40z" fill="var(--ink)" opacity=".12"/><path d="M22 98L100 30l78 68-12 12-66-57-66 57z" fill="var(--a)"/><path d="M84 124h34v52H84z" fill="var(--ink)"/><circle cx="110" cy="151" r="4" fill="var(--c)"/><path d="M130 116h18v20h-18zM54 116h18v20H54z" fill="var(--paper)" stroke="var(--ink)" stroke-width="4"/><path d="M160 176V70M184 176V70M160 92h24M160 116h24M160 140h24M160 162h24" stroke="var(--d)" stroke-width="6" stroke-linecap="round"/>`
-};
-const obj=(k,st='')=>`<svg viewBox="0 0 200 200" style="${st}">${O[k]}</svg>`;
-// Cenas que marcam o lugar das fotos reais
-const CENA={
- retrato:`<defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--c)"/><stop offset="1" stop-color="var(--b)"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2=".3"><stop offset="0" stop-color="var(--paper)"/><stop offset="1" stop-color="var(--c)"/></linearGradient></defs><rect width="800" height="1000" fill="url(#g1)"/><circle cx="610" cy="270" r="210" fill="var(--paper)" opacity=".45"/><path d="M400 210c-140 0-196 98-190 224 4 96-46 150-52 262-4 84 40 140 90 160h320c62-24 96-84 82-170-16-98-62-140-58-240 4-138-56-236-192-236z" fill="var(--ink)"/><path d="M336 560h132v130c0 30 80 44 150 80 66 34 92 110 96 230H92c4-120 30-196 96-230 70-36 148-50 148-80z" fill="url(#g2)"/><path d="M336 600c40 50 96 46 132 4v70c-40 34-96 30-132-10z" fill="var(--d)" opacity=".5"/><path d="M286 410c0-96 50-140 116-140s116 46 116 140c0 112-54 196-116 196s-116-84-116-196z" fill="url(#g2)"/><path d="M402 262c-20 70-70 120-128 150-14-110 36-172 128-172 96 0 146 66 130 180-50-30-104-80-130-158z" fill="var(--ink)"/><path d="M188 770c44-24 92-36 124-50 40 70 144 72 186 0 34 14 78 28 120 50 66 34 92 110 96 230H92c4-120 30-196 96-230z" fill="var(--a)"/><path d="M560 744c20 8 40 16 58 26 66 34 92 110 96 230H600c10-90 0-180-40-256z" fill="var(--ink)" opacity=".18"/>`,
- mesa:`<rect width="800" height="1000" fill="var(--c)"/><path d="M0 0h800v620H0z" fill="var(--b)" opacity=".65"/><path d="M90 60h270v360H90z" fill="var(--paper)"/><path d="M90 60h270v360H90zM225 60v360M90 240h270" fill="none" stroke="var(--ink)" stroke-width="14"/><path d="M0 620h800v380H0z" fill="var(--paper)"/><path d="M0 620h800v26H0z" fill="var(--ink)" opacity=".15"/><g transform="translate(270 330) scale(2.4)">${O.laptop}</g><g transform="translate(40 560) scale(1.25)">${O.caneca}</g><g transform="translate(120 760) scale(.95)">${O.sapato}</g>`,
- sapatos:`<rect width="800" height="1000" fill="var(--b)"/><path d="M0 520h800v480H0z" fill="var(--c)"/><path d="M0 520h800v20H0z" fill="var(--ink)" opacity=".18"/><g style="--b:var(--a)"><g transform="translate(40 250) scale(2)">${O.sapato}</g><g transform="translate(420 330) scale(1.6)">${O.sapato}</g></g><g style="--b:var(--d)"><g transform="translate(110 570) scale(1.5)">${O.sapato}</g><g transform="translate(450 640) scale(1.2)">${O.sapato}</g></g>`,
- fila:`<rect width="800" height="1000" fill="var(--b)"/>${[[205,60,1.95],[225,330,1.7],[250,560,1.45],[285,765,1.15]].map(([x,y,k],i)=>`<g style="--b:var(--${i%2?'d':'a'});--a:var(--c)" transform="translate(${x} ${y}) scale(${k})">${O.sapato}</g>`).join('')}`,
- obra:`<rect width="800" height="1000" fill="var(--c)"/><circle cx="620" cy="220" r="120" fill="var(--paper)"/><path d="M0 760c200-60 500-60 800 0v240H0z" fill="var(--d)"/><g transform="translate(90 200) scale(3.2)">${O.casa}</g>`
-};
-const foto=(k,st,tag='foto real aqui')=>`<div class="foto" style="${st}"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">${CENA[k]}</svg>${tag?`<i>${tag}</i>`:''}</div>`;
-const P=(st,h,cl='')=>`<div class="${cl}" style="position:absolute;${st}">${h}</div>`;
-
+// Cada estilo devolve UMA faixa contínua de 6480 x 1350, cortada depois em 6 lâminas de 1080.
+// Texto de exemplo: revisar com a Luiza.
+const W=1080,LIST=[['Maternidade','sem filtro'],['Trabalho em casal','eu e o Nick'],['Nossa casa','em obra'],['Plano de saúde','sem complicação']];
+const BIO='Mãe de quatro, corretora de planos de saúde e <b>sócia da Kifer Saúde</b> com o Nick.';
+const A=(n,x,y,w,h,c='',st='')=>`<div class="ab ${c}" style="left:${n*W+x}px;top:${y}px;${w?`width:${w}px;`:''}${st}">${h}</div>`;
+const fit=(t,w,st='')=>`<span class="fit" data-w="${w}" style="${st}">${t}</span>`;
+// Foto que nasce 135 px antes do corte e se dissolve sobre a anterior
+const foto=(f,n,o={})=>`<div class="ft" style="left:${n*W-(n?170:135)}px;width:1420px;${n?'-webkit-mask-image:linear-gradient(90deg,transparent,#000 340px);':''}"><img src="${f}.jpg" style="width:1420px;top:${o.y||0}px;${o.st||''}"></div>`;
+const MUL='left:-135px;top:-215px;width:1420px;height:auto';
+const mulher=(f='mulher-casa-recorte')=>`<img class="ab rec" src="${f}.png" style="${MUL}">`;
+const obj=(f,x,y,w,o={})=>`<div class="ab" style="left:${x}px;top:${y}px;width:${w}px">${o.s===0?'':`<i class="sb" style="bottom:${o.sb||-14}px"></i>`}<img class="ob" src="${f}.png" style="width:100%;transform:rotate(${o.r||0}deg) scaleX(${o.fx||1});${o.st||''}"></div>`;
+const tom=()=>'<div class="tom"></div>';
+const esc=(n,st)=>`<div class="ab" style="left:${n*W}px;top:0;width:1500px;height:1350px;-webkit-mask-image:linear-gradient(90deg,#000 720px,transparent);${st}"></div>`;
+const baixo=(a=640)=>`<div class="ab" style="left:0;bottom:0;width:6480px;height:${a}px;background:linear-gradient(transparent,var(--bg))"></div>`;
+const alto=(a=640,op=.8)=>`<div class="ab" style="left:780px;top:0;width:5700px;height:${a}px;opacity:${op};background:linear-gradient(var(--bg),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 700px)"></div>`;
+const grao='<div class="grao"></div>';
+const cenas=(m='')=>foto('mulher-casa'+m,0,{y:-215})+foto('mesa'+m,1,{y:-240})+foto('tenis'+m,2,{y:-300})+foto('sala'+m,3,{y:-240})+foto('tenis-esc',4,{y:-300})+foto('sala'+m,5,{y:-240,st:'transform:scaleX(-1);'});
 const E={};
-/* 1. MURAL */
+
+/* 1. PALAVRA GIGANTE */
 {
- const ima=(x,y,c='a',r=30)=>`<div class="ima" style="left:${x}px;top:${y}px;width:${r*2}px;height:${r*2}px;background-color:var(--${c})"></div>`;
- const letras=(t,st,z=150)=>{const cs=['a','d','ink','a','d'],rs=[-7,4,-3,8,-5,3];let i=0;return `<div class="letras" style="${st};font-size:${z}px">`+[...t].map(ch=>ch==' '?'<b style="width:.35em"></b>':`<b style="color:var(--${cs[i%5]});transform:rotate(${rs[i++%6]}deg)">${ch}</b>`).join('')+'</div>'};
- const papel=(st,h,cl='')=>`<div class="papel ${cl}" style="${st}">${h}</div>`;
- const g=(x,y,s,c,saia)=>`<g transform="translate(${x} ${y}) scale(${s})" stroke="var(--${c})" stroke-width="${9/s}" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-90" r="34"/>${saia?'<path d="M-34-96c-14 20-14 46-20 60M34-96c14 20 14 46 20 60"/>':'<path d="M-30-110l8-20 10 14 10-18 12 18 14-12 4 22"/>'}<path d="M-12-94v2M12-94v2M-14-78c8 10 20 10 28 0"/>${saia?'<path d="M0-56L-38 40H38ZM-16 40v50M16 40v50"/>':'<path d="M0-56V34M0 34l-24 56M0 34l24 56"/>'}<path d="M-54-6L0-28 54-6"/></g>`;
- const desenho=`<svg viewBox="0 0 800 420" width="100%" style="filter:url(#giz);display:block"><g fill="none" stroke-linecap="round"><path d="M20 390c120-14 240 8 380-4s260-6 380 2" stroke="var(--d)" stroke-width="14"/><circle cx="725" cy="70" r="36" stroke="var(--b)" stroke-width="14"/><path d="M725 12V-4M668 70h-18M684 28l-12-12M684 112l-12 12M766 112l12 12" stroke="var(--b)" stroke-width="12"/></g>${g(110,270,1.25,'a',1)}${g(250,290,1.12,'ink',0)}${g(385,322,.72,'d',1)}${g(485,336,.6,'a',0)}${g(575,346,.5,'ink',1)}${g(655,354,.42,'d',0)}</svg>`;
- E.mural={css:`
- .mural{background:linear-gradient(100deg,rgba(255,255,255,.28),transparent 30%,transparent 75%,rgba(0,0,0,.07)),var(--bg);font-family:'Patrick Hand';font-weight:400}
- .mural .papel{position:absolute;background:var(--paper);box-shadow:0 3px 4px rgba(0,0,0,.12),0 22px 34px rgba(0,0,0,.17);padding:64px 60px}
- .mural .pauta{background-image:repeating-linear-gradient(transparent 0 75px,color-mix(in srgb,var(--b) 55%,transparent) 75px 78px);background-position:0 42px}
- .mural .ima{position:absolute;border-radius:50%;background-image:radial-gradient(circle at 34% 28%,rgba(255,255,255,.75),transparent 34%);box-shadow:0 7px 8px rgba(0,0,0,.28),inset 0 -7px 9px rgba(0,0,0,.18)}
- .mural .letras{position:absolute;display:flex;font-family:'Bagel Fat One';line-height:1;font-weight:400;white-space:nowrap}
- .mural .letras b{font-weight:400;display:inline-block;text-shadow:-2px -2px 0 rgba(255,255,255,.55),0 5px 0 rgba(0,0,0,.2),0 11px 9px rgba(0,0,0,.25)}
- .mural .h{font-size:98px;line-height:1;letter-spacing:-1px}.mural .t{font-size:58px;line-height:1.16}
- .mural .post{position:absolute;padding:34px 30px;width:404px;height:404px;box-shadow:0 20px 26px rgba(0,0,0,.18)}`,
- s:()=>[
-  letras('LUIZA','left:92px;top:92px',236)+papel('left:90px;top:362px;width:900px;transform:rotate(-1.6deg);padding:70px 64px 30px',`<div class="h">Quatro filhos, uma empresa e zero rotina perfeita.</div><div style="margin-top:34px">${desenho}</div>`)+ima(505,340,'a')+P('right:96px;bottom:56px;font-size:50px;display:flex;gap:18px;align-items:center','arrasta '+seta()),
-  papel('left:90px;top:96px;width:560px;height:690px;padding:34px 34px 0;transform:rotate(-3deg)',foto('retrato','position:relative;width:492px;height:530px')+'<div class="t" style="margin-top:24px;text-align:center">essa sou eu!</div>')+ima(340,70,'d')+letras('OI!','left:706px;top:170px;transform:rotate(6deg)',190)+papel('left:200px;top:760px;width:790px;transform:rotate(1.4deg);padding:62px 60px',`<div class="t">${BIO}</div><div class="t" style="margin-top:28px;color:var(--${'a'})">E sim, eu perco o tupperware também.</div>`)+ima(570,732,'a'),
-  letras('HOJE TEM','left:92px;top:92px',150)+papel('left:90px;top:290px;width:900px;height:930px;transform:rotate(.8deg);padding:58px 64px','<div class="t" style="line-height:78px">'+DIA.map(d=>`<div style="margin-bottom:78px"><span style="color:var(--a);font-size:78px">${d[0]}</span><br>${d[1]}</div>`).join('')+'</div>','pauta')+ima(140,266,'a')+ima(880,276,'d'),
-  papel('left:110px;top:210px;width:860px;transform:rotate(-2deg);padding:96px 72px 88px','<div style="font-size:134px;line-height:.93;letter-spacing:-3px">Eu não dou conta de tudo.</div><div style="font-size:84px;line-height:1.02;margin-top:52px;color:var(--a)">Eu escolho o que vem primeiro.</div>')+ima(505,180,'d')+`<svg style="position:absolute;left:640px;top:985px;filter:url(#giz)" width="330" viewBox="0 0 330 270" fill="none" stroke="var(--a)" stroke-width="17" stroke-linecap="round"><path d="M165 235C20 140 20 40 90 35c40-3 66 28 75 58 9-30 38-62 78-58 70 7 66 110-78 200z"/><path d="M96 90l52 88M140 72l58 98M206 66l26 52" opacity=".7"/></svg>`,
-  letras('POR AQUI','left:92px;top:92px',150)+TEMAS.map((t,i)=>`<div class="post" style="left:${[92,560,120,574][i]}px;top:${[304,342,776,806][i]}px;background:var(--${['paper','b','c','paper'][i]});transform:rotate(${[-3,2,2.5,-2][i]}deg)">${obj(t[2],'width:186px;display:block;margin:0 auto 4px')}<div style="font-size:50px;line-height:1">${t[0]}<br><span style="opacity:.8;font-size:44px">${t[1]}</span></div></div>`+ima([270,740,300,752][i],[284,316,752,786][i],['a','d','d','a'][i],25)).join(''),
-  letras('E VOCÊ?','left:92px;top:120px',210)+papel('left:90px;top:390px;width:900px;transform:rotate(1.4deg);padding:74px 66px 64px','<div class="h" style="font-size:112px">Equilibra quantos pratinhos por dia?</div><div class="t" style="margin-top:48px">Me conta aqui nos comentários. Se o seu também cai de vez em quando, fica.</div>')+ima(505,364,'d')+letras(ARROBA.slice(1),'left:92px;bottom:92px',104)
- ]};
+ const fita=(t,n,x,y,r=-5,s=54)=>A(n,x,y,0,`<span class="fita" style="font-size:${s}px">${t}</span>`,'',`transform:rotate(${r}deg)`);
+ const selo=(n,x,y)=>`<svg class="ab" style="left:${n*W+x}px;top:${y}px" width="180" viewBox="0 0 180 180"><path id="ar${n}" d="M90 90m-66 0a66 66 0 1 1 132 0a66 66 0 1 1-132 0" fill="none"/><text font-family="Inter Tight" font-weight="700" font-size="21.5" letter-spacing="2.6" fill="var(--txt)"><textPath href="#ar${n}">LUIZA KIFER · MÃE DE QUATRO ·</textPath></text></svg>`;
+ const faixa=(x,y,r,t)=>`<div class="ab faixa" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)">${t}</div>`;
+ E.palavra={css:`.palavra{font-family:'Inter Tight';font-weight:700;letter-spacing:-.045em;line-height:.9}.palavra .p{font-size:88px}.palavra .t{font-size:46px;font-weight:500;letter-spacing:-.02em;line-height:1.28}
+ .fita{display:inline-block;background:var(--ac);color:var(--onAc);padding:14px 26px 18px;outline:2px solid color-mix(in srgb,var(--onAc) 65%,transparent);outline-offset:-1px;white-space:nowrap}
+ .faixa{background:var(--ac);color:var(--onAc);font-size:46px;padding:16px 0 20px;white-space:nowrap;width:1240px;overflow:hidden;padding-left:44px;letter-spacing:-.03em}.palavra .ass{font-family:'Monsieur La Doulaise';font-weight:400;letter-spacing:0;line-height:1}`,
+ h:()=>cenas()+tom()+baixo(520)+alto(700,.75)
+  +mulher()+esc(0,'background:linear-gradient(transparent 50%,color-mix(in srgb,var(--bg) 85%,transparent)),linear-gradient(90deg,color-mix(in srgb,var(--bg) 78%,transparent),transparent 34%)')
+  +A(0,84,636,0,'Eu<br>tenho<br>quatro','p','font-size:80px')+A(0,78,840,0,fit('filhos',880))+mulher('mulher-casa-maos')
+  +A(0,96,1190,0,'Luiza Kifer','ass','font-size:104px')+fita('e nenhum veio',0,560,1130)+fita('com manual',0,640,1215)+selo(0,820,120)
+  +A(1,90,120,0,'Prazer,','p')+A(1,80,200,0,fit('Luiza',800))+A(1,90,1010,700,BIO,'t')
+  +obj('tenis-solto',1950,960,560,{r:-7})
+  +A(2,330,130,0,'Quatro pares<br>de tênis','p')+A(2,322,290,0,fit('na porta',690))+fita('e a reunião já começou',2,350,560,-4)
+  +obj('carrinho',2960,1010,540,{r:3})
+  +A(3,330,130,0,'Eu não dou<br>conta','p')+A(3,322,290,0,fit('de tudo',690))+faixa(3560,610,-4,'eu escolho o que vem primeiro')
+  +A(4,250,120,0,'Por aqui','p')+A(4,242,200,0,fit('você vê',640))+LIST.map((l,i)=>A(4,110,740+i*118,0,`${l[0]} <span style="font-weight:400;opacity:.8">${l[1]}</span>`,'',`font-size:50px;line-height:1.1`)).join('')
+  +obj('urso',5180,800,470,{r:-4})
+  +A(5,330,130,0,'E na sua casa,<br>quem','p')+A(5,322,290,0,fit('manda?',690))+fita('me conta nos comentários',5,330,600,-4,48)+A(5,420,1150,0,'@souluizakifer','t')+grao};
 }
-/* 2. REVISTA */
-E.revista={css:`
- .revista{background:var(--paper);font-family:Figtree}.revista .m{font-family:'Bodoni Moda';font-variation-settings:'opsz' 20;line-height:.95;letter-spacing:-.035em}
- .revista .t{font-size:40px;line-height:1.38}.revista em{font-family:'Bodoni Moda';font-style:italic;font-weight:400;font-variation-settings:'opsz' 18}`,
- s:()=>[
-  foto('retrato','inset:0;width:1080px;height:1350px','')+P('left:0;right:0;top:44px;text-align:center;font-size:338px;font-weight:700;color:var(--a);line-height:.9;letter-spacing:-.045em','LUIZA','m')+P('left:0;right:0;bottom:0;height:640px;background:linear-gradient(transparent,var(--ink) 78%)','')+P('left:90px;bottom:176px;width:900px;font-size:94px;font-weight:700;color:var(--paper);line-height:1','Quatro filhos, uma empresa e zero rotina perfeita.','m')+P('left:90px;right:90px;bottom:88px;display:flex;justify-content:space-between;font-size:36px;color:var(--paper);align-items:center',`<span>Edição de estreia</span>${seta()}`)+P('right:90px;top:430px;background:var(--paper);font-size:26px;padding:8px 18px;border-radius:30px','foto real aqui'),
-  foto('mesa','left:0;top:0;width:1080px;height:640px')+P('left:90px;top:700px;font-size:150px;font-weight:700;color:var(--a)','Prazer.','m')+P('left:90px;top:890px;width:430px',BIO,'t')+P('left:560px;top:890px;width:430px',BIO2,'t'),
-  P('inset:0;background:var(--bg)','')+P('left:90px;top:96px;font-size:148px;font-weight:700;width:900px','Um dia qualquer','m')+DIA.map((d,i)=>P(`left:90px;right:90px;top:${450+i*270}px;border-top:3px solid var(--ink);padding-top:34px;display:grid;grid-template-columns:350px 1fr`,`<em style="font-size:92px;line-height:.9;color:var(--a)">${d[0]}</em><span class="t">${d[1]}</span>`)).join(''),
-  P('inset:0;background:var(--a)','')+P('left:82px;top:60px;font-size:420px;font-weight:700;color:var(--b);height:240px','“','m')+P('left:90px;top:330px;width:900px;font-size:158px;font-weight:700;color:var(--onA)','Eu não dou conta de tudo.','m')+P('left:90px;bottom:110px;width:800px;color:var(--onA)','<em style="font-size:82px;line-height:1.08">Eu escolho o que vem primeiro.</em>'),
-  P('left:90px;top:90px;font-size:152px;font-weight:700;color:var(--a)','Nesta edição','m')+TEMAS.map((t,i)=>P(`left:90px;width:560px;top:${494+i*184}px;border-top:3px solid var(--ink);padding-top:24px`,`<div class="m" style="font-size:60px;font-weight:700;line-height:1">${t[0]}</div><em style="font-size:46px">${t[1]}</em>`)).join('')+foto('fila','right:0;top:494px;width:366px;height:856px',''),
-  foto('obra','inset:0;width:1080px;height:660px')+P('left:0;right:0;top:660px;bottom:0;background:var(--bg)','')+P('left:90px;top:726px;width:900px;font-size:106px;font-weight:700;line-height:1','E você, equilibra quantos pratinhos?','m')+P('left:90px;right:90px;bottom:92px;display:flex;justify-content:space-between;font-size:38px','<span>Me conta nos comentários</span><b>'+ARROBA+'</b>')
- ]};
-/* 3. CARTAZ */
+/* 2. ESTÚDIO (funciona sem nenhuma foto de fundo) */
 {
- const F=(t,c,st='')=>`<div class="fit" style="color:var(--${c});${st}"><span>${t}</span></div>`;
- const prato=(x,y,r,c,c2)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--${c})"/><circle cx="${x}" cy="${y}" r="${r*.62}" fill="none" stroke="var(--${c2})" stroke-width="${r*.07}"/>`;
- const lado=(x,y,w,c,rot)=>`<g transform="translate(${x} ${y}) rotate(${rot})"><path d="M${-w} -14H${w}C${w*.8} 22 ${w*.45} 40 ${w*.3} 40H${-w*.3}C${-w*.45} 40 ${-w*.8} 22 ${-w} -14Z" fill="var(--${c})"/><path d="M${-w} -14H${w}l-${w*.05} 11H${-w*.95}z" fill="var(--ink)" opacity=".25"/></g>`;
- E.cartaz={css:`
- .cartaz{background:var(--bg);font-family:Rubik;font-weight:600}.cartaz .k{font-family:'Dela Gothic One';line-height:1;letter-spacing:-.03em;font-weight:400}
- .cartaz .fit{font-family:'Dela Gothic One';line-height:.98;letter-spacing:-.035em;white-space:nowrap;width:920px;font-weight:400}.cartaz .fit span{display:inline-block}
- .cartaz .t{font-size:46px;line-height:1.25}`,
- s:()=>[
-  P('left:80px;top:84px',F('QUATRO','a')+F('FILHOS,','a')+'<div style="height:14px"></div>'+F('UMA EMPRESA','ink')+F('E ZERO ROTINA','ink')+F('PERFEITA.','ink'))+`<svg style="position:absolute;left:0;bottom:0" width="1080" height="490" viewBox="0 0 1080 490">${prato(200,280,215,'a','bg')}${prato(545,350,160,'b','ink')}${prato(800,400,115,'c','a')}${prato(985,440,82,'d','ink')}</svg>`+P('right:80px;bottom:255px;color:var(--ink)',seta(130)),
-  P('inset:0;background:var(--a)','')+P('left:80px;top:84px',F('PRAZER,','b')+F('LUIZA.','onA'))+P('left:80px;top:690px;width:900px;color:var(--onA);font-size:56px;line-height:1.2',BIO)+P('left:80px;bottom:96px;width:620px;color:var(--b)',BIO2.split('. ')[0]+'.','t')+`<svg style="position:absolute;right:-70px;bottom:-80px" width="400" viewBox="0 0 400 400">${prato(200,200,195,'b','a')}</svg>`,
-  DIA.map((d,i)=>P(`left:0;right:0;top:${i*450}px;height:450px;background:var(--${['b','bg','a'][i]});color:var(--${i==2?'onA':'ink'});padding:62px 80px`,`<div class="k" style="font-size:150px">${d[0].toUpperCase()}</div><div class="t" style="margin-top:28px;width:800px;font-size:52px">${d[1]}</div>`)).join(''),
-  P('inset:0;background:var(--b)','')+P('left:80px;top:90px',F('EU NÃO','ink')+F('DOU CONTA','ink')+F('DE TUDO.','a'))+`<svg style="position:absolute;left:0;top:560px" width="1080" height="400" viewBox="0 0 1080 400">${prato(190,200,150,'a','b')}${prato(480,215,125,'c','a')}${prato(725,230,100,'d','ink')}<g transform="translate(925 250) rotate(18)"><path d="M-8-86A86 86 0 0 0-30 80L-6 30-26 4 6-30Z" fill="var(--ink)"/><path d="M22-84A86 86 0 0 1 4 86L30 34 8 6 40-28Z" fill="var(--ink)"/></g></svg>`+P('left:80px;bottom:100px;width:900px;font-size:86px;line-height:1.12','Eu escolho o que vem primeiro.','k'),
-  TEMAS.map((t,i)=>P(`left:${i%2*540}px;top:${(i>>1)*675}px;width:540px;height:675px;background:var(--${['bg','b','c','a'][i]});color:var(--${i==3?'onA':'ink'});padding:54px 46px 0`,`<div class="k" style="font-size:${i==1?56:i==0?48:60}px;line-height:1.16">${t[0].toUpperCase()}</div><div style="font-size:42px;margin-top:16px">${t[1]}</div>`+(i==3?`<svg viewBox="0 0 200 200" style="position:absolute;right:40px;bottom:36px;width:300px;--a:var(--b)">${O[t[2]]}</svg>`:obj(t[2],'position:absolute;right:40px;bottom:36px;width:320px'+(i==1?';--b:var(--d)':i==0?';--b:var(--c);--paper:var(--b)':';--c:var(--bg)'))))).join(''),
-  `<svg style="position:absolute;left:0;top:0" width="1080" height="700" viewBox="0 0 1080 700"><g stroke="var(--ink)" stroke-width="13" stroke-linecap="round"><path d="M170 700L190 250M420 700L410 150M660 700L670 310M900 700L880 200"/></g>${lado(190,220,150,'a',-9)}${lado(410,120,130,'c',7)}${lado(670,282,115,'b',-6)}${lado(880,172,125,'d',10)}</svg>`+P('left:0;right:0;top:640px;bottom:0;background:var(--a)','')+P('left:80px;top:708px',F('QUANTOS','b')+F('PRATINHOS','onA')+F('VOCÊ EQUILIBRA?','onA'))+P('left:80px;right:80px;bottom:82px;color:var(--onA);display:flex;justify-content:space-between;font-size:38px','<span>Me conta nos comentários</span><span>'+ARROBA+'</span>')
- ]};
+ const et=(t,n,x,y,s=66,r=-1.5)=>A(n,x,y,0,`<span class="et" style="font-size:${s}px">${t}</span>`,'',`transform:rotate(${r}deg)`);
+ const cab=n=>A(n,0,56,W,'<b>Luiza Kifer</b> | Família e Negócio','cab');
+ E.estudio={css:`.estudio{font-family:'Instrument Sans';font-weight:400;letter-spacing:-.035em;line-height:1.02;background:var(--bg)}
+ .estudio .fundo{position:absolute;inset:0;background:radial-gradient(1500px 900px at 900px 950px,var(--bg2),transparent 75%),radial-gradient(1500px 900px at 3000px 900px,var(--bg2),transparent 75%),radial-gradient(1700px 900px at 5300px 950px,var(--bg2),transparent 75%)}
+ .estudio .lin{position:absolute;inset:0;background:repeating-linear-gradient(rgba(0,0,0,.05) 0 2px,transparent 2px 7px)}
+ .estudio .i{font-family:'Playfair Display';font-style:italic;font-weight:700;letter-spacing:-.045em;line-height:.86}.estudio .g{position:absolute;font-family:'Playfair Display';font-style:italic;font-weight:700;white-space:nowrap;letter-spacing:-.05em;line-height:1;color:var(--ac2);opacity:.2}
+ .estudio .p{font-size:70px}.estudio .t{font-size:46px;line-height:1.3;letter-spacing:-.02em}.cab{text-align:center;font-size:27px;font-style:italic;letter-spacing:-.01em}.et{display:inline-block;background:var(--ac);color:var(--onAc);font-style:italic;font-weight:700;padding:14px 26px 18px;outline:2px solid color-mix(in srgb,var(--onAc) 70%,transparent);white-space:nowrap}`,
+ h:()=>`<div class="fundo"></div><div class="lin"></div><div class="g" style="left:700px;top:560px;font-size:800px">família, trabalho</div>`+[0,1,2,3,4,5].map(cab).join('')
+  +`<img class="ab rec" src="mulher-casa-recorte.png" style="left:-215px;top:118px;width:1420px">`
+  +A(0,150,136,0,'Eu tenho <i>quatro</i>','p')+A(0,140,196,0,fit('filhos',620),'i')
+  +et('e nenhum veio com manual',0,150,424,58)
+  +obj('caneca',800,880,600,{r:5})
+  +A(1,150,150,0,'Prazer, eu sou a','p')+A(1,140,210,0,fit('Luiza',640),'i')+A(1,420,560,560,BIO,'t')
+  +obj('tenis-solto',1760,870,800,{r:-6})
+  +A(2,150,150,0,'Quatro pares de tênis','p')+A(2,140,215,0,fit('na porta',760),'i')+et('e a reunião já começou',2,170,500,62)
+  +obj('carrinho',2850,840,780,{r:4})
+  +A(3,150,150,0,'Eu <b>não</b> dou conta','p')+A(3,140,215,0,fit('de tudo',760),'i')+et('eu escolho o que vem primeiro',3,130,530,54)
+  +obj('caneca',4110,1010,400,{r:-8,fx:-1})
+  +A(4,150,150,0,'Por aqui você vai','p')+A(4,140,205,0,fit('ver',430),'i')+LIST.map((l,i)=>A(4,150,540+i*92,0,`<b>${l[0]}</b> <i>${l[1]}</i>`,'','font-size:45px')).join('')
+  +obj('urso',5170,790,540,{r:-3})
+  +A(5,150,150,0,'E na sua casa, quem','p')+A(5,140,205,0,fit('manda?',760),'i')+et('me conta nos comentários',5,240,560,54)+A(5,520,1180,0,'<b>@souluizakifer</b>','t')+grao};
 }
-/* 4. RECORTE */
+/* 3. CAMADAS */
 {
- const arco=(x,y,w,h,c)=>`<path d="M${x-w/2} ${y}V${y-h+w/2}C${x-w/2} ${y-h-w*.06} ${x+w*.47} ${y-h-w*.1} ${x+w/2} ${y-h+w/2}L${x+w*.52} ${y}Z" fill="var(--${c})"/>`;
- const cab=(x,y,r,c)=>`<path d="M${x-r} ${y}c${-r*.05} ${-r*.7} ${r*.5} ${-r*1.08} ${r*1.05} ${-r}s${r} ${r*.5} ${r*.93} ${r*1.05}-${r*.5} ${r*.97}-${r*1.02} ${r*.93}-${r*.95}-${r*.4}-${r*.96}-${r*.98}z" fill="var(--${c})"/>`;
- const folha=(x,y,s,rot,c)=>`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M0 0C-16-40-70-44-78-88c34-6 58 14 70 36-8-44-60-60-56-112 38 6 54 38 60 66 0-40-24-78 4-124 28 46 8 84 8 124 8-30 24-60 60-66 4 52-46 68-54 112 12-22 36-42 70-36-8 44-60 48-76 88z" fill="var(--${c})"/></g>`;
- const sol=(x,y,r,c)=>`<g fill="var(--${c})">${[...Array(12)].map((_,i)=>`<path transform="translate(${x} ${y}) rotate(${i*30+(i%2)*4})" d="M${-r*.13} ${-r*1.12}L${r*.03} ${-r*1.62}L${r*.15} ${-r*1.1}z"/>`).join('')}</g>`+cab(x,y,r,c);
- const lua=(x,y,r,c)=>`<path transform="translate(${x} ${y}) rotate(-20)" d="M${r*.3} ${-r}C${-r*.9} ${-r} ${-r*1.2} ${r*.3} ${-r*.5} ${r*.8}S${r*.8} ${r*.9} ${r} ${r*.3}C${r*.3} ${r*.6} ${-r*.3} ${r*.2} ${-r*.25} ${-r*.3}S0 ${-r*.8} ${r*.3} ${-r}z" fill="var(--${c})"/>`;
- const sv=(h,st='')=>`<svg class="rec" style="position:absolute;inset:0;${st}" width="1080" height="1350" viewBox="0 0 1080 1350">${h}</svg>`;
- const familia=(dy=0)=>`<g transform="translate(0 ${dy})">${cab(300,752,100,'b')}${arco(300,1360,430,530,'a')}${cab(300,752,100,'b')}${cab(530,928,66,'c')}${arco(530,1360,200,356,'b')}${cab(530,928,66,'c')}${cab(706,1002,56,'a')}${arco(706,1360,168,292,'c')}${cab(706,1002,56,'a')}${cab(852,1076,47,'b')}${arco(852,1360,140,228,'d')}${cab(852,1076,47,'b')}${cab(976,1144,40,'c')}${arco(976,1360,120,166,'a')}${cab(976,1144,40,'c')}</g>`;
- E.recorte={css:`
- .recorte{background:var(--bg);font-family:Outfit}.recorte .m{font-family:Gloock;line-height:1;letter-spacing:-.015em}
- .recorte .rec path{filter:drop-shadow(0 5px 4px rgba(0,0,0,.16))}.recorte .t{font-size:46px;line-height:1.3}`,
- s:()=>[
-  sv(sol(880,690,82,'c')+familia())+P('left:90px;top:88px;width:900px;font-size:116px','Quatro filhos, uma empresa e zero rotina perfeita.','m'),
-  P('inset:0;background:var(--paper)','')+sv(`<path d="M600 0C560 160 640 300 560 420S640 700 780 720 980 640 1080 700V0z" fill="var(--b)"/>`+folha(1010,1370,2.1,-8,'d')+folha(840,1390,1.5,12,'a'))+foto('retrato','left:660px;top:120px;width:330px;height:460px;border-radius:165px 165px 0 0')+P('left:90px;top:200px;font-size:172px;width:500px','Oi, eu sou a Luiza','m')+P('left:90px;top:800px;width:640px',BIO+'<br><br>'+BIO2.split('. ')[0]+'.','t'),
-  DIA.map((d,i)=>P(`left:0;right:0;top:${i*450}px;height:450px;background:var(--${['bg','c','a'][i]})`,'')).join('')+sv(`<path d="M0 450c180-46 330 26 540-6s380-30 540 4v30H0z" fill="var(--c)"/><path d="M0 900c200 34 330-40 560-8s360 24 520-10v40H0z" fill="var(--a)"/>`+sol(850,250,92,'b')+sol(850,664,106,'paper')+lua(850,1130,120,'c'))+DIA.map((d,i)=>P(`left:90px;top:${[86,526,980][i]}px;width:560px;color:var(--${i==2?'onA':'ink'})`,`<div class="m" style="font-size:118px">${d[0]}</div><div class="t" style="margin-top:18px">${d[1]}</div>`)).join(''),
-  P('inset:0;background:var(--a)','')+sv(folha(90,1390,2.5,18,'d')+folha(330,1410,1.8,-6,'b')+folha(1010,1400,2.8,-16,'c')+folha(780,1410,1.7,6,'d'))+P('left:90px;top:120px;width:900px;font-size:180px;color:var(--onA);line-height:.96','Eu não dou conta de tudo.','m')+P('left:90px;top:720px;width:820px;font-size:72px;color:var(--c);line-height:1.1','Eu escolho o que vem primeiro.','m'),
-  P('left:90px;top:88px;font-size:124px;width:900px','O que você vai ver aqui','m')+TEMAS.map((t,i)=>{const c=['c','paper','d','b'][i];return P(`left:${90+i%2*465}px;top:${400+(i>>1)*440}px;width:435px`,`<svg class="rec" viewBox="0 0 435 270" width="435"><path d="M${[20,40,10,34][i]} 24C120-8 320 20 ${[420,404,428,410][i]} 10c14 80-10 160 4 236-130 24-280-8-410 10C0 180 30 100 ${[20,40,10,34][i]} 24z" fill="var(--${c})"/></svg><svg viewBox="0 0 200 200" style="position:absolute;left:112px;top:24px;width:215px;${i==3?'--a:var(--ink);':i==2?'--d:var(--ink);':''}">${O[t[2]]}</svg><div class="m" style="font-size:50px;margin-top:6px">${t[0]}</div><div style="font-size:38px;margin-top:8px">${t[1]}</div>`)}).join(''),
-  P('inset:0;background:var(--paper)','')+sv(familia(70))+P('left:90px;top:96px;width:900px;font-size:128px','E você, equilibra quantos pratinhos?','m')+P('left:510px;top:690px;width:480px;text-align:right','Me conta nos comentários<br><b>'+ARROBA+'</b>','t')
- ]};
+ const ic={casa:'M4 13L16 4l12 9v15H4zM12 28v-9h8v9',agenda:'M4 7h24v21H4zM4 13h24M10 3v6M22 3v6',escola:'M3 12l13-7 13 7-13 7zM8 15v8c5 4 11 4 16 0v-8',chat:'M4 5h24v17H14l-7 6v-6H4z',jantar:'M4 18h24c0 6-5 10-12 10S4 24 4 18zM11 13c-3-4 3-5 0-9M20 13c-3-4 3-5 0-9',lua:'M21 4a13 13 0 1 0 8 17A11 11 0 0 1 21 4z'};
+ const menu=(n,x,y,l,g=92)=>l.map(([k,t],i)=>A(n,x,y+i*g,0,`<svg width="46" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${ic[k]}"/></svg><span>${t}</span>`,'mn')).join('');
+ const el=(x,y,w,h,r,o=.13)=>`<div class="ab" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:50%;transform:rotate(${r}deg);background:linear-gradient(100deg,color-mix(in srgb,var(--ac) 75%,transparent),color-mix(in srgb,var(--txt) 60%,transparent));opacity:${o}"></div>`;
+ const cr=n=>A(n,0,70,W,'LUIZA KIFER | MÃE E EMPREENDEDORA','cr')+A(n,0,1262,W,'LUIZA KIFER | MÃE E EMPREENDEDORA','cr');
+ const pil=(t,n,x,y)=>A(n,x,y,0,`<span class="pil">${t}</span>`);
+ E.camadas={css:`.camadas{font-family:Figtree}.camadas .s{font-family:'Instrument Serif';letter-spacing:-.055em;line-height:.84}.camadas .t{font-size:44px;line-height:1.35}
+ .cr{text-align:center;font-size:20px;letter-spacing:.3em;opacity:.75}.mn{display:flex;gap:26px;align-items:center;font-size:36px;opacity:.72;white-space:nowrap}.pil{display:inline-block;border:2px solid color-mix(in srgb,var(--txt) 75%,transparent);border-radius:20px;padding:14px 28px 17px;font-size:44px;white-space:nowrap}`,
+ h:()=>cenas()+tom()+baixo(760)+alto(760,.7)+esc(0,'background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 60%,transparent),transparent 60%)')
+  +el(-260,180,2100,820,-14)+menu(0,110,300,[['casa','Casa arrumada'],['agenda','Agenda do dia'],['escola','Buscar na escola'],['chat','Responder cliente'],['jantar','Fazer o jantar']])
+  +mulher()+esc(0,'background:linear-gradient(transparent 48%,var(--bg) 96%)')
+  +el(1500,620,2000,760,12,.12)+el(3000,120,1900,800,-10,.11)+el(4600,560,2100,760,10,.13)
+  +A(0,0,846,W,'quatro <i>filhos</i><br>uma empresa','s','font-size:176px;text-align:center')+A(0,0,1172,W,'<span class="pil">e nenhum veio <b>com manual</b></span>','','text-align:center')
+  +A(1,110,190,860,'prazer,<br>eu sou a <i>Luiza</i>','s','font-size:180px')+A(1,110,1010,690,BIO,'t')
+  +obj('tenis-solto',1960,930,540,{r:-6})
+  +A(2,110,190,900,'quatro pares<br>de tênis <i>na porta</i>','s','font-size:166px')+pil('e a reunião <b>já começou</b>',2,110,520)
+  +obj('carrinho',2970,1010,520,{r:3})
+  +A(3,110,190,900,'eu não dou<br>conta de <i>tudo</i>','s','font-size:180px')+pil('eu escolho <b>o que vem primeiro</b>',3,110,550)
+  +obj('caneca',4130,960,380,{r:-6,fx:-1})
+  +A(4,110,190,900,'por aqui<br><i>você vai ver</i>','s','font-size:180px')+menu(4,250,590,[['casa','Maternidade <b>sem filtro</b>'],['chat','Trabalho em casal, <b>eu e o Nick</b>'],['agenda','Nossa casa <b>em obra</b>'],['lua','Plano de saúde <b>sem complicação</b>']],100).replace(/class="ab mn"/g,'class="ab mn fo"')
+  +obj('urso',5210,850,410,{r:-4})
+  +A(5,110,190,900,'e na sua casa,<br><i>quem manda?</i>','s','font-size:180px')+pil('me conta <b>nos comentários</b>',5,110,550)+A(5,560,1130,0,'@souluizakifer','t')+grao};
 }
-/* 5. DIÁRIO */
-E.diario={css:`
- .diario{background:var(--bg);font-family:Figtree}.diario .m{font-family:'Instrument Serif';line-height:.98;letter-spacing:-.02em}.diario .n{font-family:'Nothing You Could Do';line-height:1.35;color:var(--a)}
- .diario .t{font-size:42px;line-height:1.42}`,
- s:()=>[
-  P('left:90px;top:96px;width:900px;font-size:152px','Quatro filhos, uma empresa e zero rotina <i>perfeita</i>','m')+['retrato','sapatos','mesa','obra'].map((k,i)=>foto(k,`left:${90+i*231}px;top:${[850,810,850,810][i]}px;width:207px;height:290px`,'')).join('')+P('left:90px;right:90px;bottom:84px;display:flex;justify-content:space-between;align-items:center;font-size:42px','<span>prazer, Luiza</span>'+seta(),'n'),
-  foto('retrato','left:90px;top:96px;width:560px;height:700px')+P('left:690px;top:560px;width:330px;font-size:44px;transform:rotate(-4deg)','eu, num dia de cabelo bom','n')+P('left:90px;top:870px;width:900px;font-size:74px;line-height:1.08',BIO,'m')+P('left:90px;bottom:92px;font-size:38px;opacity:.75;width:800px',BIO2.split('. ')[0]+'.'),
-  P('left:90px;top:96px;font-size:150px','Um dia <i>comum</i>','m')+DIA.map((d,i)=>P(`left:90px;right:90px;top:${400+i*285}px;display:grid;grid-template-columns:330px 1fr;align-items:baseline;border-top:2px solid var(--b);padding-top:36px`,`<span class="m" style="font-size:88px;font-style:italic;color:var(--a)">${d[0]}</span><span class="t">${d[1]}</span>`)).join(''),
-  P('left:90px;top:400px;width:900px;font-size:178px;line-height:.94','Eu não dou conta de tudo.','m')+P('left:94px;top:880px;width:800px;font-size:66px;transform:rotate(-2.5deg)','eu escolho o que vem primeiro','n')+`<svg style="position:absolute;left:600px;top:704px" width="330" viewBox="0 0 330 40" fill="none" stroke="var(--a)" stroke-width="6" stroke-linecap="round"><path d="M6 22C80 8 150 30 220 16s80 0 104 4"/></svg>`,
-  P('left:90px;top:96px;font-size:150px','Aqui vai <i>ter</i>','m')+TEMAS.map((t,i)=>foto(['sapatos','mesa','obra','retrato'][i],`left:${90+i%2*465}px;top:${350+(i>>1)*460}px;width:435px;height:290px`,'')+P(`left:${90+i%2*465}px;top:${658+(i>>1)*460}px;width:435px`,`<span class="m" style="font-size:56px">${t[0]}</span><br><span style="font-size:36px;opacity:.8">${t[1]}</span>`)).join(''),
-  foto('mesa','left:90px;top:96px;width:900px;height:560px')+P('left:90px;top:724px;width:900px;font-size:138px','E você, equilibra quantos <i>pratinhos?</i>','m')+P('left:90px;right:90px;bottom:88px;display:flex;justify-content:space-between;align-items:baseline;font-size:40px','<span class="n" style="font-size:46px">me conta aqui embaixo</span><span>'+ARROBA+'</span>')
- ]};
+/* 4. ASSINATURA */
+{
+ const ca=n=>[[90,90,'<b>LUIZA</b><br>KIFER',''],[790,90,'MÃE DE<br><b>QUATRO</b>','text-align:right;width:200px'],[90,1196,'FAMÍLIA E<br><b>NEGÓCIO</b>',''],[690,1196,'<b>@SOULUIZA</b><br>KIFER','text-align:right;width:300px']].slice(0,n?2:4).map(c=>A(n,c[0],c[1],0,c[2],'cn',c[3])).join('');
+ const pl=(t,n,x,y,st='')=>A(n,x,y,0,`<span class="pl" style="${st}">${t}</span>`);
+ E.assinatura={css:`.assinatura{font-family:Montserrat}.assinatura .s{font-family:'Playfair Display';font-style:italic;font-weight:400;letter-spacing:-.045em;line-height:.95;color:var(--txt)}
+ .cn{font-size:25px;line-height:1.3;opacity:.92}.ct{font-size:34px;letter-spacing:.12em;line-height:1.3}.assinatura .t{font-size:42px;line-height:1.42}.pl{display:inline-block;background:var(--ac);color:var(--onAc);font-size:40px;line-height:1.35;padding:20px 34px}
+ .sw{position:absolute;font-family:'Pinyon Script';white-space:nowrap;line-height:1;background:linear-gradient(100deg,var(--ac2),color-mix(in srgb,var(--ac2) 45%,var(--txt)) 40%,var(--ac2) 75%);-webkit-background-clip:text;color:transparent}`,
+ h:()=>cenas()+tom()+baixo(640)+alto(820,.65)
+  +`<div class="sw" style="left:-130px;top:-230px;font-size:1250px;padding:120px 900px 300px 300px;opacity:.75">L</div><div class="sw" style="left:900px;top:-30px;font-size:1150px;padding:60px 900px 300px 300px;opacity:.3">uiza</div><div class="sw" style="left:3060px;top:-120px;font-size:1150px;padding:60px 900px 300px 300px;opacity:.3">Kifer</div><div class="sw" style="left:4700px;top:-60px;font-size:1050px;padding:60px 900px 300px 300px;opacity:.3">Luiza</div>`
+  +mulher()+esc(0,'background:linear-gradient(transparent 45%,var(--bg) 100%)')+[0,1,2,3,4,5].map(ca).join('')
+  +A(0,0,770,W,'EU TENHO <b>QUATRO</b>','ct','text-align:center')+A(0,0,800,W,'filhos','s','font-size:270px;text-align:center')+A(0,0,1090,W,'<span class="pl">e nenhum veio com manual</span>','','text-align:center')
+  +A(1,90,300,0,'PRAZER, EU SOU A','ct')+A(1,80,330,0,'Luiza','s','font-size:280px')+A(1,90,900,760,BIO,'t')
+  +obj('tenis-solto',1970,960,500,{r:-6})
+  +A(2,150,290,0,'QUATRO PARES DE TÊNIS','ct')+A(2,140,320,0,'na porta','s','font-size:220px')+pl('e a reunião já começou',2,150,600)
+  +obj('carrinho',2990,990,480,{r:3})
+  +A(3,150,290,0,'EU NÃO DOU CONTA','ct')+A(3,140,320,0,'de tudo','s','font-size:230px')+pl('eu escolho o que vem primeiro',3,150,610)
+  +obj('caneca',4140,830,360,{r:-6,fx:-1})
+  +A(4,150,290,0,'POR AQUI VOCÊ VAI','ct')+A(4,140,300,0,'ver','s','font-size:230px')+LIST.map((l,i)=>A(4,300,610+i*126,560,`<span class="s" style="font-size:68px">${l[0]}</span><span style="font-size:32px;display:block;margin-top:8px">${l[1]}</span>`,'','line-height:1')).join('')
+  +obj('urso',5220,850,390,{r:-4})
+  +A(5,150,290,0,'E NA SUA CASA, QUEM','ct')+A(5,140,320,0,'manda?','s','font-size:240px')+pl('me conta nos comentários',5,150,620)+grao};
+}
+/* 5. MOVIMENTO */
+{
+ const bl=(t,w,st)=>`<span class="bl">${fit(t,w,'filter:blur(13px);position:absolute;left:0;top:0;opacity:.9')}${fit(t,w,'-webkit-mask-image:linear-gradient(90deg,transparent 6%,#000 30%,#000 70%,transparent 96%)')}</span>`;
+ const cx=(t,n,x,y,w,r=-2)=>A(n,x,y,w,`<div class="cx">${[[0,0],[50,0],[100,0],[0,100],[50,100],[100,100]].map(p=>`<i style="left:${p[0]}%;top:${p[1]}%"></i>`).join('')}${t}</div>`,'',`transform:rotate(${r}deg)`);
+ const pe=n=>A(n,96,62,0,'SOULUIZAKIFER','pe')+A(n,690,62,294,'FAMÍLIA E NEGÓCIO','pe','text-align:right');
+ E.movimento={css:`.movimento{font-family:'Inter Tight';letter-spacing:-.045em;line-height:1}.movimento .p{font-size:62px}.movimento .bl{position:relative;display:inline-block;font-weight:700;line-height:.95}
+ .movimento .sc{font-family:'Mr Dafoe';letter-spacing:0;color:var(--ac2);line-height:1;white-space:nowrap}.cx{position:relative;border:2.5px solid var(--ac);padding:24px 30px 28px;font-size:47px;line-height:1.1;text-align:center;letter-spacing:-.04em}.cx i{position:absolute;width:15px;height:15px;border-radius:50%;background:var(--ac);margin:-8px 0 0 -8px}.pe{font-size:21px;letter-spacing:.06em;opacity:.85}.movimento .t{font-size:48px;line-height:1.25;letter-spacing:-.03em}`,
+ h:()=>cenas('-mov')+tom()+`<div class="ab" style="left:0;top:0;width:6480px;height:1350px;background:repeating-linear-gradient(0deg,transparent 0 90px,color-mix(in srgb,var(--ac2) 9%,transparent) 96px 99px,transparent 104px 170px);filter:blur(3px);opacity:.6"></div>`+baixo(900)+alto(500,.45)
+  +mulher()+esc(0,'background:linear-gradient(transparent 50%,var(--bg) 92%)')
+  +A(0,0,806,W,'<b>Eu tenho</b> só <u>quatro</u>','p','text-align:center')+A(0,75,850,0,bl('filhos',930))+A(0,250,1070,0,'e zero manual','sc','font-size:150px;transform:rotate(-4deg)')
+  +A(1,96,130,0,'<b>Prazer,</b> eu sou a','p')+A(1,80,180,0,bl('Luiza',900))+A(1,170,500,0,'mãe e corretora','sc','font-size:150px;transform:rotate(-4deg)')+cx(BIO,1,96,860,640)
+  +obj('tenis-solto',1900,860,700,{r:-9,st:'filter:drop-shadow(-60px 0 26px rgba(0,0,0,.45)) brightness(.95);'})
+  +A(2,96,130,0,'<b>Quatro pares</b> de tênis <u>na</u>','p')+A(2,80,180,0,bl('porta',900))+A(2,260,520,0,'e a reunião?','sc','font-size:160px;transform:rotate(-4deg)')+cx('Já começou. <b>E eu também.</b>',2,300,800,620)
+  +obj('carrinho',2860,970,740,{r:-3,st:'filter:drop-shadow(-60px 0 26px rgba(0,0,0,.45)) brightness(.95);'})
+  +A(3,96,130,0,'<b>Eu não dou</b> conta <u>de</u>','p')+A(3,80,180,0,bl('tudo',900))+A(3,300,580,0,'e tudo bem','sc','font-size:170px;transform:rotate(-4deg)')+cx('Eu escolho <b>o que vem primeiro.</b>',3,340,830,600)
+  +obj('caneca',4140,1060,350,{r:-10,fx:-1})
+  +A(4,96,130,0,'<b>Por aqui</b> você <u>vai</u>','p')+A(4,80,175,0,bl('ver',620))+LIST.map((l,i)=>A(4,96,600+i*112,0,`<b>${l[0]}</b> ${l[1]}`,'t')).join('')
+  +obj('urso',5170,820,470,{r:-7})
+  +A(5,96,130,0,'<b>E na sua casa,</b> <u>quem</u>','p')+A(5,80,190,0,bl('manda?',900))+A(5,250,500,0,'me conta aqui','sc','font-size:140px;transform:rotate(-4deg)')+cx('Nos comentários, <b>sem julgamento.</b>',5,390,810,560)+[0,1,2,3,4,5].map(pe).join('')+grao};
+}
 module.exports={E};
