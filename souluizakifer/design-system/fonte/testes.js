@@ -67,10 +67,10 @@ const P={
  // Post único: o almoço mora em cima do teclado.
  'almocar-sentada':{mes:'2027-01',n:1,h:()=>img('sanduiche.jpg',0,-1130,1080,'transform:scaleY(-1)')+img('sanduiche.jpg',0,220,1080)+'<div class="ab topo"></div>'
   +lam(0,1,'META DE 2027',`<div class="h" style="font-size:158px;line-height:.96;margin-top:-20px">Almoçar<br><strong>sentada.</strong></div><p class="b" style="margin-top:24px">Se der, com a comida quente.</p>`)},
- // Mesa de trabalho invadida pelas férias. Um objeto de piscina ou praia por lâmina, com o texto dentro.
+ // Praia vista de cima, e o mar chega no último slide. Um objeto de piscina ou praia por lâmina, com o texto dentro.
  'ferias-escolares':{mes:'2027-01',n:5,h:()=>{
   const t=(n,c,h)=>lam(n,5,'','')+`<div class="ab den ${c}" style="left:${n*W}px">${h}</div>`;
-  return '<div class="ferias">'+img('mesa-ferias.jpg',0,0,3150)+img('mesa-ferias.jpg',3150,0,3150,'transform:scaleX(-1)')
+  return '<div class="ferias">'+img('praia.jpg',0,0,5400)
   +obj('g-boia',-50,185,1240)
   +obj('g-lancheira',1255,175,810)+obj('pc-bola',1985,1000,360)
   +obj('g-vermelha',2235,205,1060)+obj('g-verde',2235,745,1060)

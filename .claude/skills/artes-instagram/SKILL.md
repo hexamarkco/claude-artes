@@ -41,6 +41,7 @@ Antes de desenhar, responda para cada post:
 - **O título pode morar no asset** ou ser cortado por ele, desde que continue legível.
 - **O fundo também varia:** cor, textura, lugar e luz. Duas capas seguidas com o mesmo fundo verde já são repetição. Na Luiza, alterne verde, dourado, creme e marrom.
 - **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia.
+- **O fundo faz parte da ideia.** O Nick detestou a boia em cima de mesa de madeira e pediu areia de praia. Escolha o lugar onde os objetos fariam sentido de verdade. Tampo de madeira genérico, não. O cenário pode evoluir entre os slides, como o mar que chega no último.
 - **As lâminas de dentro seguem a capa.** O Nick gostou da capa da bolsa (título dentro do objeto gigante) e achou "todo o resto ruim": título solto em cima e objetos pequenos com etiqueta embaixo, tipo catálogo. O que substituiu: um objeto gigante por lâmina, com o texto morando nele do jeito que aquele objeto pede (título no furo da boia, combinado na tampa da lancheira, recado em cada bandeira).
 - Asset dourado some em fundo dourado; confira o contraste.
 
