@@ -78,7 +78,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 | 10/02 | 5 sinais para revisar o plano | carrossel | agendado | [revisao](2027-02/revisao/) |
 | 11/02 | Somos 2 no CNPJ, quem aceita? | carrossel | no CRM, aguardando aprovação | [dois-no-cnpj](2027-02/dois-no-cnpj/) |
 | 12/02 | Calor do Rio, desidratação e insolação | carrossel | agendado | [calor-rio](2027-02/calor-rio/) |
-| 15/02 | Prazer, Nick, com história e números atualizados | carrossel | arte aprovada, aguardando agendamento | [prazer-nick-v2](2027-02/prazer-nick-v2/) |
+| 15/02 | Prazer, Nick, com história e números atualizados | carrossel | no CRM, aguardando aprovação | [prazer-nick-v2](2027-02/prazer-nick-v2/) |
 | 17/02 | Casou ou juntou? Cônjuge como dependente | carrossel | agendado | [casou-juntou](2027-02/casou-juntou/) |
 | 18/02 | Porto, o que muda no número | carrossel | no CRM, aguardando aprovação | [porto-numeros](2027-02/porto-numeros/) |
 | 19/02 | Autorização, do pedido ao sim | carrossel | agendado | [autorizacao-v2](2027-02/autorizacao-v2/) |

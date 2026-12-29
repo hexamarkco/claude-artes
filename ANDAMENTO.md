@@ -40,7 +40,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
-- 29/12/2026: Prazer, Nick (15/02) refeito com a história de 2022 a 2024 e os números atualizados, aprovado. Só a lâmina 3 e a legenda mudaram.
+- 29/12/2026: Prazer, Nick (15/02) refeito com a história de 2022 a 2024 e os números atualizados, aprovado e enviado ao CRM no lugar da versão antiga. Só a lâmina 3 e a legenda mudaram.
 - 29/12/2026: carrossel NotreDame Linha Metais (04/03) aprovado; seis lâminas, fonte e legenda salvas. Aguardando agendamento no CRM.
 - 29/12/2026: carrossel da nota da operadora (IDSS 2026), 7 lâminas, boletim em aviãozinho, aprovado e enviado ao CRM.
 - 29/12/2026: histórico de temas criado, de dezembro a junho, com maio e junho propostos. Abril inteiro no CRM, aguardando aprovação.
