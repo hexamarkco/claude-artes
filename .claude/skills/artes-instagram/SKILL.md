@@ -40,7 +40,10 @@ Antes de desenhar, responda para cada post:
 - **O asset conta a ideia**, não enfeita. Capas que o Nick aprovou ("é isso"): prato que é relógio com garfo e faca marcando 18h; body com o título estampado no peito; celular gigante com a notificação da Culpa.
 - **O título pode morar no asset** ou ser cortado por ele, desde que continue legível.
 - **O fundo também varia:** cor, textura, lugar e luz. Duas capas seguidas com o mesmo fundo verde já são repetição. Na Luiza, alterne verde, dourado, creme e marrom.
-- **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia. Lâmina de conteúdo costuma pedir asset menor, para o texto respirar.
+- **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia.
+- **O fundo faz parte da ideia.** O Nick detestou a boia em cima de mesa de madeira e pediu areia de praia. Escolha o lugar onde os objetos fariam sentido de verdade. Tampo de madeira genérico, não. O cenário pode evoluir entre os slides, como o mar que chega no último.
+- **Texto direto no fundo tem que ornar com ele.** Verde chapado em cima da areia pareceu colado. Tire a cor do texto do próprio cenário (areia molhada na areia) e, quando fizer sentido, dê o efeito do material, como o filtro `riscado` do gerador. Efeito leve, sem deformar a Playfair.
+- **As lâminas de dentro seguem a capa.** O Nick gostou da capa da bolsa (título dentro do objeto gigante) e achou "todo o resto ruim": título solto em cima e objetos pequenos com etiqueta embaixo, tipo catálogo. O que substituiu: um objeto gigante por lâmina, com o texto morando nele do jeito que aquele objeto pede (título no furo da boia, combinado na tampa da lancheira, recado em cada bandeira).
 - Asset dourado some em fundo dourado; confira o contraste.
 
 ## Acabamento: a régua é a Kifer Saúde
@@ -53,7 +56,7 @@ O Nick reprovou uma leva da Luiza: "horríveis, textos fora do lugar, cadê a qu
 - **Tamanho mínimo:** título 100 px, texto 38 px, apoio 27 px. Só horário e rótulo podem ser menores.
 - **Texto longo mora em papel, cartão ou balão**, com contraste garantido. Objeto não encosta em texto solto.
 - **Objeto é recorte limpo e no mesmo ângulo da cena.** Confira furos, halo e lente embaçada no tamanho real.
-- **Última lâmina fecha** com chamada em cartão.
+- **Última lâmina fecha** com chamada em cartão. Só texto: sem "@" nem símbolo em círculo ao lado, o Nick não entendeu para que servia. Todo elemento precisa ter função clara.
 - Sem palavra sozinha na última linha de título, balão ou cartão.
 - **Olhe cada lâmina sozinha em 1080 px**, não só a faixa. O aviso automático do gerador não substitui isso.
 
@@ -71,7 +74,7 @@ O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatr
   - Não use Montserrat, Pinyon Script nem outra manuscrita.
 - **Livre (muda a cada post):** todo o resto. A fórmula "linha pequena + palavra gigante + placa verde + sala escura + L ao fundo" já cansou; não use como padrão.
 - Cena de carrossel: gere foto panorâmica (21:9) pensada para a ideia, com espaço vazio para o texto.
-- Gerador: `souluizakifer/design-system/fonte/testes.js`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. **Aprovados pelo Nick em 26/12/2026** como padrão visual da Luiza (os textos ainda são exemplo). Servem de régua de criatividade e acabamento, não de molde.
+- Gerador: `souluizakifer/design-system/fonte/testes.js`. Post com `mes` sai em `souluizakifer/<mes>/<tema>/`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. **Aprovados pelo Nick em 26/12/2026** como padrão visual da Luiza (os textos ainda são exemplo). Servem de régua de criatividade e acabamento, não de molde.
 
 ## Gosto visual (referências que o Nick mandou para a Luiza)
 
@@ -92,6 +95,9 @@ O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatr
 
 ## Texto
 
+- **Sem travessão e sem dois pontos** em arte, legenda e roteiro. O Nick não gosta. Use ponto, vírgula ou quebra de linha. Horário (03:07) pode. O gerador avisa se algum passar.
+- **O post tem que ser entendido por quem nunca ouviu a ideia.** O Nick não entendeu a primeira versão da bolsa ("aquela pedra? que porra é aquela?"): a graça dependia de saber que a pedra era presente do filho, e o slide não dizia. Antes de desenhar, escreva o post em uma frase ("a bolsa é minha, o que tem dentro não"). Cada slide avança essa frase, e nenhuma piada depende de explicação de fora.
+- **O post da bolsa foi descartado** mesmo depois de várias versões ("definitivamente não tá rolando"). Era uma piada por objeto e não deixava nada útil. Prefira tema que a mãe reconhece só pela capa e que entrega algo para usar. Se um tema não funcionar em duas rodadas, ofereça outros temas em uma frase cada, em vez de seguir remendando.
 - Não invente fato, número ou história. Texto de exemplo vai marcado como exemplo.
 - **A confirmar:** o Nick falou em quatro filhos, e um post dele no CRM fala em três. Pergunte antes de publicar; até lá, não cite o número.
 
