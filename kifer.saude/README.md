@@ -154,3 +154,4 @@ Feitos em janeiro e espalhados de 20/01 a 14/04, às 12h. O nome do arquivo guar
 | 18/06 | Pasta de dente é para dente | [pasta-de-dente-e-para-dente](2027-06/pasta-de-dente-e-para-dente/) |
 | 23/06 | Monte a escalação da sua saúde | [escalacao-da-saude](2027-06/escalacao-da-saude/) |
 | 28/06 | O nome certo na carteirinha | [nome-certo-na-carteirinha](2027-06/nome-certo-na-carteirinha/) |
+| 16/06 | Saiu o teto de 2027. Você está embaixo dele? | [teto-2027](2027-06/teto-2027/) |

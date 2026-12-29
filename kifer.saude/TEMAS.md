@@ -154,6 +154,7 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 09/06 | Plano odontológico vale a pena? | carrossel | no CRM, aguardando aprovação | [odonto-v2](2027-02/odonto-v2/) |
 | 11/06 | Quer ser o meu contato de emergência? | carrossel | no CRM, aguardando aprovação | [contato-de-emergencia](2027-06/contato-de-emergencia/) |
 | 14/06 | Qual é o seu tipo? | carrossel | no CRM, aguardando aprovação | [qual-e-o-seu-tipo](2027-06/qual-e-o-seu-tipo/) |
+| 16/06 | Saiu o teto de 2027. Você está embaixo dele? | carrossel | esboço, falta o número da ANS | [teto-2027](2027-06/teto-2027/) |
 | 18/06 | Pasta de dente é para dente | carrossel | arte pronta, aguardando ok | [pasta-de-dente-e-para-dente](2027-06/pasta-de-dente-e-para-dente/) |
 | 21/06 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
 | 23/06 | Monte a escalação da sua saúde | carrossel | arte pronta, aguardando ok | [escalacao-da-saude](2027-06/escalacao-da-saude/) |
@@ -161,11 +162,6 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 28/06 | O nome certo na carteirinha | carrossel | arte pronta, aguardando ok | [nome-certo-na-carteirinha](2027-06/nome-certo-na-carteirinha/) |
 | 30/06 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
 
-Faltam desenhar:
-
-| Data | Tema | Sobre o quê | Ideia de capa |
-|---|---|---|---|
-| 16/06 | Saiu o teto de 2027. Você está embaixo dele? | Reajuste novo da ANS e quem fica de fora. Só com o número oficial publicado | teto baixando sobre o título |
 
 Os fatos das artes de maio e junho foram conferidos em 29/12/2026, com as fontes no fim de cada legenda. O 16/06 depende do número de 2027 da ANS, que em 2026 saiu no fim de maio. Não inventar.
 
