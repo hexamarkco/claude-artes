@@ -124,7 +124,7 @@ Feitos em janeiro e espalhados de 20/01 a 14/04, às 12h. O nome do arquivo guar
 
 | Data | Tema | Versão final |
 |---|---|---|
-| 03/05 | Quem está por trás do seu plano | [quem-esta-por-tras](2027-03/quem-esta-por-tras/) |
+| 03/05 | Quem está por trás do seu plano | [quem-esta-por-tras-v2](2027-03/quem-esta-por-tras-v2/), no lugar de [quem-esta-por-tras](2027-03/quem-esta-por-tras/) |
 | 05/05 | A gaveta de remédios da sua casa | [gaveta-de-remedios](2027-05/gaveta-de-remedios/) |
 | 07/05 | Mãe marca a consulta de todo mundo. E a dela? | [mae-marca-para-todos](2027-05/mae-marca-para-todos/) |
 | 10/05 | MedSênior, fez 49 | [medsenior-49](2027-04/medsenior-49/) |
@@ -134,7 +134,7 @@ Feitos em janeiro e espalhados de 20/01 a 14/04, às 12h. O nome do arquivo guar
 | 19/05 | Mito ou verdade | [mitos-v2](2027-01/mitos-v2/), no lugar de [mitos](2027-01/mitos/) |
 | 21/05 | Porto, o que muda no número | [porto-numeros](2027-02/porto-numeros/) |
 | 24/05 | Reembolso | [reembolso-v2](2027-01/reembolso-v2/), no lugar de [reembolso](2027-01/reembolso/) |
-| 26/05 | Leve, 14 clínicas próprias | [leve-celular](2027-02/leve-celular/) |
+| 26/05 | Leve, 14 clínicas próprias | [leve-celular-v2](2027-02/leve-celular-v2/), no lugar de [leve-celular](2027-02/leve-celular/) |
 | 28/05 | Casou ou juntou? | [casou-juntou](2027-02/casou-juntou/) |
 
 ## Junho de 2027

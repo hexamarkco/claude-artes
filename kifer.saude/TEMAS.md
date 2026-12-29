@@ -127,7 +127,7 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 
 | Data | Tema | Formato | Estado | Arte |
 |---|---|---|---|---|
-| 03/05 | Quem está por trás do seu plano | carrossel | no CRM, aguardando aprovação. A capa ainda diz quinta, 11/03, trocar antes | [quem-esta-por-tras](2027-03/quem-esta-por-tras/) |
+| 03/05 | Quem está por trás do seu plano | carrossel | no CRM, aguardando aprovação | [quem-esta-por-tras-v2](2027-03/quem-esta-por-tras-v2/) |
 | 05/05 | A gaveta de remédios da sua casa | carrossel | arte pronta, aguardando ok | [gaveta-de-remedios](2027-05/gaveta-de-remedios/) |
 | 07/05 | Mãe marca a consulta de todo mundo. E a dela? | carrossel | arte pronta, aguardando ok | [mae-marca-para-todos](2027-05/mae-marca-para-todos/) |
 | 10/05 | MedSênior, fez 49 | carrossel | no CRM, aguardando aprovação | [medsenior-49](2027-04/medsenior-49/) |
@@ -137,7 +137,7 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 19/05 | Mito ou verdade, raspadinha | carrossel | no CRM, aguardando aprovação | [mitos-v2](2027-01/mitos-v2/) |
 | 21/05 | Porto, o que muda no número | carrossel | no CRM, aguardando aprovação | [porto-numeros](2027-02/porto-numeros/) |
 | 24/05 | Reembolso por livre escolha | carrossel | no CRM, aguardando aprovação | [reembolso-v2](2027-01/reembolso-v2/) |
-| 26/05 | Leve, 14 clínicas próprias | carrossel | no CRM, aguardando aprovação. A capa ainda diz quinta, 25/02, trocar antes | [leve-celular](2027-02/leve-celular/) |
+| 26/05 | Leve, 14 clínicas próprias | carrossel | no CRM, aguardando aprovação | [leve-celular-v2](2027-02/leve-celular-v2/) |
 | 28/05 | Casou ou juntou? Cônjuge como dependente | carrossel | no CRM, aguardando aprovação | [casou-juntou](2027-02/casou-juntou/) |
 
 Faltam desenhar:
