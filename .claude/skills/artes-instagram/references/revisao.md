@@ -1,6 +1,6 @@
 # Revisão antes de mostrar
 
-Abra os arquivos de verdade. Saída sem erro no terminal não quer dizer arte boa. Percorra a lista, corrija, gere de novo e percorra outra vez, até uma passada inteira sem achar nada.
+**Esta é uma etapa obrigatória após cada renderização final e antes de entregar, pedir aprovação ou salvar como final.** Abra os JPGs exportados de verdade em tamanho real e a tira inteira. Saída sem erro no terminal não quer dizer arte boa. Compare com pelo menos três carrosséis aprovados e com as capas do mês. Percorra a lista, corrija, gere de novo e percorra outra vez, até uma passada inteira sem achar nada. Não marque como revisado sem olhar a imagem. Se faltar uma referência ou houver pendência de fatos, não invente e deixe a pendência explícita.
 
 ## 1. Ideia
 
@@ -8,6 +8,8 @@ Abra os arquivos de verdade. Saída sem erro no terminal não quer dizer arte bo
 - [ ] A metáfora só serve para este assunto.
 - [ ] A capa não se parece com nenhuma das outras do mês. Compare lado a lado, em miniatura.
 - [ ] Existe surpresa, humor ou emoção. Não é só informação em cartão.
+- [ ] A composição tem direção de arte comparável às referências: título integrado à cena, artefatos visuais com propósito e enquadramento trabalhado. Não é fundo sólido + texto + um ícone genérico.
+- [ ] A escolha dos recursos foi pela qualidade. Foto, recorte, GPT Images, ilustração e código se combinam quando a ideia pede, sem obrigação de desenhar tudo em HTML/SVG.
 - [ ] O miolo mantém o nível da capa.
 - [ ] Alguém fora do assunto entende sem explicação.
 
@@ -30,7 +32,7 @@ Abra os arquivos de verdade. Saída sem erro no terminal não quer dizer arte bo
 - [ ] Nenhum texto, número, rosto ou logo no corte.
 - [ ] As transições variam, com no máximo duas diagonais.
 - [ ] A numeração está na mesma altura em todas, e não aparece na capa.
-- [ ] A capa funciona em 3:4 e em miniatura (`grade.jpg`).
+- [ ] A capa funciona em 3:4 e em miniatura (`grade.jpg`), sem numeração na capa e sem texto ou objeto importante cortado no feed.
 
 ## 4. Texto e fatos
 
@@ -41,6 +43,7 @@ Abra os arquivos de verdade. Saída sem erro no terminal não quer dizer arte bo
 - [ ] Sem nome, valor ou detalhe de cliente. Sem dado de família.
 - [ ] Logo de operadora é a oficial, e o "confirmar com o gestor" está anotado.
 - [ ] A última lâmina tem um convite claro e o contato certo do perfil.
+- [ ] Na Kifer Saúde, a última lâmina conserva o layout padrão aprovado, conferido visualmente lado a lado: fundo terracota, numeração dourada, título e apoio, cartão de WhatsApp oficial, assinatura KS + Kifer Saúde no rodapé. Apenas conteúdo e numeração adaptados.
 
 ## 5. Arquivos
 
