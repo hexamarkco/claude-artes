@@ -107,18 +107,20 @@ Qual foi a pior hora que o seu dente escolheu para doer?
 > Fontes lidas em 29/12/2026: ANS (urgência odontológica após 24 horas, atendimento imediato), Manual MSD (sinais de alerta), Tua Saúde (bochecho e compressa) e resumo do rol odontológico em site de corretora.
 > Rever antes de publicar. Confirmar a lista de cobertura mínima no rol odontológico da ANS.
 
-## 23/04 · Os dragões do seu plano
+## 23/04 · O livro que ninguém leu até o fim
 
-Hoje é dia de São Jorge, e a gente trouxe quatro dragões para você enfrentar 🐉
+Hoje é o Dia Mundial do Livro, e tem um suspense parado na sua gaveta 📖
 
-Carência, faixa etária, reajuste e coparticipação. Todo mundo que tem plano já topou com pelo menos um deles. A boa notícia é que cada um tem um ponto fraco, e quase sempre ele está em uma pergunta feita antes de assinar.
+O nome dele é Contrato do plano de saúde. O autor é famoso, assina como Letra Miúda. E quase todo mundo para na capa.
 
-Qual deles mais te assusta? Comenta o número.
+Separamos os quatro capítulos que mais dão reviravolta. A carência, o reajuste, o hospital que some da rede e o final, que é como o contrato termina. Ler antes de assinar evita susto no meio da história.
 
-#saojorge #planodesaude #carencia #reajuste #kifersaude
+Em que página você parou? Conta aqui nos comentários.
 
-> Fontes lidas em 29/12/2026: ANS, páginas de carência (24 horas, 180 e 300 dias), de faixa etária (10 faixas, última aos 59, contratos a partir de 2004) e de planos coletivos.
-> Rever antes de publicar. Ver se a ANS mudou regra de coparticipação ou de reajuste, há câmara técnica sobre isso em 2026. É data religiosa, o post fala só do dragão.
+#diamundialdolivro #planodesaude #carencia #reajuste #kifersaude
+
+> Fontes lidas em 29/12/2026. Unesco e ONU, Dia Mundial do Livro e do Direito de Autor em 23/04. ANS, página de carência (24 horas, 180 e 300 dias, prazos máximos). ANS, regras para alteração de rede hospitalar (aviso individual com 30 dias, vale para hospital e urgência na cidade de quem usa, desde 31/12/2024). ANS, nota sobre cancelamento e rescisão (individual só por fraude ou falta de pagamento, coletivo conforme o contrato). ANS, reajuste do plano individual com teto anual.
+> Rever antes de publicar. Ver se a ANS mudou o prazo de aviso da rede ou as regras de reajuste e de rescisão. Livro e autor são inventados.
 
 ## 26/04 · 12 por 8 não é mais nota 10
 

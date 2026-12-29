@@ -123,7 +123,8 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 | 19/04 | Plano barato demais? | [plano-barato-demais-v2](2027-04/plano-barato-demais-v2/), no lugar de [plano-barato-demais](2027-04/plano-barato-demais/) |
 | 21/04 | Dente não respeita feriado | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 22/04 | Assim, do A5 ao A80 | [assim-a5-a80](2027-04/assim-a5-a80/) |
-| 23/04 | Os dragões do seu plano | [dragoes-do-plano](2027-04/dragoes-do-plano/) |
+| 23/04 | O livro que ninguém leu até o fim | [livro-que-ninguem-leu](2027-04/livro-que-ninguem-leu/) |
+| sem data | Os dragões do seu plano, trocado pelo livro | [dragoes-do-plano](2027-04/dragoes-do-plano/) |
 | 26/04 | 12 por 8 não é mais nota 10 | [doze-por-oito](2027-04/doze-por-oito/) |
 | 28/04 | Dói aqui. Que médico eu procuro? | [doi-aqui](2027-04/doi-aqui/) |
 | 29/04 | Qual operadora combina com você? | [qual-combina](2027-04/qual-combina/) |

@@ -15,7 +15,7 @@ As 11 artes estão prontas. O estado de cada uma fica no [histórico de temas](.
 | 16/04 | Rouco há mais de 15 dias? | `kifer.saude/2027-04/rouco-ha-15-dias/` |
 | 19/04 | Plano barato demais? | `kifer.saude/2027-04/plano-barato-demais-v2/` |
 | 21/04 | Dente não respeita feriado | `kifer.saude/2027-04/dente-nao-respeita-feriado/` |
-| 23/04 | Os dragões do plano (São Jorge) | `kifer.saude/2027-04/dragoes-do-plano/` |
+| 23/04 | O livro que ninguém leu até o fim (Dia do Livro) | `kifer.saude/2027-04/livro-que-ninguem-leu/` |
 | 26/04 | 12 por 8 não é mais nota 10 | `kifer.saude/2027-04/doze-por-oito/` |
 | 28/04 | Dói aqui. Que médico eu procuro? | `kifer.saude/2027-04/doi-aqui/` |
 | 30/04 | A sua profissão pode dar um plano | `kifer.saude/2027-04/profissao-da-plano/` |
@@ -40,7 +40,7 @@ Rascunho: bandeira vermelha que passa para o slide 2.
 **21/04, dente não respeita feriado.** Feriado de Tiradentes. Urgência odontológica vale depois de 24 h de contrato, e só para quem tem cobertura odontológica. Consulta com dentista em até 7 dias úteis. O que costuma cobrir e o que fazer até chegar lá. Fonte lida: ANS, cartilha de prazos.
 Rascunho: dente que é uma folha de calendário.
 
-**23/04, os dragões do plano.** Dia de São Jorge. Quatro dragões: carência, reajuste, faixa etária e coparticipação, e como enfrentar cada um. Falta abrir a página de carência da ANS. Cuidado com imagem religiosa, o personagem é o dragão.
+**23/04, o livro que ninguém leu até o fim.** Entrou no lugar dos dragões em 29/12/2026. O contrato vira um suspense, com quatro capítulos: carência, reajuste, rede e cancelamento.
 
 **26/04, 12 por 8 não é mais nota 10.** Dia de prevenção à hipertensão. Pela diretriz brasileira de 2025, abaixo de 12 por 8 é normal, de 12 a 13,9 por 8 a 8,9 é pré-hipertensão, e 14 por 9 para cima é hipertensão. Mensagem: não é doença, é alerta. Fonte lida: material para leigos no site da Sociedade Brasileira de Nefrologia.
 

@@ -124,7 +124,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 | 19/04 | Plano barato demais? Sinais de golpe | carrossel | no CRM, aguardando aprovação | [plano-barato-demais-v2](2027-04/plano-barato-demais-v2/) |
 | 21/04 | Dente não respeita feriado, urgência odontológica | carrossel | no CRM, aguardando aprovação | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 22/04 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
-| 23/04 | Os dragões do seu plano, São Jorge | carrossel | no CRM, aguardando aprovação | [dragoes-do-plano](2027-04/dragoes-do-plano/) |
+| 23/04 | O livro que ninguém leu até o fim, Dia Mundial do Livro | carrossel | arte pronta, aguardando ok | [livro-que-ninguem-leu](2027-04/livro-que-ninguem-leu/) |
 | 26/04 | 12 por 8 não é mais nota 10 | carrossel | no CRM, aguardando aprovação | [doze-por-oito](2027-04/doze-por-oito/) |
 | 28/04 | Dói aqui. Que médico eu procuro? | carrossel | no CRM, aguardando aprovação | [doi-aqui](2027-04/doi-aqui/) |
 | 29/04 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
@@ -132,45 +132,29 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 
 ## Maio de 2027
 
-Estado de todos: **proposto, aguardando ok**, desde 29/12/2026. Formato: carrossel, às 19h de segunda, quarta e sexta. Não desenhar antes do ok.
+Artes novas deste mês. Tema **aprovado** em 29/12/2026, com o calendário novo. A arte de cada um ainda precisa do ok antes do CRM. Formato: carrossel, às 19h.
 
 | Data | Tema | Sobre o quê | Ideia de capa |
 |---|---|---|---|
-| 03/05 | Quem é você na sala de espera? | Tipos que todo mundo reconhece, para marcar os amigos | personagens em 2D |
 | 05/05 | A gaveta de remédios da sua casa | Dia do Uso Racional de Medicamentos. O que guardar, o que jogar fora e onde descartar | gaveta aberta que atravessa os slides |
 | 07/05 | Mãe marca a consulta de todo mundo. E a dela? | Véspera do Dia das Mães (09/05). O check-up que ela vive adiando | foto com emoção |
-| 10/05 | Dá para colocar a sua mãe no seu plano? | Venda. Quando os pais entram como dependentes e quando vale um plano só deles | carteirinha dividida em duas |
 | 12/05 | Para quem achou a veia de primeira | Dia da Enfermagem. Homenagem com humor, para marcar uma enfermeira ou um enfermeiro | foto |
-| 14/05 | Bateu o carro. O plano cobre? | Maio Amarelo. Urgência, carência e o que muda quando é acidente de trabalho | rua vista de cima |
-| 17/05 | Um médico disse sim. O outro disse não. | Segunda opinião, quando pedir e como usar a rede para isso | dois balões que se chocam |
-| 19/05 | Você sabe onde fica todo banheiro da cidade? | Maio Roxo, doença inflamatória intestinal. Quando a pressa vira sinal | mapa só com banheiros |
-| 21/05 | A operadora vai te ligar. E agora? | Venda. O que é a entrevista médica antes de contratar e como responder | tela de chamada no celular |
-| 24/05 | Consulta de pijama | Telemedicina, o que ela resolve e o que não resolve | foto, metade camisa e metade pijama |
-| 26/05 | Leia até a última linha | Dia do Glaucoma, a doença que tira a visão sem avisar | cartaz de exame de vista |
-| 28/05 | Revisão dos 40 mil | O que olhar na saúde aos 20, 30, 40, 50 e 60, como revisão de carro | painel com quilometragem |
 | 31/05 | Cheiro de morango, nicotina de verdade | Dia Mundial sem Tabaco, o cigarro eletrônico | morango gigante soltando fumaça |
 
 ## Junho de 2027
 
-Estado de todos: **proposto, aguardando ok**, desde 29/12/2026. Formato: carrossel, às 19h de segunda, quarta e sexta. Não desenhar antes do ok.
+Artes novas deste mês. Tema **aprovado** em 29/12/2026, com o calendário novo. A arte de cada um ainda precisa do ok antes do CRM. Formato: carrossel, às 19h.
 
 | Data | Tema | Sobre o quê | Ideia de capa |
 |---|---|---|---|
-| 02/06 | Por que ninguém fala o preço nos comentários? | Venda. O que muda o valor do plano, da idade ao CNPJ | etiqueta de preço em branco |
-| 04/06 | A primeira prova da vida é no pé | Teste do pezinho (06/06), quando fazer e o que ele descobre | foto do pezinho |
-| 07/06 | Quem pode dormir na poltrona? | Acompanhante na internação, quem tem direito | poltrona de hospital gigante |
-| 09/06 | A sua carteira de vacinação parou nos 10 anos? | Dia da Imunização. Vacinas de adulto | cartão de vacina com espaços vazios |
 | 11/06 | Quer ser o meu contato de emergência? | Véspera do Dia dos Namorados. Cartões para mandar ao par | cartas de amor |
 | 14/06 | Qual é o seu tipo? | Dia do Doador de Sangue, com cara de aplicativo de paquera | perfil de A+, O- e companhia |
 | 16/06 | Saiu o teto de 2027. Você está embaixo dele? | Reajuste novo da ANS e quem fica de fora. Só com o número oficial publicado | teto baixando sobre o título |
 | 18/06 | Pasta de dente é para dente | Festa junina e queimadura, o que não passar e o que fazer | fogueira feita de tubos de pasta |
-| 21/06 | Respira por este canudo | Dia da Asma. Um teste rápido para sentir o que é falta de ar, com aviso de que quem tem asma não faz | canudo que atravessa os slides |
 | 23/06 | Monte a escalação da sua saúde | Véspera da abertura da Copa Feminina, no Maracanã. Quem é o goleiro do seu plano? | prancheta de técnico |
-| 25/06 | Separou. Quem fica com o plano? | O que acontece com o ex que era dependente | porta-retrato cortado ao meio |
 | 28/06 | O nome certo na carteirinha | Dia do Orgulho. Nome social no plano de saúde | carteirinha gigante |
-| 30/06 | Meio do ano. Cadê as metas de janeiro? | Continuação de 09/01, 2027 vai ser meu ano. Convite para revisar o plano | a mesma personagem, em junho |
 
-Os fatos de maio e junho ainda não foram apurados. Antes de desenhar, abra a fonte oficial de cada um, com atenção a dependentes (10/05 e 25/06), acidente de trabalho (14/05), acompanhante (07/06), vacinas (09/06), reajuste (16/06, em 2026 o número saiu em 29/05) e nome social (28/06). Em 23/06, não usar marca, taça nem símbolo oficial da Copa.
+Os fatos de maio e junho ainda não foram apurados. Antes de desenhar, abra a fonte oficial de cada um, com atenção a reajuste (16/06, em 2026 o número saiu em 29/05, não inventar o de 2027) e nome social (28/06). Em 23/06, não usar marca, taça nem símbolo oficial da Copa.
 
 ## Temas trocados, guardados ou descartados
 
@@ -182,6 +166,8 @@ Os fatos de maio e junho ainda não foram apurados. Antes de desenhar, abra a fo
 | 31/03 | Este ou aquele? | guardado, parecido com 24/02 e 29/04 |
 | 12/04 | Pai e mãe com mais de 60 ainda conseguem plano? | trocado pelo post da MedSênior, em 08/04 |
 | 14/04 | Quem é você na sala de espera? | guardado, o humor batia com 05/04. Proposto de novo para 03/05 |
+| 23/04 | Os dragões do seu plano, São Jorge | trocado pelo tema do livro. Arte guardada em [dragoes-do-plano](2027-04/dragoes-do-plano/). Sai do CRM quando o livro entrar |
+| maio e junho | Quem é você na sala de espera?; Dá para colocar a sua mãe no seu plano?; Bateu o carro. O plano cobre?; Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; A operadora vai te ligar. E agora?; Consulta de pijama; Leia até a última linha; Revisão dos 40 mil; Por que ninguém fala o preço nos comentários?; A primeira prova da vida é no pé; Quem pode dormir na poltrona?; A sua carteira de vacinação parou nos 10 anos?; Respira por este canudo; Separou. Quem fica com o plano?; Meio do ano. Cadê as metas de janeiro? | guardados em 29/12/2026, o calendário novo encheu esses dias com posts prontos. Podem voltar depois de junho |
 | série de operadoras | Nota da ANS por operadora | descartado, o resultado mais novo ainda era preliminar |
 | sem data | Cola da consulta (arte) e soneca do check-up (vídeo) | testes das skills, em [andamento/testes-das-skills](../andamento/testes-das-skills/). Falta eles dizerem se querem usar |
 
