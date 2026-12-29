@@ -4,7 +4,7 @@ import fitz
 from PIL import Image
 
 # Gerador das artes de status (1080x1920) chamando para o Instagram @kifer.saude
-# Artes 01 a 03, de 23/12/2026. Uso: python3 artes_01_a_03.py [a|b|c|all]
+# Artes 01 a 03, de 23/12/2026. Uso: python3 artes_01_a_03.py [a|b|c|a2|all]
 # Pede: pip install weasyprint pymupdf pillow
 import pathlib, tempfile
 AQUI = pathlib.Path(__file__).resolve().parent
@@ -85,7 +85,7 @@ body {{ width: 1080px; height: 1920px; position: relative; overflow: hidden; fon
 '''
 
 # ---------------------------------------------------------------- A
-def art_a():
+def art_a(frase='post novo toda semana, segue lá', tam=46):
     grid = ''.join(f'<div class="t"><img src="{thumb(i)}"></div>' for i in range(1, 10))
     return f'''<!doctype html><html><head><style>{FONTS}
 body {{ background: {TERRA}; }}
@@ -134,7 +134,7 @@ h1 em {{ font-style: normal; color: {MUST}; }}
 <img class="abs ks" src="file://{L}/ks-rust-tone.png">
 <div class="abs eyebrow"><img src="{icon('heart-fill', MUST)}"><span>CONTEÚDO EDUCATIVO</span></div>
 <h1 class="abs">Plano de<br>saúde sem<br><em>letra miúda.</em></h1>
-<div class="abs hand">post novo toda semana, segue lá</div>
+<div class="abs hand" style="font-size:{tam}px">{frase}</div>
 
 <div class="abs phone"><div class="screen">
   <div class="island"></div><div class="sb">9:41</div>
@@ -259,7 +259,8 @@ def render(key, html, name):
     im.save(f'{D}/{name}.png')
     print(name, doc[0].rect, im.size)
 
-ARTS = {'a': (art_a, '01-perfil'), 'b': (art_b, '02-pesquisa'), 'c': (art_c, '03-enquete')}
+ARTS = {'a': (art_a, '01-perfil'), 'b': (art_b, '02-pesquisa'), 'c': (art_c, '03-enquete'),
+        'a2': (lambda: art_a('post novo segunda, quarta e sexta', 44), '01-perfil-v2')}   # versão de 29/12/2026, com os dias dos posts
 which = sys.argv[1] if len(sys.argv) > 1 else 'all'
 for k, (fn, name) in ARTS.items():
     if which in ('all', k):
