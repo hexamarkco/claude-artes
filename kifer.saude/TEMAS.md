@@ -94,7 +94,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 |---|---|---|---|---|
 | 01/03 | Rio 462 anos, em que maternidade você nasceu? | carrossel | agendado | [rio-462-anos](2027-03/rio-462-anos/) |
 | 03/03 | O preventivo mudou, teste de DNA-HPV | carrossel | agendado | [preventivo-mudou](2027-03/preventivo-mudou/) |
-| 04/03 | NotreDame, Prata, Ouro ou Diamante? | carrossel | arte aprovada, aguardando agendamento | [notredame-metais](2027-03/notredame-metais/) |
+| 04/03 | NotreDame, Prata, Ouro ou Diamante? | carrossel | agendado no CRM às 19h | [notredame-metais](2027-03/notredame-metais/) |
 | 05/03 | Os 5 médicos da família | carrossel | agendado | [medicos-da-familia](2027-03/medicos-da-familia/) |
 | 08/03 | Flor murcha, direito não, Dia da Mulher | carrossel | agendado | [flor-murcha-direito-nao](2027-03/flor-murcha-direito-nao/) |
 | 10/03 | Que cor saiu hoje? Dia do Rim | carrossel | agendado | [que-cor-saiu-hoje](2027-03/que-cor-saiu-hoje/) |
