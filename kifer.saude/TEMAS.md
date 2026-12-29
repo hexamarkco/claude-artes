@@ -47,6 +47,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 | 01/01 | Feliz Ano Novo | foto única | agendado | [ano-novo](2027-01/ano-novo/) |
 | 04/01 | Ano novo, plano revisado | carrossel | agendado | [resolucoes-v2](2027-01/resolucoes-v2/) |
 | 05/01 | Pronto-socorro infantil na Baixada | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
+| 05/01, data sugerida | Plano de saúde sabor energético, cartão de desconto não é plano | carrossel | arte pronta, aguardando ok | [sabor-energetico](2027-01/sabor-energetico/) |
 | 06/01 | Janeiro Branco, terapia sem limite de sessões | foto única | agendado | [janeiro-branco](2027-01/janeiro-branco/) |
 | 07/01 | Quanto subiu o seu plano? | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 | 08/01 | Dengue no verão, exames cobertos | carrossel | agendado | [dengue-v2](2027-01/dengue-v2/) |

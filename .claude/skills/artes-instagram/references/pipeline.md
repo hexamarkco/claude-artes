@@ -103,4 +103,6 @@ Gera três folhas: `tira-N.jpg` (três slides colados), `cortes.jpg` (cada linha
 - **Ícone não existe:** o kit mostra nomes parecidos. Os nomes são em inglês, com hífen.
 - **Letra diferente do esperado:** a fonte não carregou. Confira se `marca/fontes` está completa.
 - **Texto dentro do SVG não quebra sozinho.** Use `box` para texto com mais de uma linha.
+- **Motor `webkit` trava sem dar erro:** instale também `python3-gi-cairo` e aponte `KIFER_PYTHON_GI` para um script que chame `dbus-run-session -- /usr/bin/python3.12 "$@"`.
+- **Objeto em 3D sem gastar IA:** `kifer.saude/2027-01/sabor-energetico/fonte/lata.py` mostra um objeto no Blender (`pip install bpy`) com o rótulo desenhado em 2D.
 - **Emoji na arte** sai diferente em cada sistema. Prefira ícone.

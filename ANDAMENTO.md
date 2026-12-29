@@ -19,6 +19,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 | 19/04, plano barato demais | @kifer.saude | confirmar se a primeira parcela também se paga à operadora ou à administradora |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
 | 10/01, nota da operadora | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
+| Plano de saúde sabor energético, sugerido para 05/01 às 19h | @kifer.saude | ok na arte, na legenda e na data. Reler a regra da ANS sobre cartões antes de publicar |
 | Narração dos vídeos de janeiro | @kifer.saude | decidir se terão voz. Funcionam sem |
 
 ## Pronto
@@ -40,6 +41,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 29/12/2026: carrossel "Plano de saúde sabor energético", 7 lâminas, latas em 3D no Blender sem crédito de IA, aguardando ok.
 - 29/12/2026: Prazer, Nick (15/02) refeito com a história de 2022 a 2024 e os números atualizados, aprovado e enviado ao CRM no lugar da versão antiga. Só a lâmina 3 e a legenda mudaram.
 - 29/12/2026: carrossel NotreDame Linha Metais (04/03) aprovado; seis lâminas, fonte e legenda salvas. Aguardando agendamento no CRM.
 - 29/12/2026: carrossel da nota da operadora (IDSS 2026), 7 lâminas, boletim em aviãozinho, aprovado e enviado ao CRM.

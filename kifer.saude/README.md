@@ -39,6 +39,7 @@ Capas e stories fixos dos destaques ficam em [destaques](destaques/).
 |---|---|---|---|
 | 01/01 | Feliz Ano Novo | [ano-novo](2027-01/ano-novo/) | |
 | 04/01 | Ano novo, plano revisado | [resolucoes-v2](2027-01/resolucoes-v2/) | [resolucoes](2027-01/resolucoes/) |
+| 05/01, data sugerida | Plano de saúde sabor energético | [sabor-energetico](2027-01/sabor-energetico/) | |
 | 06/01 | Janeiro Branco | [janeiro-branco](2027-01/janeiro-branco/) | |
 | 08/01 | Dengue no verão | [dengue-v2](2027-01/dengue-v2/) | [dengue](2027-01/dengue/) |
 | 09/01 | 2027 vai ser meu ano | [meu-ano](2027-01/meu-ano/) | |
