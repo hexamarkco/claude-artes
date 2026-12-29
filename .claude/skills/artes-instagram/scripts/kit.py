@@ -64,6 +64,9 @@ def h(t, cor, s=88, mt=20, w=800): return f'<div style="font:{w} {s}px/1.03 Sora
 def p(t, cor=TX, mt=30, s=38, lh=1.46): return f'<div style="font:400 {s}px/{lh} Poppins;color:{cor};margin-top:{mt}px">{t}</div>'
 def nota(t, cor, mt=28, s=24): return f'<div style="font:500 {s}px/1.45 Poppins;color:{cor};margin-top:{mt}px">{t}</div>'
 def mao(t, x, y, s, cor, r=-4): return box(x, y, t, f'font:{s}px/1.4 Hand;white-space:nowrap;color:{cor};transform:rotate({r}deg);transform-origin:left')
+def plano(html, x, y, graus, st=''):
+    """texto deitado em um plano inclinado (dobra de papel, placa, lateral de caixa), acompanhando a borda"""
+    return box(x, y, html, f'transform:skewY({graus}deg);transform-origin:left top;{st}')
 def ic(n, s, cor, peso='fill'): return f'<svg width="{s}" height="{s}" viewBox="0 0 256 256" style="display:block;flex:none"><path fill="{cor}" d="{_desenho(n, peso)}"/></svg>'
 def quad(n, fundo, cor, s=92, r=24, peso='fill'): return f'<div class="f" style="width:{s}px;height:{s}px;border-radius:{r}px;background:{fundo};justify-content:center;flex:none">{ic(n, int(s*.58), cor, peso)}</div>'
 def zap(s, cor='#fff'): return re.sub(r'<svg ', f'<svg width="{s}" height="{s}" fill="{cor}" style="display:block;flex:none" ', _ZAP, count=1)

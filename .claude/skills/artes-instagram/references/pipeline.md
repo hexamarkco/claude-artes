@@ -24,11 +24,11 @@ python -m playwright install chromium      # pule se já houver Chrome ou Edge
 python .claude/skills/artes-instagram/scripts/checar_ambiente.py
 ```
 
-O repositório tem muitas imagens. Para baixar só o necessário para desenhar:
+O repositório tem muitas imagens. Para baixar só o necessário para desenhar (troque `2027-04` pelo mês da arte nova, e some `kifer.saude/2027-01/reels` se for vídeo):
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/hexamarkco/claude-artes.git
-cd claude-artes && git sparse-checkout set marca .claude .agents andamento kifer.saude/2027-04
+cd claude-artes && git sparse-checkout set marca .claude .agents andamento kifer.saude/2026-12/mei-v2 kifer.saude/2027-01/amil-bronze-mais kifer.saude/2027-01/meu-ano kifer.saude/2027-04
 ```
 
 ## Desenhar
@@ -63,6 +63,7 @@ São ferramentas soltas. **Nenhuma decide o layout.** HTML, CSS e SVG escritos �
 | `clip(i, html, n)` | prende um desenho a um slide, com as coordenadas da faixa |
 | `col(i, html, top)` | coluna de texto na margem |
 | `eb`, `olho`, `tit`, `h`, `p`, `nota`, `mao`, `pg` | textos nos estilos da marca |
+| `plano(html, x, y, graus)` | texto deitado em superfície inclinada, como dobra de papel ou placa |
 | `g_(...)` com `ci`, `rt`, `poli`, `pa`, `tr`, `tx`, `gt`, `icg` | desenho SVG: círculo, retângulo, polígono, caminho, traço, texto, grupo, ícone |
 | `ic(nome, tam, cor)`, `quad` | ícone Phosphor. `icones('heart')` procura nomes, em inglês |
 | `zap`, `zp` | logo oficial do WhatsApp e cartão de contato |

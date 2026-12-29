@@ -1,6 +1,6 @@
 # Fichas de trabalho em andamento
 
-Uma pasta por mês de publicação, para outra pessoa ou outra IA continuar de onde parou.
+Uma pasta por mês de publicação, e `testes-das-skills/`. Servem para outra pessoa ou outra IA continuar de onde parou.
 
 - `LEIA.md`: temas aprovados, estado de cada um, roteiro e fatos já lidos
 - `legendas.md`: legendas prontas do mês
