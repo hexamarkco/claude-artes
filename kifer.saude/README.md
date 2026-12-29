@@ -131,3 +131,11 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 | 28/04 | Dói aqui. Que médico eu procuro? | [doi-aqui](2027-04/doi-aqui/) |
 | 29/04 | Qual operadora combina com você? | [qual-combina](2027-04/qual-combina/) |
 | 30/04 | A sua profissão pode dar um plano | [profissao-da-plano](2027-04/profissao-da-plano/) |
+
+## Maio de 2027
+
+| Data | Tema | Versão final |
+|---|---|---|
+| 05/05 | A gaveta de remédios da sua casa | [gaveta-de-remedios](2027-05/gaveta-de-remedios/) |
+| 07/05 | Mãe marca a consulta de todo mundo. E a dela? | [mae-marca-para-todos](2027-05/mae-marca-para-todos/) |
+| 12/05 | Para quem achou a veia de primeira | [achou-a-veia-de-primeira](2027-05/achou-a-veia-de-primeira/) |

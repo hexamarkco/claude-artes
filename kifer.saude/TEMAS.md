@@ -134,11 +134,16 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 
 Artes novas deste mês. Tema **aprovado** em 29/12/2026, com o calendário novo. A arte de cada um ainda precisa do ok antes do CRM. Formato: carrossel, às 19h.
 
+| Data | Tema | Formato | Estado | Arte |
+|---|---|---|---|---|
+| 05/05 | A gaveta de remédios da sua casa | carrossel | arte pronta, aguardando ok | [gaveta-de-remedios](2027-05/gaveta-de-remedios/) |
+| 07/05 | Mãe marca a consulta de todo mundo. E a dela? | carrossel | arte pronta, aguardando ok | [mae-marca-para-todos](2027-05/mae-marca-para-todos/) |
+| 12/05 | Para quem achou a veia de primeira | carrossel | arte pronta, aguardando ok | [achou-a-veia-de-primeira](2027-05/achou-a-veia-de-primeira/) |
+
+Faltam desenhar:
+
 | Data | Tema | Sobre o quê | Ideia de capa |
 |---|---|---|---|
-| 05/05 | A gaveta de remédios da sua casa | Dia do Uso Racional de Medicamentos. O que guardar, o que jogar fora e onde descartar | gaveta aberta que atravessa os slides |
-| 07/05 | Mãe marca a consulta de todo mundo. E a dela? | Véspera do Dia das Mães (09/05). O check-up que ela vive adiando | foto com emoção |
-| 12/05 | Para quem achou a veia de primeira | Dia da Enfermagem. Homenagem com humor, para marcar uma enfermeira ou um enfermeiro | foto |
 | 31/05 | Cheiro de morango, nicotina de verdade | Dia Mundial sem Tabaco, o cigarro eletrônico | morango gigante soltando fumaça |
 
 ## Junho de 2027
