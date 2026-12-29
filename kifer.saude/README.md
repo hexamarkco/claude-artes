@@ -148,3 +148,6 @@ Feitos em janeiro e espalhados de 20/01 a 14/04, às 12h. O nome do arquivo guar
 | 21/06 | Assim, do A5 ao A80 | [assim-a5-a80](2027-04/assim-a5-a80/) |
 | 25/06 | Amil, a sua carência pode contar | [amil-carencia](2027-03/amil-carencia/) |
 | 30/06 | Qual operadora combina com você? | [qual-combina](2027-04/qual-combina/) |
+| 31/05 | Cheiro de morango, nicotina de verdade | [cheiro-de-morango](2027-05/cheiro-de-morango/) |
+| 11/06 | Quer ser o meu contato de emergência? | [contato-de-emergencia](2027-06/contato-de-emergencia/) |
+| 14/06 | Qual é o seu tipo? | [qual-e-o-seu-tipo](2027-06/qual-e-o-seu-tipo/) |

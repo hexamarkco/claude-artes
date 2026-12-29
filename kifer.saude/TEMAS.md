@@ -139,12 +139,8 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 24/05 | Reembolso por livre escolha | carrossel | no CRM, aguardando aprovação | [reembolso-v2](2027-01/reembolso-v2/) |
 | 26/05 | Leve, 14 clínicas próprias | carrossel | no CRM, aguardando aprovação | [leve-celular-v2](2027-02/leve-celular-v2/) |
 | 28/05 | Casou ou juntou? Cônjuge como dependente | carrossel | no CRM, aguardando aprovação | [casou-juntou](2027-02/casou-juntou/) |
+| 31/05 | Cheiro de morango, nicotina de verdade | carrossel | arte pronta, aguardando ok | [cheiro-de-morango](2027-05/cheiro-de-morango/) |
 
-Faltam desenhar:
-
-| Data | Tema | Sobre o quê | Ideia de capa |
-|---|---|---|---|
-| 31/05 | Cheiro de morango, nicotina de verdade | Dia Mundial sem Tabaco, o cigarro eletrônico | morango gigante soltando fumaça |
 
 ## Junho de 2027
 
@@ -156,6 +152,8 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 04/06 | Teto mensal da coparticipação | carrossel | no CRM, aguardando aprovação | [teto-copart](2027-01/teto-copart/) |
 | 07/06 | NotreDame, Prata, Ouro ou Diamante? | carrossel | no CRM, aguardando aprovação | [notredame-metais](2027-03/notredame-metais/) |
 | 09/06 | Plano odontológico vale a pena? | carrossel | no CRM, aguardando aprovação | [odonto-v2](2027-02/odonto-v2/) |
+| 11/06 | Quer ser o meu contato de emergência? | carrossel | arte pronta, aguardando ok | [contato-de-emergencia](2027-06/contato-de-emergencia/) |
+| 14/06 | Qual é o seu tipo? | carrossel | arte pronta, aguardando ok | [qual-e-o-seu-tipo](2027-06/qual-e-o-seu-tipo/) |
 | 21/06 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
 | 25/06 | Amil, a sua carência pode contar | carrossel | no CRM, aguardando aprovação | [amil-carencia](2027-03/amil-carencia/) |
 | 30/06 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
@@ -164,8 +162,6 @@ Faltam desenhar:
 
 | Data | Tema | Sobre o quê | Ideia de capa |
 |---|---|---|---|
-| 11/06 | Quer ser o meu contato de emergência? | Véspera do Dia dos Namorados. Cartões para mandar ao par | cartas de amor |
-| 14/06 | Qual é o seu tipo? | Dia do Doador de Sangue, com cara de aplicativo de paquera | perfil de A+, O- e companhia |
 | 16/06 | Saiu o teto de 2027. Você está embaixo dele? | Reajuste novo da ANS e quem fica de fora. Só com o número oficial publicado | teto baixando sobre o título |
 | 18/06 | Pasta de dente é para dente | Festa junina e queimadura, o que não passar e o que fazer | fogueira feita de tubos de pasta |
 | 23/06 | Monte a escalação da sua saúde | Véspera da abertura da Copa Feminina, no Maracanã. Quem é o goleiro do seu plano? | prancheta de técnico |
