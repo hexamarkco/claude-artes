@@ -13,7 +13,7 @@ As 11 artes estão prontas. O estado de cada uma fica no [histórico de temas](.
 | 07/04 | Bingo da saúde | `kifer.saude/2027-04/bingo-da-saude/` |
 | 09/04 | Gripe, resfriado ou drama? | `kifer.saude/2027-04/gripe-resfriado-ou-drama/` |
 | 16/04 | Rouco há mais de 15 dias? | `kifer.saude/2027-04/rouco-ha-15-dias/` |
-| 19/04 | Plano barato demais? | `kifer.saude/2027-04/plano-barato-demais/` |
+| 19/04 | Plano barato demais? | `kifer.saude/2027-04/plano-barato-demais-v2/` |
 | 21/04 | Dente não respeita feriado | `kifer.saude/2027-04/dente-nao-respeita-feriado/` |
 | 23/04 | Os dragões do plano (São Jorge) | `kifer.saude/2027-04/dragoes-do-plano/` |
 | 26/04 | 12 por 8 não é mais nota 10 | `kifer.saude/2027-04/doze-por-oito/` |
