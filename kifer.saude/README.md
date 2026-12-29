@@ -42,6 +42,7 @@ Capas e stories fixos dos destaques ficam em [destaques](destaques/).
 | 06/01 | Janeiro Branco | [janeiro-branco](2027-01/janeiro-branco/) | |
 | 08/01 | Dengue no verão | [dengue-v2](2027-01/dengue-v2/) | [dengue](2027-01/dengue/) |
 | 09/01 | 2027 vai ser meu ano | [meu-ano](2027-01/meu-ano/) | |
+| 10/01, data sugerida | A sua operadora tirou nota | [nota-da-operadora](2027-01/nota-da-operadora/) | |
 | 11/01 | Mito ou verdade | [mitos-v2](2027-01/mitos-v2/) | [mitos](2027-01/mitos/) |
 | 13/01 | Teto da coparticipação | [teto-copart](2027-01/teto-copart/) | |
 | 15/01 | Reembolso | [reembolso-v2](2027-01/reembolso-v2/) | [reembolso](2027-01/reembolso/) |

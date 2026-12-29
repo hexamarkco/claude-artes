@@ -50,6 +50,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 | 07/01 | Quanto subiu o seu plano? | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 | 08/01 | Dengue no verão, exames cobertos | carrossel | agendado | [dengue-v2](2027-01/dengue-v2/) |
 | 09/01 | 2027 vai ser meu ano, janeiro contra dezembro | carrossel | no CRM, aguardando aprovação | [meu-ano](2027-01/meu-ano/) |
+| 10/01 | A sua operadora tirou nota. Você sabe qual foi? IDSS da ANS, sem citar operadora. Data sugerida | carrossel | arte pronta, aguardando ok | [nota-da-operadora](2027-01/nota-da-operadora/) |
 | 11/01 | Mito ou verdade, raspadinha | carrossel | agendado | [mitos-v2](2027-01/mitos-v2/) |
 | 12/01 | Maternidades na Baixada | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 | 13/01 | Teto mensal da coparticipação | carrossel | agendado | [teto-copart](2027-01/teto-copart/) |
