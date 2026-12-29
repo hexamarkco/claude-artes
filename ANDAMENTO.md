@@ -24,7 +24,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 ## Pronto
 
-- 04/03, NotreDame Linha Metais: versão editorial aprovada em 29/12/2026, salva em [notredame-metais](kifer.saude/2027-03/notredame-metais/), aguardando agendamento no CRM.
+- 04/03, NotreDame Linha Metais: versão editorial aprovada em 29/12/2026, salva em [notredame-metais](kifer.saude/2027-03/notredame-metais/), agendado no CRM para 04/03/2027 às 19h (Brasília).
 
 - @kifer.saude: dezembro de 2026 a abril de 2027, no [índice](kifer.saude/README.md).
 - Vídeos de janeiro: sete, aprovados em 28/12/2026, em `kifer.saude/2027-01/reels/`. As listas de hospitais (05, 12 e 19/01) precisam ser conferidas de novo na manhã da postagem.
@@ -44,7 +44,7 @@ Uma linha por entrega, a mais nova em cima.
 - 29/12/2026: plano barato demais (19/04) corrigido, com a taxa de adesão paga ao corretor como exceção. Falta o ok para trocar no CRM.
 - 29/12/2026: carrossel "Plano de saúde sabor energético", 7 lâminas, latas em 3D no Blender sem crédito de IA, aprovado e enviado ao CRM para 05/01.
 - 29/12/2026: Prazer, Nick (15/02) refeito com a história de 2022 a 2024 e os números atualizados, aprovado e enviado ao CRM no lugar da versão antiga. Só a lâmina 3 e a legenda mudaram.
-- 29/12/2026: carrossel NotreDame Linha Metais (04/03) aprovado; seis lâminas, fonte e legenda salvas. Aguardando agendamento no CRM.
+- 29/12/2026: carrossel NotreDame Linha Metais (04/03) aprovado; seis lâminas, fonte e legenda salvas. Agendado no CRM para 04/03/2027 às 19h (Brasília).
 - 29/12/2026: carrossel da nota da operadora (IDSS 2026), 7 lâminas, boletim em aviãozinho, aprovado e enviado ao CRM.
 - 29/12/2026: histórico de temas criado, de dezembro a junho, com maio e junho propostos. Abril inteiro no CRM, aguardando aprovação.
 - 29/12/2026: as 11 artes de abril, de 02 a 30/04, salvas com código e legendas, aguardando ok.
