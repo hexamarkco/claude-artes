@@ -44,13 +44,17 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 | Primeira leva da Luiza (geladeira, revista, papel, diário) | ela e o Nick odiaram | seguir o estilo Assinatura |
 | Boia em mesa de madeira (Luiza) | queria areia de praia | o cenário faz parte da ideia |
 
+| Arte chapada (fundo sólido + texto sólido + formas simples) | Nick, 29/12: faltavam artefatos e visual trabalhado | direção de arte editorial, recortes/objetos com propósito, integração de cena e tipografia |
+| Inventar outro fechamento | Nick, 29/12: a última página dos carrosséis da Kifer é padrão | seguir uma lâmina final aprovada de referência, adaptar só CTA, texto e número |
+
 ## Combinados de trabalho
 
 - Mostrar o calendário do mês antes de produzir.
 - Todo tema fica anotado no histórico do perfil (`kifer.saude/TEMAS.md`), por qualquer IA. Pedido da Luiza em 29/12/2026.
 - Produzir em lotes pequenos e mostrar a tira com os slides colados.
 - Quando a ideia for nova, mostrar duas ou três capas antes de fazer os seis slides.
-- Imagem de IA em baixa qualidade primeiro.
+- Imagem de IA em baixa qualidade primeiro quando estiver testando conceito. Nick, 29/12: nem tudo precisa ser feito em HTML; usar GPT Images para gerar elementos e integrar à arte quando isso eleva a qualidade.
+- Revisar cada arte exportada de ponta a ponta antes de mostrar: contexto e fontes, direção de arte, identidade, última lâmina padrão, legibilidade, cortes, ortografia, dimensões e qualidade. Corrigir e revisar novamente. Pedido explícito de Nick em 29/12.
 - Depois de duas rodadas sem funcionar, trocar o tema ou a ideia, sem remendar.
 - Arte aprovada vai direto para a `main`, com uma linha no índice. Eles já reclamaram de não achar as artes no GitHub.
 
