@@ -9,10 +9,10 @@ Estilo do mês: 2D liso, sem ruído, sem sombra, cada post com desenho próprio.
 | 02/04 | Quantas sessões? As que o médico pedir | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/quantas-sessoes/` |
 | 05/04 | Mentiras que todo mundo conta para o médico | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/mentiras-para-o-medico/` |
 | 07/04 | Bingo da saúde | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/bingo-da-saude/` |
-| 09/04 | Gripe, resfriado ou drama? | falta. Rascunho da capa |
-| 16/04 | Rouco há mais de 15 dias? | falta. Rascunho da capa, com defeito |
-| 19/04 | Plano barato demais? | falta. Rascunho da capa |
-| 21/04 | Dente não respeita feriado | falta. Rascunho da capa, bom |
+| 09/04 | Gripe, resfriado ou drama? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/gripe-resfriado-ou-drama/` |
+| 16/04 | Rouco há mais de 15 dias? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/rouco-ha-15-dias/` |
+| 19/04 | Plano barato demais? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/plano-barato-demais/` |
+| 21/04 | Dente não respeita feriado | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/dente-nao-respeita-feriado/` |
 | 23/04 | Os dragões do plano (São Jorge) | falta. Sem rascunho |
 | 26/04 | 12 por 8 não é mais nota 10 | falta. Sem rascunho |
 | 28/04 | Dói aqui. Que médico eu procuro? | falta. Sem rascunho |

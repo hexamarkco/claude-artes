@@ -112,6 +112,10 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 | 05/04 | Mentiras que todo mundo conta para o médico, **aguardando ok** | [mentiras-para-o-medico](2027-04/mentiras-para-o-medico/) |
 | 07/04 | Bingo da saúde, **aguardando ok** | [bingo-da-saude](2027-04/bingo-da-saude/) |
 | 08/04 | MedSênior, fez 49 | [medsenior-49](2027-04/medsenior-49/) |
+| 09/04 | Gripe, resfriado ou drama?, **aguardando ok** | [gripe-resfriado-ou-drama](2027-04/gripe-resfriado-ou-drama/) |
 | 15/04 | Bradesco começa em 3 | [bradesco-3-pessoas](2027-04/bradesco-3-pessoas/) |
+| 16/04 | Rouco há mais de 15 dias?, **aguardando ok** | [rouco-ha-15-dias](2027-04/rouco-ha-15-dias/) |
+| 19/04 | Plano barato demais?, **aguardando ok** | [plano-barato-demais](2027-04/plano-barato-demais/) |
+| 21/04 | Dente não respeita feriado, **aguardando ok** | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 22/04 | Assim, do A5 ao A80 | [assim-a5-a80](2027-04/assim-a5-a80/) |
 | 29/04 | Qual operadora combina com você? | [qual-combina](2027-04/qual-combina/) |
