@@ -1,4 +1,7 @@
-"""Artes 04 a 09, de 29/12/2026. Uso: python3 artes_04_a_09.py [04 05 ...]"""
+"""Artes 04 a 10, de 29/12/2026. Uso: python3 artes_04_a_10.py [05 06 ...]
+
+A 04 foi recusada pela Luiza (rolagem e botão Seguir não fazem sentido no status). O código fica só como registro.
+"""
 import sys, math
 from base import *
 
@@ -59,7 +62,7 @@ def a05():
     o += box(0, 312, 'plano de saúde', f'width:1080px;text-align:center;font:800 118px/1.08 Sora;letter-spacing:-.045em;color:{GO}')
     t = tr('M520 610 L372 474', DD, 13) + tr('M560 610 L742 462', DD, 13) + ci(372, 474, 17, GO) + ci(742, 462, 17, GO)
     t += pa('M430 640 Q540 540 650 640Z', DD)
-    t += tr('M250 1336 L214 1412', DD, 30) + tr('M830 1336 L866 1412', DD, 30)
+    t += tr('M190 1336 L152 1412', DD, 30) + tr('M890 1336 L928 1412', DD, 30)
     t += rt(60, 620, 960, 730, 84, DD) + rt(84, 644, 912, 682, 64, RU)
     t += rt(116, 676, 700, 618, 74, DD)
     # botões
@@ -89,9 +92,9 @@ def a05():
     fala = box(136, 1186, '“Como assim, carência?!”', f'width:660px;height:90px;text-align:center;font:600 42px/82px Poppins;color:{OF};background:{DD}')
     o += box(136, 696, box(0, 0, box(-136, -696, g_(s)), 'width:660px;height:490px;overflow:hidden') + box(-136, -696, fala), 'width:660px;height:578px;border-radius:58px;overflow:hidden')
     # grade de programação
-    o += box(0, 1408, 'Capítulo novo toda', f'width:1080px;text-align:center;font:500 42px/1.2 Poppins;color:{OF}')
+    o += box(0, 1408, 'Capítulo novo no Instagram', f'width:1080px;text-align:center;font:500 44px/1.2 Poppins;color:{OF}')
     o += box(0, 1458, 'segunda, quarta e sexta', f'width:1080px;text-align:center;font:800 68px/1.1 Sora;letter-spacing:-.05em;color:{OF};white-space:nowrap')
-    o += box(0, 1556, f'<div style="display:inline-flex;align-items:center;gap:22px;background:{GO};border-radius:60px;padding:20px 44px 20px 34px">{ig(58, TE)}<span style="font:800 56px/1 Sora;letter-spacing:-.045em;color:{TE};position:relative;top:-3px">@kifer.saude</span></div>', 'width:1080px;text-align:center')
+    o += box(0, 1556, f'<div style="display:inline-flex;align-items:center;gap:24px;background:{GO};border-radius:70px;padding:22px 52px 22px 42px">{ig(76, TE)}<span style="font:800 78px/1 Sora;letter-spacing:-.045em;color:{TE};position:relative;top:-3px">@kifer.saude</span></div>', 'width:1080px;text-align:center')
     salvar(o, '05-novela')
 
 # ------------------------------------------------------------------ 06 carência não é isso
@@ -119,54 +122,37 @@ def a06():
     c += ci(440, 900, 22, CL) + ci(640, 900, 22, CL)
     # vaso
     c += pa('M96 1300 L984 1300 L900 2000 L180 2000Z', DD) + rt(50, 1212, 980, 152, 34, TE)
-    for k in range(7): c += poli([(225 + k * 90, 1720), (270 + k * 90, 1660), (315 + k * 90, 1720), (270 + k * 90, 1780)], '#3f2618')
+    for k in range(7): c += poli([(225 + k * 90, 1770), (270 + k * 90, 1710), (315 + k * 90, 1770), (270 + k * 90, 1830)], '#3f2618')
     o += g_(c)
     o += box(692, 584, f'<div style="background:{OF};border-radius:30px;padding:16px 34px 20px;font:800 44px/1.1 Sora;letter-spacing:-.04em;color:{TE};white-space:nowrap">me abraça?</div><svg width="60" height="40" style="display:block;margin-left:26px;margin-top:-2px"><path d="M0 0 L54 0 L6 38Z" fill="{OF}"/></svg>', 'transform:rotate(4deg)')
     o += box(50, 1212, f'<div class="f" style="justify-content:center;height:152px;gap:24px">{ig(76, GO)}<span style="font:800 78px/1 Sora;letter-spacing:-.045em;color:{OF};position:relative;top:-4px">@kifer.saude</span></div>', 'width:980px')
-    o += box(140, 1392, f'No plano de saúde, carência é o <b style="color:{GO}">tempo de espera</b> até você poder usar cada cobertura.', f'width:800px;text-align:center;font:500 42px/1.36 Poppins;color:{OF}')
+    o += box(130, 1396, f'No plano de saúde, é o<br><b style="color:{GO}">tempo de espera</b> para<br>usar cada cobertura.', f'width:820px;text-align:center;font:500 52px/1.3 Poppins;color:{OF}')
     salvar(o, '06-cacto')
 
-# ------------------------------------------------------------------ 07 palavras cruzadas
+# ------------------------------------------------------------------ 07 que palavra é essa
 def a07():
-    o = folha(OF)
-    c = 64; ox, oy = 92, 606      # canto da grade
-    linhas = ''
-    for i in range(-2, 18): linhas += tr(f'M{ox+i*c} {oy-c} L{ox+i*c} {oy+10*c}', '#f1e6d8', 3)
-    for j in range(-1, 11): linhas += tr(f'M0 {oy+j*c} L1080 {oy+j*c}', '#f1e6d8', 3)
-    o += g_(linhas)
-    P = [('COPARTICIPACAO', 0, 2, 1, 0, 2), ('CARENCIA', 0, 2, 0, 1, 1), ('REDE', 4, 2, 0, 1, 3), ('REAJUSTE', 10, 0, 0, 1, 4)]
-    cel = {}
-    for w_, x, y, dx, dy, n in P:
-        for k, l in enumerate(w_): cel.setdefault((x + dx * k, y + dy * k), l)
-    given = {(0, 2), (0, 5), (0, 9), (3, 2), (5, 2), (8, 2), (13, 2), (10, 0), (10, 5)}
-    rede = {(4, 2), (4, 3), (4, 4), (4, 5)}
-    s = ''
-    for (x, y), l in cel.items():
-        X0, Y0 = ox + x * c, oy + y * c
-        fundo = GO if (x, y) in rede else '#ffffff'
-        s += rt(X0, Y0, c, c, 0, fundo, f'stroke="{DD}" stroke-width="5"')
-        if (x, y) in rede: s += tx(X0 + c / 2 + 2, Y0 + 50, l, 42, TE)
-        elif (x, y) in given: s += tx(X0 + c / 2 + 2, Y0 + 50, l, 42, DD)
-    for n, X0, Y0 in ((1, 0, 1), (2, -1, 2), (3, 4, 1), (4, 10, -1)):
-        s += ci(ox + X0 * c + c / 2, oy + Y0 * c + c / 2, 25, TE) + tx(ox + X0 * c + c / 2, oy + Y0 * c + c / 2 + 12, str(n), 32, OF, ls='0em')
-    # tarja de jornal
-    o += g_(rt(0, 0, 1080, 226, 0, TE))
-    o += box(84, 250, 'Palavras cruzadas', f'font:300 72px/1.05 Sora;letter-spacing:-.05em;color:{DD};white-space:nowrap')
-    o += box(80, 322, 'do seu plano.', f'font:800 130px/1.06 Sora;letter-spacing:-.045em;color:{TE};white-space:nowrap')
-    o += box(86, 482, 'Quantas você acerta sem perguntar?', f'font:500 42px/1.2 Poppins;color:{TX};white-space:nowrap')
-    o += g_(s)
-    # dicas
-    D = ['Tempo de espera do plano novo', 'Parte que você paga quando usa', 'Hospitais, clínicas e laboratórios', 'Aumento da mensalidade']
-    # ficam no vazio da grade
-    li = ''.join(f'<div class="f" style="gap:18px;margin-top:11px"><div class="f" style="flex:none;width:48px;height:48px;border-radius:50%;background:{TE};justify-content:center;font:800 27px/1 Sora;color:{OF}">{i+1}</div><div style="font:500 34px/1.22 Poppins;color:{DD}">{t}</div></div>' for i, t in enumerate(D))
-    o += box(92, 1254, li, 'width:900px')
-    # lápis
-    l = gt(rt(0, -40, 520, 80, 0, RU) + rt(0, -13, 520, 26, 0, CL) + rt(520, -40, 56, 80, 0, GO) + rt(576, -40, 84, 80, 26, PS) + poli([(0, -40), (0, 40), (-110, 0)], SD) + poli([(-68, -15), (-68, 15), (-110, 0)], DD), 'translate(800 1296) rotate(56)')
-    o += box(0, 1522, '', f'width:1080px;height:398px;background:{TE}')
-    o += g_(l)
-    o += box(94, 1546, 'Confira as respostas em', f'font:500 36px/1.2 Poppins;color:{OF}')
-    o += arroba(92, 1600, 72, OF, GO)
-    salvar(o, '07-cruzadas')
+    o = folha(SD)
+    o += g_(gt(tx(0, 0, '?', 1500, '#dfc8ab'), 'translate(760 1330) rotate(12)'))
+    o += box(84, 244, 'Que palavra', f'font:300 100px/1.05 Sora;letter-spacing:-.05em;color:{DD};white-space:nowrap')
+    o += box(80, 362, 'é essa?', f'font:800 164px/1.05 Sora;letter-spacing:-.045em;color:{TE};white-space:nowrap')
+    p = ''
+    for j, lin in enumerate(('RE_J', '_STE')):
+        for i, l in enumerate(lin):
+            x, y = 84 + i * 232, 586 + j * 250
+            falta = l == '_'
+            gira = ((-2, 2, -3, 2), (3, -2, 2, -2))[j][i]
+            c = rt(-106, -112, 212, 224, 34, GO if falta else TE)
+            if falta: c += rt(-90, -96, 180, 192, 24, 'none', f'stroke="{TE}" stroke-width="7" stroke-dasharray="20 17"') + tx(0, 50, '?', 146, TE)
+            else: c += tx(-3, 57, l, 160, OF)
+            p += gt(c, f'translate({x+106} {y+112}) rotate({gira})')
+    o += g_(p)
+    o += box(84, 1102, f'Dica. Ela chega todo ano<br>na mensalidade.', f'font:600 54px/1.28 Poppins;color:{DD};white-space:nowrap')
+    # balão de resposta, como a pessoa responde no próprio status
+    o += g_(rt(84, 1280, 912, 166, 52, DD) + poli([(180, 1440), (262, 1440), (180, 1506)], DD))
+    o += box(84, 1280, 'Responde aqui', f'width:912px;text-align:center;font:800 84px/158px Sora;letter-spacing:-.04em;color:{GO}')
+    o += box(300, 1484, 'e entenda no Instagram', f'font:500 42px/1.2 Poppins;color:{TX};white-space:nowrap')
+    o += arroba(84, 1562, 100, TE)
+    salvar(o, '07-que-palavra')
 
 # ------------------------------------------------------------------ 08 a banca
 def a08():
@@ -178,16 +164,15 @@ def a08():
     b += rt(70, 1650, 940, 26, 0, DD)
     b += pa('M20 660 L92 536 L988 536 L1060 660Z', DD) + rt(20, 656, 1040, 30, 0, RU)
     b += rt(98, 706, 884, 660, 0, '#5d1d0b')
-    b += rt(98, 1016, 884, 14, 0, GO) + rt(98, 1352, 884, 14, 0, GO)
+    b += rt(98, 1352, 884, 14, 0, GO)
     b += rt(40, 1386, 1000, 44, 0, GO)
     o += g_(b)
     o += box(20, 552, 'BANCA DA KIFER', f'width:1040px;text-align:center;font:800 74px/1.25 Sora;letter-spacing:.02em;color:{GO}')
-    capas = [('mei-v2', 0), ('rol-ans', 0), ('acomodacao', 0), ('coparticipacao', 0), ('faixa-etaria', 0), ('preexistente', 0)]
-    for k, (t, r) in enumerate(capas):
-        x, y = 122 + (k % 3) * 285, 724 + (k // 3) * 336
-        o += f'<img class="a" src="{_url(RAIZ / f"kifer.saude/2026-12/{t}/01.jpg")}" style="left:{x}px;top:{y}px;width:266px;height:290px;object-fit:cover;object-position:top">'
-        o += g_(rt(x + 118, y - 14, 30, 40, 6, GO))
-    o += box(70, 1452, 'toda segunda, quarta e sexta, de graça', f'width:940px;text-align:center;font:600 40px/1.2 Poppins;color:{GO};white-space:nowrap')
+    for k, t in enumerate(('mei-v2', 'acomodacao')):          # duas capas inteiras, para dar para ler
+        x, y = 122 + k * 428, 780
+        o += foto(x, y + 20, 408, 458, str(RAIZ / f'kifer.saude/2026-12/{t}/01.jpg'), 408)   # corta o "arraste", que não vale no status
+        o += g_(rt(x + 184, y - 76, 40, 124, 8, GO))
+    o += box(70, 1452, 'toda segunda, quarta e sexta, no Instagram', f'width:940px;text-align:center;font:600 37px/1.2 Poppins;color:{GO};white-space:nowrap')
     o += box(112, 1530, f'<div class="f" style="gap:22px">{ig(76, OF)}<span style="font:800 78px/1 Sora;letter-spacing:-.045em;color:{OF};position:relative;top:-4px">@kifer.saude</span></div>', 'width:940px')
     # vira-lata caramelo, freguês da banca
     pelo, esc = '#d99a5b', '#b87439'
@@ -225,6 +210,28 @@ def a09():
     o += box(0, 1512, f'<div class="f" style="justify-content:center;gap:22px">{ig(56, GO)}<span style="font:500 42px/1 Poppins;color:{SD}">Plano de saúde explicado no Instagram</span></div>', 'width:1080px')
     salvar(o, '09-estetoscopio')
 
+# ------------------------------------------------------------------ 10 Copa rticipação
+def a10():
+    o = folha(RU)
+    f = ''
+    for k, (x, y, a) in enumerate(((70, 150, 20), (250, 90, -35), (520, 130, 50), (800, 80, 10), (980, 190, -20), (60, 760, 40), (1010, 700, 15), (110, 1010, -30), (985, 1020, 60), (50, 1270, 10), (1030, 1300, -45), (160, 880, 70), (930, 860, 30), (60, 1700, 25), (1000, 1740, -15), (180, 1800, 50), (880, 1830, 10))):
+        f += gt(rt(-26, -11, 52, 22, 5, '#c8602f') if k % 3 else ci(0, 0, 17, '#c8602f'), f'translate({x} {y}) rotate({a})')
+    o += g_(f)
+    o += box(0, 206, 'Copa', f'width:1080px;text-align:center;font:800 276px/1 Sora;letter-spacing:-.05em;color:{GO}')
+    o += box(0, 466, 'rticipação', f'width:1080px;text-align:center;font:800 134px/1.1 Sora;letter-spacing:-.04em;color:{OF}')
+    o += box(0, 636, 'não dá taça para ninguém.', f'width:1080px;text-align:center;font:500 52px/1.2 Poppins;color:{OF}')
+    t = tr('M300 812 C130 800 130 1030 372 1072', GO, 46) + tr('M780 812 C950 800 950 1030 708 1072', GO, 46)
+    t += pa('M270 740 L810 740 C810 1010 730 1140 540 1140 C350 1140 270 1010 270 740Z', GO)
+    t += pa('M330 740 L396 740 C396 960 430 1060 480 1112 C380 1070 330 950 330 740Z', '#f1d59c')
+    t += rt(236, 716, 608, 54, 27, '#f1d59c')
+    t += pa('M496 1130 L584 1130 L600 1250 L480 1250Z', '#d3a75c') + rt(440, 1176, 200, 34, 17, GO)
+    t += rt(330, 1236, 420, 60, 18, GO) + rt(110, 1290, 860, 270, 34, DD)
+    o += g_(t)
+    o += box(270, 814, f'<div style="font:800 66px/1 Sora;letter-spacing:-.045em;color:{TE}">@kifer.saude</div><div class="f" style="justify-content:center;margin-top:34px">{ig(120, TE)}</div>', 'width:540px;text-align:center')
+    o += box(110, 1322, f'É o que você paga,<br>além da mensalidade,<br><b style="color:{GO}">quando usa o plano.</b>', f'width:860px;text-align:center;font:500 52px/1.3 Poppins;color:{OF}')
+    o += box(0, 1592, 'Te explico no Instagram', f'width:1080px;text-align:center;font:600 46px/1.2 Poppins;color:{OF}')
+    salvar(o, '10-copa')
+
 from kit import _url
-A_ = {k[1:]: v for k, v in list(globals().items()) if k.startswith('a0')}
-for k in (sys.argv[1:] or A_): A_[k]()
+A_ = {k[1:]: v for k, v in list(globals().items()) if len(k) == 3 and k[0] == 'a' and k[1:].isdigit()}
+for k in (sys.argv[1:] or [k for k in A_ if k != '04']): A_[k]()

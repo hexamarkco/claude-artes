@@ -85,8 +85,12 @@ body {{ width: 1080px; height: 1920px; position: relative; overflow: hidden; fon
 '''
 
 # ---------------------------------------------------------------- A
-def art_a(frase='post novo toda semana, segue lá', tam=46):
+def art_a(frase='post novo toda semana, segue lá', tam=46, botoes=True):
+    # sem os botões, a grade sobe e as capas aparecem quase inteiras
+    sobe = '' if botoes else '.btns{display:none}.tabs{top:480px!important}.grid{top:552px!important}'
     grid = ''.join(f'<div class="t"><img src="{thumb(i)}"></div>' for i in range(1, 10))
+    if not botoes:      # posição fixa, para a segunda fileira de capas também aparecer
+        grid = ''.join(f'<div class="t" style="float:none;position:absolute;left:{(i - 1) % 3 * 246}px;top:{(i - 1) // 3 * 327}px"><img src="{thumb(i)}"></div>' for i in range(1, 7))
     return f'''<!doctype html><html><head><style>{FONTS}
 body {{ background: {TERRA}; }}
 .ks {{ width: 1500px; left: 430px; top: -420px; transform: rotate(-16deg); opacity: .45; }}
@@ -125,6 +129,7 @@ h1 em {{ font-style: normal; color: {MUST}; }}
 .t {{ float: left; width: 244px; height: 325px; margin: 0 2px 2px 0; overflow: hidden; }}
 .t img {{ width: 244px; height: 325px; object-fit: cover; }}
 
+{sobe}
 .stick {{ left: 96px; top: 1660px; width: 888px; height: 214px; border-radius: 40px; background: {PAPER}; transform: rotate(3deg); }}
 .stshadow {{ left: 108px; top: 1678px; width: 876px; height: 214px; border-radius: 40px; background: {SHADOW}; transform: rotate(3deg); }}
 .stick .lg {{ position: absolute; left: 50px; top: 52px; width: 112px; height: 112px; }}
@@ -260,7 +265,7 @@ def render(key, html, name):
     print(name, doc[0].rect, im.size)
 
 ARTS = {'a': (art_a, '01-perfil'), 'b': (art_b, '02-pesquisa'), 'c': (art_c, '03-enquete'),
-        'a2': (lambda: art_a('post novo segunda, quarta e sexta', 44), '01-perfil-v2')}   # versão de 29/12/2026, com os dias dos posts
+        'a2': (lambda: art_a('post novo segunda, quarta e sexta', 44, False), '01-perfil-v2')}   # versão de 29/12/2026, com os dias dos posts
 which = sys.argv[1] if len(sys.argv) > 1 else 'all'
 for k, (fn, name) in ARTS.items():
     if which in ('all', k):

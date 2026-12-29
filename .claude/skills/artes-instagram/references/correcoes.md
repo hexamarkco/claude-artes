@@ -49,6 +49,8 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 | Arte chapada (fundo sólido + texto sólido + formas simples) | Nick, 29/12: faltavam artefatos e visual trabalhado | direção de arte editorial, recortes/objetos com propósito, integração de cena e tipografia |
 | Inventar outro fechamento | Nick, 29/12: a última página dos carrosséis da Kifer é padrão | seguir uma lâmina final aprovada de referência, adaptar só CTA, texto e número |
 
+| Arte de status do WhatsApp com dedo rolando a tela e botão Seguir | Luiza, 29/12: "lembrando que é status de WhatsApp" | uma ideia que se entende em segundos, sem rolar nem tocar. Ela gostou dos trocadilhos. Regras em `kifer.saude/divulgacao-instagram/README.md` |
+
 ## Fatos que eles corrigiram
 
 - **Para quem se paga.** Mensalidade vai para a operadora ou a administradora. No plano por adesão existe também a **taxa de adesão, paga ao corretor**. Nunca trate todo Pix para uma pessoa, nem essa taxa, como sinal de golpe. Luiza, 29/12/2026, no post de 19/04.
