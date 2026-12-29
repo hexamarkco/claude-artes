@@ -78,7 +78,7 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 | 10/02 | 5 sinais para revisar o plano | [revisao](2027-02/revisao/) |
 | 11/02 | Somos 2 no CNPJ | [dois-no-cnpj](2027-02/dois-no-cnpj/) |
 | 12/02 | Calor do Rio | [calor-rio](2027-02/calor-rio/) |
-| 15/02 | Prazer, Nick | [prazer-nick](2027-02/prazer-nick/) |
+| 15/02 | Prazer, Nick | [prazer-nick-v2](2027-02/prazer-nick-v2/) |
 | 17/02 | Casou ou juntou? | [casou-juntou](2027-02/casou-juntou/) |
 | 18/02 | Porto, o que muda no número | [porto-numeros](2027-02/porto-numeros/) |
 | 19/02 | Autorização, do pedido ao sim | [autorizacao-v2](2027-02/autorizacao-v2/) |
