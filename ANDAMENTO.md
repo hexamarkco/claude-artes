@@ -13,7 +13,6 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| 23/04, O livro que ninguém leu até o fim | @kifer.saude | ok na arte. Depois entra no CRM e o dos dragões sai |
 | 18/03, série de operadoras | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |

@@ -124,7 +124,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 | 19/04 | Plano barato demais? Sinais de golpe | carrossel | no CRM, aguardando aprovação | [plano-barato-demais-v2](2027-04/plano-barato-demais-v2/) |
 | 21/04 | Dente não respeita feriado, urgência odontológica | carrossel | no CRM, aguardando aprovação | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 22/04 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
-| 23/04 | O livro que ninguém leu até o fim, Dia Mundial do Livro | carrossel | arte pronta, aguardando ok | [livro-que-ninguem-leu](2027-04/livro-que-ninguem-leu/) |
+| 23/04 | O livro que ninguém leu até o fim, Dia Mundial do Livro | carrossel | no CRM, aguardando aprovação | [livro-que-ninguem-leu](2027-04/livro-que-ninguem-leu/) |
 | 26/04 | 12 por 8 não é mais nota 10 | carrossel | no CRM, aguardando aprovação | [doze-por-oito](2027-04/doze-por-oito/) |
 | 28/04 | Dói aqui. Que médico eu procuro? | carrossel | no CRM, aguardando aprovação | [doi-aqui](2027-04/doi-aqui/) |
 | 29/04 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
@@ -166,7 +166,7 @@ Os fatos de maio e junho ainda não foram apurados. Antes de desenhar, abra a fo
 | 31/03 | Este ou aquele? | guardado, parecido com 24/02 e 29/04 |
 | 12/04 | Pai e mãe com mais de 60 ainda conseguem plano? | trocado pelo post da MedSênior, em 08/04 |
 | 14/04 | Quem é você na sala de espera? | guardado, o humor batia com 05/04. Proposto de novo para 03/05 |
-| 23/04 | Os dragões do seu plano, São Jorge | trocado pelo tema do livro. Arte guardada em [dragoes-do-plano](2027-04/dragoes-do-plano/). Sai do CRM quando o livro entrar |
+| 23/04 | Os dragões do seu plano, São Jorge | trocado pelo tema do livro. Arte guardada em [dragoes-do-plano](2027-04/dragoes-do-plano/). Cancelado no CRM em 29/12/2026 |
 | maio e junho | Quem é você na sala de espera?; Dá para colocar a sua mãe no seu plano?; Bateu o carro. O plano cobre?; Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; A operadora vai te ligar. E agora?; Consulta de pijama; Leia até a última linha; Revisão dos 40 mil; Por que ninguém fala o preço nos comentários?; A primeira prova da vida é no pé; Quem pode dormir na poltrona?; A sua carteira de vacinação parou nos 10 anos?; Respira por este canudo; Separou. Quem fica com o plano?; Meio do ano. Cadê as metas de janeiro? | guardados em 29/12/2026, o calendário novo encheu esses dias com posts prontos. Podem voltar depois de junho |
 | série de operadoras | Nota da ANS por operadora | descartado, o resultado mais novo ainda era preliminar |
 | sem data | Cola da consulta (arte) e soneca do check-up (vídeo) | testes das skills, em [andamento/testes-das-skills](../andamento/testes-das-skills/). Falta eles dizerem se querem usar |
