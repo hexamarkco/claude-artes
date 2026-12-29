@@ -1,0 +1,5 @@
+__pycache__/
+_conferir/
+.claude/skills/*/exemplos/saida/
+node_modules/
+andamento/*/rascunhos/saida/

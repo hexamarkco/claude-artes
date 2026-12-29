@@ -1,0 +1,42 @@
+# Instruções para qualquer IA que abrir este repositório
+
+Aqui ficam as artes e os vídeos de Instagram de `@kifer.saude`, `@souluizakifer` e `@sounickmartins`. O repositório é a ponte entre a Luiza, o Nick e as IAs que trabalham com eles (Claude, ChatGPT, Codex ou outra). Responda em português do Brasil.
+
+**O pedido vem em uma frase**, como "faz uma arte de tal coisa", "faz um vídeo sobre isso" ou "continua de onde parou". Trate como pedido completo. Não peça briefing, não peça prompt e não explique este repositório. Leia, faça, mostre e salve.
+
+## Roteiro de todo pedido
+
+1. **Atualize** sua cópia da `main` e leia [ANDAMENTO.md](ANDAMENTO.md).
+2. **Abra a skill certa** e siga até o fim, com as referências que ela manda ler:
+   - Arte, carrossel, post, story, capa: [.claude/skills/artes-instagram/SKILL.md](.claude/skills/artes-instagram/SKILL.md)
+   - Vídeo, Reels, animação: [.claude/skills/videos-reels/SKILL.md](.claude/skills/videos-reels/SKILL.md)
+3. **Olhe** as artes aprovadas antes de criar. Abra as imagens, não só os nomes.
+4. **Faça e revise** olhando o resultado.
+5. **Salve** no GitHub e atualize o andamento.
+6. **Mostre** a peça e a legenda, em poucas linhas.
+
+"Continua" ou "faz as que faltam" quer dizer pegar o próximo item da lista "Próximo passo" do `ANDAMENTO.md`.
+
+## Salvar
+
+Nada fica só na conversa. Tudo o que for feito vai para o GitHub, mesmo sem aprovação, com o estado escrito.
+
+- Arte: `<perfil>/<ano-mês de publicação>/<tema>/01.jpg`, com `fonte/` ao lado.
+- Vídeo: `<perfil>/<ano-mês>/reels/`, com capa, legenda e `fonte/`.
+- Uma linha no índice do perfil (`kifer.saude/README.md`). Se ainda não foi aprovada, escreva **aguardando ok** na linha.
+- Atualize o `ANDAMENTO.md`: o que ficou pronto, o que espera ok, o próximo passo.
+- Correção que eles fizeram vai também para `references/correcoes.md` da skill.
+
+Envie direto para a `main`, em commits pequenos, com mensagem em português. Antes de cada envio traga a `main` de novo, porque outra IA pode ter gravado. Se a sua ferramenta só permite pull request, abra, junte se tiver permissão e, se não tiver, avise a Luiza com o link. Eles já perderam artes de vista em pull request parado.
+
+**Sem acesso de escrita?** Entregue na conversa os arquivos com os nomes e pastas certos e o texto exato da linha do índice e do `ANDAMENTO.md`. Diga que falta salvar, para ela ou outra IA subir.
+
+## Nunca
+
+- Apagar, mover ou reescrever arte que já existe. Versão nova ganha pasta nova, com `-v2`.
+- Publicar, agendar ou aprovar post. Isso é deles.
+- Tratar o silêncio como aprovação. Aprovado é só o que o Nick ou a Luiza disseram que está aprovado.
+- Colocar aqui senha, chave, telefone, dado de cliente, valor de contrato, assunto de família ou anotação interna. **O repositório é público.**
+- Subir logo de operadora, fonte paga ou foto sem licença conferida.
+- Gastar crédito de imagem à toa. Primeiro a versão em baixa qualidade.
+- Inventar fato sobre plano de saúde ou medicina.

@@ -1,102 +1,75 @@
 ---
 name: artes-instagram
-description: Preferências do Nick para criar ou alterar qualquer arte de Instagram (carrossel, post, story, capa, design system) dos perfis kifer.saude, souluizakifer e sounickmartins. Leia antes de desenhar, gerar imagem ou organizar arquivos de arte, mesmo que o pedido seja curto, como "faz um post da Luiza".
+description: Cria ou altera artes de Instagram (carrossel, post, story, capa, design system) dos perfis @kifer.saude, @souluizakifer e @sounickmartins, do pedido curto à arte salva no GitHub. Leia antes de desenhar, gerar imagem ou organizar arquivos de arte, mesmo que o pedido seja só "faz um post sobre tal coisa" ou "continua as artes de abril". Para vídeo e Reels use a skill videos-reels.
 ---
 
-# Artes de Instagram: preferências do Nick
+# Artes de Instagram
 
-Quando o Nick corrigir uma arte ou disser uma preferência nova, acrescente aqui na mesma sessão. Ele já reclamou de ter que repetir.
+Ensina a criar artes com ideia própria, no nível das que o Nick e a Luiza aprovam. Vale para qualquer IA ou pessoa. **Não é um template.** O que se repete é o método, a marca e o cuidado. O desenho nasce de novo a cada post.
 
-## Vale para os três perfis
+Quem pede costuma escrever uma frase, como "faz uma arte sobre carência". Isso basta. **Não peça briefing nem prompt.** Decida o que falta, faça, mostre e diga em uma linha o que decidiu.
 
-- **Slides integrados, sem corte seco.** Desenhe o carrossel como uma faixa única (6 lâminas = 6480 x 1350) e só depois corte. Em cada corte, alguma coisa passa de um slide para o outro: foto, objeto, faixa, letra ou forma.
+## Do pedido curto à arte pronta
+
+1. **Situe-se.** Traga a versão atual do repositório. Leia `ANDAMENTO.md`, na raiz, para saber se a arte já começou, o que espera ok e o que vem depois.
+2. **Descubra o perfil.** Sem indicação, é `@kifer.saude`. Leia o arquivo do perfil:
+   - [@kifer.saude](references/perfil-kifer-saude.md)
+   - [@souluizakifer](references/perfil-souluizakifer.md)
+   - [@sounickmartins](references/perfil-sounickmartins.md)
+3. **Veja a régua.** Abra as imagens de três carrosséis aprovados (a lista está em [correcoes.md](references/correcoes.md)) e as capas do mês da nova arte. Você precisa enxergar o nível e o que não pode repetir. Leia também o que foi reprovado.
+4. **Cheque os fatos** do tema na fonte oficial, hoje. Veja [texto-e-fatos.md](references/texto-e-fatos.md).
+5. **Ache a ideia.** Uma metáfora ou situação que só sirva para este assunto. O caminho está em [conceito.md](references/conceito.md). Pense em três capas diferentes e escolha a mais forte.
+6. **Escreva o roteiro das lâminas**, com o texto final de cada uma, o que aparece e o que passa para a próxima.
+7. **Desenhe a faixa inteira** e corte. Medidas e continuidade em [composicao.md](references/composicao.md), ferramentas e comandos em [pipeline.md](references/pipeline.md), foto e IA em [imagens.md](references/imagens.md). Sem execução de código, [sem-codigo.md](references/sem-codigo.md).
+8. **Olhe o resultado e corrija.** Abra a tira, os cortes e cada lâmina em tamanho real, com a lista de [revisao.md](references/revisao.md). A primeira versão quase nunca está pronta. Repita até uma passada inteira sem achar nada.
+9. **Escreva a legenda** e o "Rever antes de publicar".
+10. **Salve no GitHub e atualize o `ANDAMENTO.md`**, como manda o `AGENTS.md` da raiz, com o estado certo (aprovado ou aguardando ok).
+11. **Mostre.** As lâminas na ordem, a legenda, a ideia em uma frase e o que falta confirmar. Curto.
+
+Perguntar só vale quando a resposta muda a arte e não está em lugar nenhum, como qual hospital ou de quem é a foto. Faça o resto enquanto espera.
+
+**Pedido de vários posts:** mostre primeiro os temas do mês, se ainda não foram aprovados, e depois produza em lotes de dois a quatro.
+
+**Continuar trabalho parado:** a ficha em `andamento/` diz o que já foi decidido, os fatos já lidos e o rascunho. Comece por ela e confira as fontes de novo.
+
+**Pedido de ajuste:** mexa só no que pediram, na `fonte/` do post, e mantenha o resto. Se a correção serve para outras artes, registre em [correcoes.md](references/correcoes.md) na mesma sessão. Eles já reclamaram de ter que repetir.
+
+## O que vale para os três perfis
+
+- **Slides integrados, sem corte seco sem intenção.** A arte é uma faixa única. O que passa da borda de um slide continua no seguinte.
 - **Texto nunca cai em cima do corte** nem some atrás de objeto. O que atravessa é imagem ou elemento gráfico. Palavra decorativa de fundo pode atravessar.
-- **Confira a faixa inteira lado a lado** e cada lâmina sozinha antes de entregar.
+- **Cada post tem uma ideia visual própria.** Trocar foto e texto sobre o mesmo layout não é um post novo.
+- **Capa que para o dedo.** Um destaque absurdo, um título curto, poucos elementos.
+- **As lâminas de dentro seguem a capa.** Um elemento manda em cada uma, com conteúdo de verdade.
+- **Última lâmina fecha** com um convite claro. Todo elemento tem função.
+- **Nunca invente** fato, número, depoimento ou história.
+- **"Para" em vez de "pra", sem travessão, sem dois pontos, datas com dois dígitos.**
+- **Confira a faixa inteira e cada lâmina sozinha** antes de entregar.
 
-## Perfis
+## Liberdade
 
-| Perfil | Quem é |
+Fixo: paleta, fontes, logo, legibilidade, continuidade, verdade dos fatos. Livre: todo o resto. Formato da capa, enquadramento, escala, narrativa, tipo de componente, foto ou desenho, humor ou seriedade, número de lâminas.
+
+As medidas e funções desta skill são ponto de partida. Se a ideia pede outra coisa e fica legível e bonita, faça. Eles pedem ousadia e reprovam repetição muito mais do que reprovam risco.
+
+## O que tem nesta pasta
+
+| Arquivo | Para quê |
 |---|---|
-| `kifer.saude` | Kifer Saúde, planos de saúde. Siga o visual das artes que já estão na pasta |
-| `souluizakifer` | Luiza: mulher empreendedora, mãe, sócia da Kifer Saúde. **Estilo escolhido: Assinatura, paleta Ouro e verde** (veja abaixo) |
-| `sounickmartins` | Nick. Ainda sem design system |
+| `references/conceito.md` | da ideia à metáfora, capas e fundos |
+| `references/composicao.md` | faixa contínua, hierarquia, tipografia, medidas |
+| `references/imagens.md` | foto, desenho em código e IA |
+| `references/texto-e-fatos.md` | texto, legenda, fontes oficiais |
+| `references/pipeline.md` | ferramentas, comandos, pastas, problemas conhecidos |
+| `references/sem-codigo.md` | quando só há gerador de imagem e texto |
+| `references/correcoes.md` | aprovados, reprovados, combinados |
+| `references/revisao.md` | lista de conferência visual e técnica |
+| `references/perfil-*.md` | identidade de cada perfil |
+| `scripts/kit.py` | desenha e corta a faixa |
+| `scripts/faixa_pillow.py` | plano reserva, sem navegador |
+| `scripts/conferir.py` | folhas de conferência |
+| `scripts/checar_ambiente.py` | diz o que dá para fazer neste ambiente |
+| `scripts/meiotom.py` | imagem pequena vira recorte de revista |
+| `exemplos/` | quatro carrosséis reais com código |
 
-## Cada post tem uma ideia visual própria
-
-O Nick reprovou uma leva em que só o assunto mudava: "tudo mais do mesmo, cadê a criatividade, quero diferenciação entre cada post". Trocar foto e texto sobre o mesmo layout **não** é um post novo.
-
-Antes de desenhar, responda para cada post:
-
-1. **Qual é a ideia?** Uma metáfora ou situação que só serve para aquele assunto. Exemplos: o prazo acabando vira varal esvaziando; a culpa vira contato que manda mensagem de madrugada.
-2. **O texto mora na cena?** Prefira texto na plaquinha, na borda da xícara, no balão, a texto solto por cima da foto.
-3. **O que muda em relação aos últimos posts?** Mude pelo menos quatro: ângulo da câmera, lugar, hora do dia, cor dominante, tamanho e posição do texto, estrutura da narrativa.
-4. **Teste da miniatura:** ponha as capas lado a lado. Se duas parecerem o mesmo post, refaça uma.
-
-## Capas e fundos: o asset pode ser o protagonista
-
-"Asset" é como o Nick chama os itens gerados para compor a arte. Ele pediu criatividade nas capas e nos fundos: "nem sempre os assets vão ser sutis, ele pode ser grande parte da arte".
-
-- **Capa:** comece por um asset gigante, ocupando mais da metade da lâmina, sangrando para fora ou passando para a segunda. Objeto pequeno no canto é a segunda opção, não o padrão.
-- **O asset conta a ideia**, não enfeita. Capas que o Nick aprovou ("é isso"): prato que é relógio com garfo e faca marcando 18h; body com o título estampado no peito; celular gigante com a notificação da Culpa.
-- **O título pode morar no asset** ou ser cortado por ele, desde que continue legível.
-- **O fundo também varia:** cor, textura, lugar e luz. Duas capas seguidas com o mesmo fundo verde já são repetição. Na Luiza, alterne verde, dourado, creme e marrom.
-- **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia. Lâmina de conteúdo costuma pedir asset menor, para o texto respirar.
-- Asset dourado some em fundo dourado; confira o contraste.
-
-## Acabamento: a régua é a Kifer Saúde
-
-O Nick reprovou uma leva da Luiza: "horríveis, textos fora do lugar, cadê a qualidade que temos na Kifer Saúde". Antes de desenhar para qualquer perfil, abra três carrosséis de `kifer.saude/` e compare no fim.
-
-- **Mesma grade em todas as lâminas:** margem de 96 px dos dois lados, rótulo e numeração (`02 / 05`) sempre na mesma altura. Nada de recuo diferente por lâmina.
-- **Texto em fluxo, nunca solto por coordenada:** rótulo, título, explicação e componente, nessa ordem, alinhados na mesma linha vertical.
-- **Lâmina interna tem conteúdo:** título, uma frase e um componente (lista, tabela, calendário, comparação, conversa). Uma frase pequena perdida na foto não é lâmina.
-- **Tamanho mínimo:** título 100 px, texto 38 px, apoio 27 px. Só horário e rótulo podem ser menores.
-- **Texto longo mora em papel, cartão ou balão**, com contraste garantido. Objeto não encosta em texto solto.
-- **Objeto é recorte limpo e no mesmo ângulo da cena.** Confira furos, halo e lente embaçada no tamanho real.
-- **Última lâmina fecha** com chamada em cartão.
-- Sem palavra sozinha na última linha de título, balão ou cartão.
-- **Olhe cada lâmina sozinha em 1080 px**, não só a faixa. O aviso automático do gerador não substitui isso.
-
-## Estilo da Luiza: Assinatura, Ouro e verde
-
-O Nick e a Luiza escolheram este estilo entre os cinco. Não use os outros quatro sem pedido.
-
-- **Fixo (a marca):** verde garrafa, dourado, creme e marrom escuro; só **Playfair Display + Poppins**; marca d'água **@souluizakifer**; foto quente de cinema com grão.
-- **A Luiza não tem logo.** A marca d'água é o @souluizakifer em Poppins, pequeno, em toda lâmina, post e story. Não use "Luiza Kifer" como assinatura nem monograma "L".
-- **Tipografia: variação só quando faz sentido.** O Nick pediu para "usar e abusar" de itálicos e espessuras; quando toda linha ganhou uma variação, ele disse "abusou demais, faça quando fizer sentido". Então:
-  - Título em Playfair itálico regular. Texto em Poppins regular.
-  - No máximo **um** destaque por lâmina, na palavra que carrega o post (o `18h`, o `30`, o `mãe`). Muitas lâminas ficam sem nenhum.
-  - Negrito no texto só para a informação decisiva ("sem cumprir carência") ou a ação ("Salva este post"). Rótulo e item de lista podem ser negrito.
-  - Trocar de fonte dentro do conteúdo só com motivo, como duas pessoas conversando.
-  - Não use Montserrat, Pinyon Script nem outra manuscrita.
-- **Livre (muda a cada post):** todo o resto. A fórmula "linha pequena + palavra gigante + placa verde + sala escura + L ao fundo" já cansou; não use como padrão.
-- Cena de carrossel: gere foto panorâmica (21:9) pensada para a ideia, com espaço vazio para o texto.
-- Gerador: `souluizakifer/design-system/fonte/testes.js`. Exemplos: `souluizakifer/design-system/testes-assinatura/`. **Aprovados pelo Nick em 26/12/2026** como padrão visual da Luiza (os textos ainda são exemplo). Servem de régua de criatividade e acabamento, não de molde.
-
-## Gosto visual (referências que o Nick mandou para a Luiza)
-
-- Foto com clima de cinema: escura, quente, com grão.
-- Texto creme grande, misturando letra reta com serifa itálica ou manuscrita.
-- Uma palavra gigante por lâmina.
-- Profundidade: letra atrás ou na frente da pessoa, mão por cima da palavra.
-- Etiqueta colorida inclinada com contorno fino, crédito pequeno nos cantos.
-
-**Ele odiou** a primeira leva da Luiza: mural de geladeira, revista, cartaz de cor chapada, recorte de papel e diário. Evite ilustração infantil, formas chapadas e fundo claro com desenho.
-
-## Imagens
-
-- A foto da Luiza **não é obrigatória** em todo post. O fundo pode ser foto de outra coisa: mesa, tênis na porta, sala.
-- Use objetos gerados com fundo transparente por cima da cena. O Nick quer gerar pela API do ChatGPT ou pelo Higgsfield; confira se há acesso antes de prometer.
-- Pessoa gerada é provisória e fictícia. Não apresente como sendo a Luiza e não publique.
-- O repositório é público: não suba foto real da família sem o Nick autorizar.
-
-## Texto
-
-- Não invente fato, número ou história. Texto de exemplo vai marcado como exemplo.
-- **A confirmar:** o Nick falou em quatro filhos, e um post dele no CRM fala em três. Pergunte antes de publicar; até lá, não cite o número.
-
-## Arquivos
-
-- `<perfil>/<ano-mês>/<tema>/01.jpg`, pelo mês de publicação. Detalhes no `README.md` da raiz.
-- Carrossel: 1080 x 1350, JPG.
-- Para gerar uma faixa contínua, parta de `souluizakifer/design-system/fonte/`.
+Fontes, logos e ícones ficam em `marca/`, na raiz do repositório.

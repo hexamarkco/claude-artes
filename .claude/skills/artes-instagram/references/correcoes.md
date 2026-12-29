@@ -1,0 +1,58 @@
+# Aprovado, reprovado e por quê
+
+Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.** Ao receber uma correção, acrescente uma linha aqui e ajuste a regra no arquivo certo, na mesma sessão.
+
+## Aprovado
+
+| Peça | Onde ver | O que agradou |
+|---|---|---|
+| MEI, "E quem cuida de você?" | `kifer.saude/2026-12/mei-v2` | foto com emoção, título em dois pesos, conteúdo claro. **É a régua de qualidade** |
+| Quando a vida te dá limões | `kifer.saude/2026-12/limao` | objeto que sangra e etiquetas que contam a ideia |
+| Amil, 26 cidades | `kifer.saude/2027-01/amil-bronze-mais` | número gigante feito do próprio dado, mapa leve ao fundo |
+| 2027 vai ser meu ano | `kifer.saude/2027-01/meu-ano` | personagem em 2D liso e humor. Enviada para a aprovação final, que não está registrada aqui |
+| Tem CNPJ? | `kifer.saude/2027-01/pme-v2` | notinha saindo da máquina, uma das poucas em 3D |
+| Volta às aulas | `kifer.saude/2027-01/volta-aulas-v2` | balões com o urso, com menos elementos do que a primeira versão |
+| Porto, o que muda no número | `kifer.saude/2027-02/porto-numeros` | painel de elevador |
+| Leve | `kifer.saude/2027-02/leve-celular` | capa imitando notificação de celular |
+| Rio 462, preventivo, médicos da família | `kifer.saude/2027-03/` | aprovados para agendar |
+| Planês e leão | `kifer.saude/2027-03/` | colagem de letras, personagem de papel. Só para março |
+| Sete vídeos de janeiro | `kifer.saude/2027-01/reels` | ver a skill `videos-reels` |
+| Testes do estilo Assinatura | `souluizakifer/design-system/testes-assinatura` | prato que é relógio, body com o título, celular da culpa |
+
+## Reprovado
+
+| O que era | O que disseram ou por que caiu | O que fazer |
+|---|---|---|
+| Vários posts com o mesmo layout e outro assunto | "tudo mais do mesmo, cadê a criatividade" | uma ideia por post |
+| Foto em cima com barra de texto embaixo | "não tem que ser sempre uma foto", "parece que você está seguindo muito um padrão" | capa trabalhada, com objetos ou ideia própria |
+| Objeto de IA com o título colado em cima | três capas recusadas de uma vez | o texto mora na cena, a imagem faz parte dela |
+| Cordão de crachá atravessando todos os slides | não gostaram do recurso | atravessar só onde ajuda, mudando o elemento |
+| Capa com muitos elementos | "você botou coisa demais" | tirar até sobrar a ideia |
+| Fundo verde, roxo, azul por causa do tema | "tá fugindo da nossa paleta", "começando a destoar do feed" | paleta da marca sempre |
+| Tudo em 3D | "toda nossa estética era 2D" | base 2D, 3D só em um objeto ou outro |
+| Cartões e textos em 3D | "ficou feio" | cartão e texto sempre lisos |
+| Papel com ruído e sombra | "esses ruídos, sombreado no 2D, tá ficando estranho" | cor chapada, borda limpa |
+| Fichário com abas para todas as operadoras | "não gostei muito do layout de nenhuma" e depois "cada um vai ter seu design" | série não tem layout fixo |
+| Rua ilustrada de casinhas | recusada | evitar cenário com cara de desenho infantil |
+| Dourado metálico e degradê | recusado | dourado chapado |
+| Mão gerada com defeito | "essa mão segurando o cartão ficou ruim demais" | conferir anatomia, refazer ou trocar a ideia |
+| Selo redondo com texto e faixas em toda capa | cansou | variar o recurso |
+| Ícone fino ou pequeno | não se lê no celular | ícone cheio ou grosso, grande |
+| Símbolo de WhatsApp da biblioteca | preferem o oficial | `marca/logos/whatsapp.svg` |
+| Símbolo KS pequeno repetido no fundo | não gostaram | gigante, cortado, só textura |
+| Fundo liso sem nada | "simples demais" | um detalhe tom sobre tom |
+| Primeira leva da Luiza (geladeira, revista, papel, diário) | ela e o Nick odiaram | seguir o estilo Assinatura |
+| Boia em mesa de madeira (Luiza) | queria areia de praia | o cenário faz parte da ideia |
+
+## Combinados de trabalho
+
+- Mostrar o calendário do mês antes de produzir.
+- Produzir em lotes pequenos e mostrar a tira com os slides colados.
+- Quando a ideia for nova, mostrar duas ou três capas antes de fazer os seis slides.
+- Imagem de IA em baixa qualidade primeiro.
+- Depois de duas rodadas sem funcionar, trocar o tema ou a ideia, sem remendar.
+- Arte aprovada vai direto para a `main`, com uma linha no índice. Eles já reclamaram de não achar as artes no GitHub.
+
+## Sem registro
+
+Não há anotação de por que cada arte antiga de dezembro foi aceita, nem código das artes de fevereiro e de parte de janeiro neste repositório. Olhe a imagem pronta e use só como referência visual.
