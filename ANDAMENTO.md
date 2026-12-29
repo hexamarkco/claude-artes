@@ -13,7 +13,7 @@ Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| 02, 05 e 07/04 | @kifer.saude | ok nas artes. O código está no repositório, as imagens finais ainda não |
+| 02, 05 e 07/04 | @kifer.saude | ok nas artes. Imagens, código e legendas em `kifer.saude/2027-04/` |
 | 04/03 e 18/03, série de operadoras | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Artes de janeiro a abril já no índice | @kifer.saude | a aprovação final de cada uma é dada por eles no sistema de agendamento |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |

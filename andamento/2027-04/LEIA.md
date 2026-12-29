@@ -6,9 +6,9 @@ Estilo do mês: 2D liso, sem ruído, sem sombra, cada post com desenho próprio.
 
 | Data | Tema | Estado |
 |---|---|---|
-| 02/04 | Quantas sessões? As que o médico pedir | pronto, aguardando ok. Código em `rascunhos/02-04-quantas-sessoes.py` |
-| 05/04 | Mentiras que todo mundo conta para o médico | pronto, aguardando ok. Código em `exemplos/mentirometro.py` da skill |
-| 07/04 | Bingo da saúde | pronto, aguardando ok. Código em `exemplos/bingo_da_saude.py` da skill |
+| 02/04 | Quantas sessões? As que o médico pedir | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/quantas-sessoes/` |
+| 05/04 | Mentiras que todo mundo conta para o médico | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/mentiras-para-o-medico/` |
+| 07/04 | Bingo da saúde | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/bingo-da-saude/` |
 | 09/04 | Gripe, resfriado ou drama? | falta. Rascunho da capa |
 | 16/04 | Rouco há mais de 15 dias? | falta. Rascunho da capa, com defeito |
 | 19/04 | Plano barato demais? | falta. Rascunho da capa |

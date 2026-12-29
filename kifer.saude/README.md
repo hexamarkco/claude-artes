@@ -108,6 +108,9 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 | Data | Tema | Versão final |
 |---|---|---|
 | 01/04 | SulAmérica e Rede D'Or | [sulamerica-rede-dor](2027-04/sulamerica-rede-dor/) |
+| 02/04 | Quantas sessões? As que o médico pedir, **aguardando ok** | [quantas-sessoes](2027-04/quantas-sessoes/) |
+| 05/04 | Mentiras que todo mundo conta para o médico, **aguardando ok** | [mentiras-para-o-medico](2027-04/mentiras-para-o-medico/) |
+| 07/04 | Bingo da saúde, **aguardando ok** | [bingo-da-saude](2027-04/bingo-da-saude/) |
 | 08/04 | MedSênior, fez 49 | [medsenior-49](2027-04/medsenior-49/) |
 | 15/04 | Bradesco começa em 3 | [bradesco-3-pessoas](2027-04/bradesco-3-pessoas/) |
 | 22/04 | Assim, do A5 ao A80 | [assim-a5-a80](2027-04/assim-a5-a80/) |
