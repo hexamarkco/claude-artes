@@ -11,6 +11,7 @@ Estados conferidos no CRM em **29/12/2026**. Para saber se algo saiu depois diss
 | proposto, aguardando ok | a IA sugeriu, eles ainda não responderam. Não desenhar |
 | tema aprovado | pode desenhar |
 | arte pronta, aguardando ok | está no repositório, falta eles olharem |
+| arte aprovada, aguardando agendamento | arte aprovada, salvar/agendar no CRM |
 | no CRM, aguardando aprovação | falta o clique deles no CRM |
 | agendado | eles aprovaram, sai sozinho na data |
 | publicado | já está no Instagram |
@@ -92,7 +93,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 |---|---|---|---|---|
 | 01/03 | Rio 462 anos, em que maternidade você nasceu? | carrossel | agendado | [rio-462-anos](2027-03/rio-462-anos/) |
 | 03/03 | O preventivo mudou, teste de DNA-HPV | carrossel | agendado | [preventivo-mudou](2027-03/preventivo-mudou/) |
-| 04/03 | NotreDame, Prata, Ouro ou Diamante? | carrossel | arte feita, falta escolher entre 2D e 3D | fora do repositório |
+| 04/03 | NotreDame, Prata, Ouro ou Diamante? | carrossel | arte aprovada, aguardando agendamento | [notredame-metais](2027-03/notredame-metais/) |
 | 05/03 | Os 5 médicos da família | carrossel | agendado | [medicos-da-familia](2027-03/medicos-da-familia/) |
 | 08/03 | Flor murcha, direito não, Dia da Mulher | carrossel | agendado | [flor-murcha-direito-nao](2027-03/flor-murcha-direito-nao/) |
 | 10/03 | Que cor saiu hoje? Dia do Rim | carrossel | agendado | [que-cor-saiu-hoje](2027-03/que-cor-saiu-hoje/) |

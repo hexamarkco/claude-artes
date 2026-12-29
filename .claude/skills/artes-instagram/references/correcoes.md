@@ -6,6 +6,7 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 
 | Peça | Onde ver | O que agradou |
 |---|---|---|
+| NotreDame, Prata, Ouro ou Diamante? | `kifer.saude/2027-03/notredame-metais` | versão editorial aprovada em 29/12: título impresso no guia realista, fotos de situações concretas, fechamento padrão |
 | MEI, "E quem cuida de você?" | `kifer.saude/2026-12/mei-v2` | foto com emoção, título em dois pesos, conteúdo claro. **É a régua de qualidade** |
 | Quando a vida te dá limões | `kifer.saude/2026-12/limao` | objeto que sangra e etiquetas que contam a ideia |
 | Amil, 26 cidades | `kifer.saude/2027-01/amil-bronze-mais` | número gigante feito do próprio dado, mapa leve ao fundo |
@@ -44,6 +45,7 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 | Primeira leva da Luiza (geladeira, revista, papel, diário) | ela e o Nick odiaram | seguir o estilo Assinatura |
 | Boia em mesa de madeira (Luiza) | queria areia de praia | o cenário faz parte da ideia |
 
+| NotreDame Metais, versões com joias e lingotes | 29/12: metáforas literais não agradaram; reformulação completa pedida | deslocar o foco para o cotidiano do beneficiário e usar imagens editoriais com propósito |
 | Arte chapada (fundo sólido + texto sólido + formas simples) | Nick, 29/12: faltavam artefatos e visual trabalhado | direção de arte editorial, recortes/objetos com propósito, integração de cena e tipografia |
 | Inventar outro fechamento | Nick, 29/12: a última página dos carrosséis da Kifer é padrão | seguir uma lâmina final aprovada de referência, adaptar só CTA, texto e número |
 

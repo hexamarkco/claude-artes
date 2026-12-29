@@ -14,7 +14,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 | O quê | Perfil | O que falta |
 |---|---|---|
 | Temas de maio e junho | @kifer.saude | ok nos temas, inteiro ou por linha |
-| 04/03 e 18/03, série de operadoras | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
+| 18/03, série de operadoras | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
 | 19/04, plano barato demais | @kifer.saude | confirmar se a primeira parcela também se paga à operadora ou à administradora |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
@@ -22,6 +22,8 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 | Narração dos vídeos de janeiro | @kifer.saude | decidir se terão voz. Funcionam sem |
 
 ## Pronto
+
+- 04/03, NotreDame Linha Metais: versão editorial aprovada em 29/12/2026, salva em [notredame-metais](kifer.saude/2027-03/notredame-metais/), aguardando agendamento no CRM.
 
 - @kifer.saude: dezembro de 2026 a abril de 2027, no [índice](kifer.saude/README.md).
 - Vídeos de janeiro: sete, aprovados em 28/12/2026, em `kifer.saude/2027-01/reels/`. As listas de hospitais (05, 12 e 19/01) precisam ser conferidas de novo na manhã da postagem.
@@ -38,6 +40,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 29/12/2026: carrossel NotreDame Linha Metais (04/03) aprovado; seis lâminas, fonte e legenda salvas. Aguardando agendamento no CRM.
 - 29/12/2026: carrossel da nota da operadora (IDSS 2026), 7 lâminas, boletim em aviãozinho, aguardando ok.
 - 29/12/2026: histórico de temas criado, de dezembro a junho, com maio e junho propostos. Abril inteiro no CRM, aguardando aprovação.
 - 29/12/2026: as 11 artes de abril, de 02 a 30/04, salvas com código e legendas, aguardando ok.

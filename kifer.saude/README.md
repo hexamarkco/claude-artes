@@ -93,6 +93,7 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 |---|---|---|
 | 01/03 | Rio 462 anos | [rio-462-anos](2027-03/rio-462-anos/) |
 | 03/03 | O preventivo mudou | [preventivo-mudou](2027-03/preventivo-mudou/) |
+| 04/03 | NotreDame, Prata, Ouro ou Diamante? | [notredame-metais](2027-03/notredame-metais/) |
 | 05/03 | Os 5 médicos da família | [medicos-da-familia](2027-03/medicos-da-familia/) |
 | 08/03 | Flor murcha, direito não | [flor-murcha-direito-nao](2027-03/flor-murcha-direito-nao/) |
 | 10/03 | Que cor saiu hoje? | [que-cor-saiu-hoje](2027-03/que-cor-saiu-hoje/) |
