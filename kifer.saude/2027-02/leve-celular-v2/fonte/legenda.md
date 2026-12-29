@@ -16,4 +16,4 @@ Qual das 14 fica no seu caminho? Comenta o bairro, ou chama no WhatsApp pelo lin
 
 ## Rever antes de publicar
 
-Alista de clínicas no site da Leve.
+A lista de clínicas no site da Leve.
