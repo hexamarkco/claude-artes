@@ -37,6 +37,10 @@ Kifer Saúde, corretora de planos de saúde no Rio de Janeiro. Público: famíli
 - Como textura de fundo, use **grande, cortado e girado**, em contorno ou tom sobre tom. Nunca pequeno e reconhecível repetido, e não em todo post.
 - **WhatsApp:** só o logo oficial (`marca/logos/whatsapp.svg`). Eles não gostam da versão da biblioteca Phosphor, por isso ela foi retirada da lista de ícones.
 
+## Fechamento padrão obrigatório dos carrosséis
+
+A última lâmina é a exceção à liberdade visual das demais. Abra uma referência final aprovada real, como `kifer.saude/2027-03/medicos-da-familia/07.jpg` ou `kifer.saude/2027-03/preventivo-mudou/06.jpg`. Preserve a estrutura, hierarquia e posição dos componentes: fundo terracota, numeração dourada no topo à direita, título grande claro em Sora, apoio em Poppins, cartão creme arredondado com WhatsApp oficial, assinatura Kifer (KS dourado e wordmark claro) no rodapé. O elemento discreto tom sobre tom pode variar conforme a referência. Adapte apenas conteúdo, CTA e numeração ao assunto; não invente um novo layout de fechamento. Compare lado a lado com o aprovado, antes de entregar.
+
 ## Logos de operadoras
 
 Nos posts sobre uma operadora, eles querem a **logo oficial em branco**, para combinar com o layout.
@@ -47,9 +51,9 @@ Nos posts sobre uma operadora, eles querem a **logo oficial em branco**, para co
 
 ## Estilo desde 28/12/2026
 
-- **Base 2D lisa.** Cor chapada, bordas limpas, **sem ruído e sem sombra**.
+- **Base 2D lisa.** Cor chapada, bordas limpas, **sem ruído ou sombra na base gráfica**. Isso não significa arte chapada, vazia, com fundo sólido e texto. Trabalhe a composição e a profundidade visual por enquadramento, escala, recortes, sobreposição intencional e artefatos significativos; não confunda simplicidade com desenho pobre.
 - **3D só em um objeto ou outro**, quando encaixa (o urso de balões e a maquininha de notinha foram aprovados). Cartão, título e fundo nunca em 3D, e nada de misturar os dois na mesma cena.
-- **Foto é bem-vinda**, em tela cheia, no meio ou recortada, com gente e emoção. Só não em todo post.
+- **Foto e ilustração editorial são bem-vindas**, em tela cheia, no meio ou recortadas, com gente, objetos e emoção. Gere com GPT Images os artefatos que não ganham qualidade sendo desenhados em código, e depois integre à composição HTML/SVG/Pillow com a tipografia da marca. A iluminação e o detalhe natural do objeto fotográfico não são ruído ou sombra da base gráfica. Não há obrigação de usar fotografia em todo post, mas também não há obrigação de fazer tudo em código.
 - **Cada post tem o seu desenho.** Variar fundo, transição, tipo de capa e componente.
 - O papel recortado de março (leão, planês, mão com cartão) foi aprovado **só para aquele mês**. Depois eles acharam ruído e sombra estranhos.
 
