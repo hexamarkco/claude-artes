@@ -155,11 +155,11 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 11/06 | Quer ser o meu contato de emergência? | carrossel | no CRM, aguardando aprovação | [contato-de-emergencia](2027-06/contato-de-emergencia/) |
 | 14/06 | Qual é o seu tipo? | carrossel | no CRM, aguardando aprovação | [qual-e-o-seu-tipo](2027-06/qual-e-o-seu-tipo/) |
 | 16/06 | Saiu o teto de 2027. Você está embaixo dele? | carrossel | esboço, falta o número da ANS | [teto-2027](2027-06/teto-2027/) |
-| 18/06 | Pasta de dente é para dente | carrossel | arte pronta, aguardando ok | [pasta-de-dente-e-para-dente](2027-06/pasta-de-dente-e-para-dente/) |
+| 18/06 | Pasta de dente é para dente | carrossel | no CRM, aguardando aprovação | [pasta-de-dente-e-para-dente](2027-06/pasta-de-dente-e-para-dente/) |
 | 21/06 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
-| 23/06 | Monte a escalação da sua saúde | carrossel | arte pronta, aguardando ok | [escalacao-da-saude](2027-06/escalacao-da-saude/) |
+| 23/06 | Monte a escalação da sua saúde | carrossel | no CRM, aguardando aprovação | [escalacao-da-saude](2027-06/escalacao-da-saude/) |
 | 25/06 | Amil, a sua carência pode contar | carrossel | no CRM, aguardando aprovação | [amil-carencia](2027-03/amil-carencia/) |
-| 28/06 | O nome certo na carteirinha | carrossel | arte pronta, aguardando ok | [nome-certo-na-carteirinha](2027-06/nome-certo-na-carteirinha/) |
+| 28/06 | O nome certo na carteirinha | carrossel | no CRM, aguardando aprovação | [nome-certo-na-carteirinha](2027-06/nome-certo-na-carteirinha/) |
 | 30/06 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
 
 

@@ -6,7 +6,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 ## Próximo passo
 
-1. **@kifer.saude, maio e junho de 2027:** seis artes novas foram para o CRM em 29/12. As de 18, 23 e 28/06 estão prontas e esperam o ok deles. O 16/06 está em esboço, falta só o número oficial de 2027 (ver o topo do arte.py).
+1. **@kifer.saude, 16/06/2027, teto de reajuste:** as outras nove artes novas de maio e junho estão no CRM, aguardando aprovação. Esta está em esboço, falta só o número oficial de 2027 da ANS, que costuma sair no fim de maio (ver o topo do [arte.py](kifer.saude/2027-06/teto-2027/fonte/arte.py)). Mostrar a eles antes do CRM.
 2. **@kifer.saude, perto de cada data:** conferir o "Rever antes de publicar" da legenda.
 
 ## Aguardando resposta deles
