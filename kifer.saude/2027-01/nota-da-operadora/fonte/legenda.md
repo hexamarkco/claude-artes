@@ -1,6 +1,6 @@
 # Nota da operadora, legenda
 
-Arte aprovada em 29/12/2026. No CRM para 10/01/2027, domingo, 19h.
+Arte aprovada em 29/12/2026. No CRM para 11/01/2027, segunda, 19h.
 
 ## Texto para publicar
 

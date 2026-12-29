@@ -13,20 +13,21 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| 18/03, série de operadoras | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
+| Plano sem internação (era 18/03, hoje sem data) | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
+| 03/05, quem está por trás do seu plano, e 26/05, Leve | @kifer.saude | a capa ainda traz a data antiga (quinta, 11/03 e quinta, 25/02). Refazer a capa e trocar no CRM antes de aprovar |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
-| 10/01, nota da operadora | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
-| 05/01, plano de saúde sabor energético | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM. Reler a regra da ANS sobre cartões (slide 5) antes de sair |
+| 11/01, nota da operadora | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
+| 06/01, plano de saúde sabor energético | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Reler a regra da ANS sobre cartões (slide 5) antes de sair |
 | Status do WhatsApp, artes 04 a 09 e 01 v2 | @kifer.saude | ok da Luiza em cada uma. Lista e legendas em [divulgacao-instagram](kifer.saude/divulgacao-instagram/README.md). Com as aprovadas, seguir até 12 e depois 24 |
 | Narração dos vídeos de janeiro | @kifer.saude | decidir se terão voz. Funcionam sem |
 
 ## Pronto
 
-- 04/03, NotreDame Linha Metais: versão editorial aprovada em 29/12/2026, salva em [notredame-metais](kifer.saude/2027-03/notredame-metais/), agendado no CRM para 04/03/2027 às 19h (Brasília).
+- 07/06, NotreDame Linha Metais: versão editorial aprovada em 29/12/2026, salva em [notredame-metais](kifer.saude/2027-03/notredame-metais/), no CRM para 07/06/2027 às 19h (Brasília), aguardando aprovação.
 
 - @kifer.saude: dezembro de 2026 a abril de 2027, no [índice](kifer.saude/README.md).
-- Vídeos de janeiro: sete, aprovados em 28/12/2026, em `kifer.saude/2027-01/reels/`. As listas de hospitais (05, 12 e 19/01) precisam ser conferidas de novo na manhã da postagem.
+- Vídeos feitos em janeiro: sete, aprovados em 28/12/2026, em `kifer.saude/2027-01/reels/`, com saída de 20/01 a 14/04. As listas de hospitais (20/01, 22/02 e 19/03) precisam ser conferidas de novo na manhã da postagem.
 - @souluizakifer: estilo Assinatura aprovado, com exemplos. Conteúdo do perfil parado até eles pedirem.
 - @sounickmartins: sem design system. Parado até eles pedirem.
 
@@ -40,6 +41,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 29/12/2026: agenda do @kifer.saude reorganizada em segunda, quarta e sexta, um post por dia, aprovada pela Luiza. 31 posts mudaram de data no CRM e aguardam aprovação de novo. A regra e as datas estão no [histórico de temas](kifer.saude/TEMAS.md#dias-de-post).
 - 29/12/2026: banco de artes para o status do WhatsApp, que divulgam o Instagram. As três de 23/12 e seis novas, em [divulgacao-instagram](kifer.saude/divulgacao-instagram/README.md). As novas aguardam ok.
 - 29/12/2026: plano barato demais (19/04) corrigido, com a taxa de adesão paga ao corretor como exceção, aprovado pela Luiza e trocado no CRM. O antigo foi cancelado.
 - 29/12/2026: carrossel "Plano de saúde sabor energético", 7 lâminas, latas em 3D no Blender sem crédito de IA, aprovado e enviado ao CRM para 05/01.

@@ -19,6 +19,14 @@ Estados conferidos no CRM em **29/12/2026**. Para saber se algo saiu depois diss
 
 Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](#fevereiro-de-2027), [março](#março-de-2027), [abril](#abril-de-2027), [maio](#maio-de-2027), [junho](#junho-de-2027) ou [temas que saíram](#temas-trocados-guardados-ou-descartados).
 
+## Dias de post
+
+Regra da Luiza, de 29/12/2026. **Segunda, quarta e sexta, um post por dia.** Carrossel e foto às 19h, vídeo às 12h. Vídeo ocupa o dia, não sai junto com carrossel.
+
+- Só foge da regra o que precisa de uma data certa, como os stories do recesso (até 03/01) e o 1º de abril.
+- Antes de marcar, veja nas tabelas se o dia já tem post. De 04/01 a 30/06/2027 todos os dias têm dono.
+- Mudou a data no CRM? Troque a linha para a data nova aqui e no [índice](README.md). A pasta da arte fica onde está, mesmo que o mês seja outro.
+
 ## Dezembro de 2026
 
 | Data | Tema | Formato | Estado | Arte |
@@ -46,26 +54,16 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 |---|---|---|---|---|
 | 01/01 | Feliz Ano Novo | foto única | agendado | [ano-novo](2027-01/ano-novo/) |
 | 04/01 | Ano novo, plano revisado | carrossel | agendado | [resolucoes-v2](2027-01/resolucoes-v2/) |
-| 05/01 | Pronto-socorro infantil na Baixada | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
-| 05/01 | Plano de saúde sabor energético, cartão de desconto não é plano | carrossel | no CRM, aguardando aprovação | [sabor-energetico](2027-01/sabor-energetico/) |
-| 06/01 | Janeiro Branco, terapia sem limite de sessões | foto única | agendado | [janeiro-branco](2027-01/janeiro-branco/) |
-| 07/01 | Quanto subiu o seu plano? | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
-| 08/01 | Dengue no verão, exames cobertos | carrossel | agendado | [dengue-v2](2027-01/dengue-v2/) |
-| 09/01 | 2027 vai ser meu ano, janeiro contra dezembro | carrossel | no CRM, aguardando aprovação | [meu-ano](2027-01/meu-ano/) |
-| 10/01 | A sua operadora tirou nota. Você sabe qual foi? IDSS da ANS, sem citar operadora | carrossel | no CRM, aguardando aprovação | [nota-da-operadora](2027-01/nota-da-operadora/) |
-| 11/01 | Mito ou verdade, raspadinha | carrossel | agendado | [mitos-v2](2027-01/mitos-v2/) |
-| 12/01 | Maternidades na Baixada | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
-| 13/01 | Teto mensal da coparticipação | carrossel | agendado | [teto-copart](2027-01/teto-copart/) |
-| 14/01 | MEI ou pessoa física | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
-| 15/01 | Reembolso por livre escolha | carrossel | agendado | [reembolso-v2](2027-01/reembolso-v2/) |
+| 06/01 | Plano de saúde sabor energético, cartão de desconto não é plano | carrossel | no CRM, aguardando aprovação | [sabor-energetico](2027-01/sabor-energetico/) |
+| 08/01 | 2027 vai ser meu ano, janeiro contra dezembro | carrossel | no CRM, aguardando aprovação | [meu-ano](2027-01/meu-ano/) |
+| 11/01 | A sua operadora tirou nota. Você sabe qual foi? IDSS da ANS, sem citar operadora | carrossel | no CRM, aguardando aprovação | [nota-da-operadora](2027-01/nota-da-operadora/) |
+| 13/01 | Janeiro Branco, terapia sem limite de sessões | foto única | no CRM, aguardando aprovação | [janeiro-branco](2027-01/janeiro-branco/) |
+| 15/01 | Dengue no verão, exames cobertos | carrossel | no CRM, aguardando aprovação | [dengue-v2](2027-01/dengue-v2/) |
 | 18/01 | Tem CNPJ? O plano da família pelo CNPJ | carrossel | agendado | [pme-v2](2027-01/pme-v2/) |
-| 19/01 | Pronto-socorro na Zona Oeste | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
-| 20/01 | Contratei, e agora? | carrossel | agendado | [contratei-v2](2027-01/contratei-v2/) |
+| 20/01 | Pronto-socorro infantil na Baixada | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 | 22/01 | Confira a rede antes de assinar | carrossel | agendado | [rede](2027-01/rede/) |
 | 25/01 | Caso de Cabo Frio, economia no ano | carrossel | agendado | [case-cabofrio](2027-01/case-cabofrio/) |
-| 26/01 | Três perguntas antes de assinar | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
-| 27/01 | Amil, 26 cidades a mais em uma palavra | carrossel | no CRM, aguardando aprovação | [amil-bronze-mais](2027-01/amil-bronze-mais/) |
-| 28/01 | Enfermaria ou apartamento, e o direito que quase ninguém conhece | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
+| 27/01 | Quanto subiu o seu plano? | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 | 29/01 | Volta às aulas, o plano das crianças | carrossel | agendado | [volta-aulas-v2](2027-01/volta-aulas-v2/) |
 
 ## Fevereiro de 2027
@@ -74,18 +72,15 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 |---|---|---|---|---|
 | 01/02 | Fevereiro Roxo e Laranja | foto única | agendado | [roxo-laranja](2027-02/roxo-laranja/) |
 | 03/02 | Indique e Ganhe | carrossel | agendado | [indique-ganhe-v2](2027-02/indique-ganhe-v2/) |
-| 04/02 | Carnaval na estrada, abrangência do plano | carrossel | agendado | [viagem](2027-02/viagem/) |
-| 06/02 | Passou mal no bloco? Vídeo, pronto atendimento ou pronto-socorro | carrossel | agendado | [passou-mal-bloco](2027-02/passou-mal-bloco/) |
+| 05/02 | Carnaval na estrada, abrangência do plano | carrossel | no CRM, aguardando aprovação | [viagem](2027-02/viagem/) |
+| 08/02 | Passou mal no bloco? Vídeo, pronto atendimento ou pronto-socorro | carrossel | no CRM, aguardando aprovação | [passou-mal-bloco](2027-02/passou-mal-bloco/) |
 | 10/02 | 5 sinais para revisar o plano | carrossel | agendado | [revisao](2027-02/revisao/) |
-| 11/02 | Somos 2 no CNPJ, quem aceita? | carrossel | no CRM, aguardando aprovação | [dois-no-cnpj](2027-02/dois-no-cnpj/) |
 | 12/02 | Calor do Rio, desidratação e insolação | carrossel | agendado | [calor-rio](2027-02/calor-rio/) |
-| 15/02 | Prazer, Nick, com história e números atualizados | carrossel | no CRM, aguardando aprovação | [prazer-nick-v2](2027-02/prazer-nick-v2/) |
-| 17/02 | Casou ou juntou? Cônjuge como dependente | carrossel | agendado | [casou-juntou](2027-02/casou-juntou/) |
-| 18/02 | Porto, o que muda no número | carrossel | no CRM, aguardando aprovação | [porto-numeros](2027-02/porto-numeros/) |
+| 15/02 | Prazer, Nick, com história e números atualizados | carrossel | agendado | [prazer-nick-v2](2027-02/prazer-nick-v2/) |
+| 17/02 | MEI ou pessoa física | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 | 19/02 | Autorização, do pedido ao sim | carrossel | agendado | [autorizacao-v2](2027-02/autorizacao-v2/) |
-| 22/02 | Plano odontológico vale a pena? | carrossel | agendado | [odonto-v2](2027-02/odonto-v2/) |
+| 22/02 | Maternidades na Baixada | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 | 24/02 | Monte o seu plano com 10 fichas | carrossel | agendado | [dez-fichas](2027-02/dez-fichas/) |
-| 25/02 | Leve, 14 clínicas próprias | carrossel | no CRM, aguardando aprovação | [leve-celular](2027-02/leve-celular/) |
 | 26/02 | Ficha de emergência na geladeira | carrossel | agendado | [ficha-geladeira](2027-02/ficha-geladeira/) |
 
 ## Março de 2027
@@ -94,51 +89,56 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 |---|---|---|---|---|
 | 01/03 | Rio 462 anos, em que maternidade você nasceu? | carrossel | agendado | [rio-462-anos](2027-03/rio-462-anos/) |
 | 03/03 | O preventivo mudou, teste de DNA-HPV | carrossel | agendado | [preventivo-mudou](2027-03/preventivo-mudou/) |
-| 04/03 | NotreDame, Prata, Ouro ou Diamante? | carrossel | agendado no CRM às 19h | [notredame-metais](2027-03/notredame-metais/) |
 | 05/03 | Os 5 médicos da família | carrossel | agendado | [medicos-da-familia](2027-03/medicos-da-familia/) |
 | 08/03 | Flor murcha, direito não, Dia da Mulher | carrossel | agendado | [flor-murcha-direito-nao](2027-03/flor-murcha-direito-nao/) |
 | 10/03 | Que cor saiu hoje? Dia do Rim | carrossel | agendado | [que-cor-saiu-hoje](2027-03/que-cor-saiu-hoje/) |
-| 11/03 | Quem está por trás do seu plano | carrossel | no CRM, aguardando aprovação | [quem-esta-por-tras](2027-03/quem-esta-por-tras/) |
 | 12/03 | O leão morde menos, Imposto de Renda | carrossel | agendado | [leao-morde-menos](2027-03/leao-morde-menos/) |
 | 15/03 | Pode isso, operadora? Dia do Consumidor | carrossel | agendado | [pode-isso-operadora](2027-03/pode-isso-operadora/) |
-| 17/03 | Você fala planês? Dicionário do plano | carrossel | no CRM, aguardando aprovação | [voce-fala-planes](2027-03/voce-fala-planes/) |
-| 18/03 | Plano sem internação existe. Para quem serve? | carrossel | arte feita, falta escolher entre 2D e 3D | fora do repositório |
-| 22/03 | Quer um bebê em 2028? Carência do parto | carrossel | no CRM, aguardando aprovação | [bebe-em-2028](2027-03/bebe-em-2028/) |
-| 24/03 | Leva o plano também, demissão | carrossel | no CRM, aguardando aprovação | [leva-o-plano-tambem](2027-03/leva-o-plano-tambem/) |
-| 25/03 | Amil, a sua carência pode contar | carrossel | no CRM, aguardando aprovação | [amil-carencia](2027-03/amil-carencia/) |
-| 26/03 | Larga essa farinha, espinha de peixe na Sexta-feira Santa | carrossel | no CRM, aguardando aprovação | [larga-essa-farinha](2027-03/larga-essa-farinha/) |
-| 29/03 | O plano cobre a caneta? | carrossel | no CRM, aguardando aprovação | [plano-cobre-a-caneta](2027-03/plano-cobre-a-caneta/) |
+| 17/03 | Você fala planês? Dicionário do plano | carrossel | agendado | [voce-fala-planes](2027-03/voce-fala-planes/) |
+| 19/03 | Pronto-socorro na Zona Oeste | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
+| 22/03 | Quer um bebê em 2028? Carência do parto | carrossel | agendado | [bebe-em-2028](2027-03/bebe-em-2028/) |
+| 24/03 | Leva o plano também, demissão | carrossel | agendado | [leva-o-plano-tambem](2027-03/leva-o-plano-tambem/) |
+| 26/03 | Larga essa farinha, espinha de peixe na Sexta-feira Santa | carrossel | agendado | [larga-essa-farinha](2027-03/larga-essa-farinha/) |
+| 29/03 | O plano cobre a caneta? | carrossel | agendado | [plano-cobre-a-caneta](2027-03/plano-cobre-a-caneta/) |
+| 31/03 | Três perguntas antes de assinar | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
 
 ## Abril de 2027
 
 | Data | Tema | Formato | Estado | Arte |
 |---|---|---|---|---|
-| 01/04 | SulAmérica e Rede D'Or, 1º de abril | carrossel | no CRM, aguardando aprovação | [sulamerica-rede-dor](2027-04/sulamerica-rede-dor/) |
-| 02/04 | Quantas sessões? As que o médico pedir, Dia do Autismo | carrossel | no CRM, aguardando aprovação | [quantas-sessoes](2027-04/quantas-sessoes/) |
-| 05/04 | Mentiras que todo mundo conta para o médico | carrossel | no CRM, aguardando aprovação | [mentiras-para-o-medico](2027-04/mentiras-para-o-medico/) |
-| 07/04 | Bingo da saúde, Dia Mundial da Saúde | carrossel | no CRM, aguardando aprovação | [bingo-da-saude](2027-04/bingo-da-saude/) |
-| 08/04 | MedSênior, fez 49 | carrossel | no CRM, aguardando aprovação | [medsenior-49](2027-04/medsenior-49/) |
-| 09/04 | Gripe, resfriado ou drama? | carrossel | no CRM, aguardando aprovação | [gripe-resfriado-ou-drama](2027-04/gripe-resfriado-ou-drama/) |
-| 15/04 | Bradesco começa em 3 | carrossel | no CRM, aguardando aprovação | [bradesco-3-pessoas](2027-04/bradesco-3-pessoas/) |
-| 16/04 | Rouco há mais de 15 dias? Dia da Voz | carrossel | no CRM, aguardando aprovação | [rouco-ha-15-dias](2027-04/rouco-ha-15-dias/) |
+| 01/04 | SulAmérica e Rede D'Or, 1º de abril | carrossel | agendado | [sulamerica-rede-dor](2027-04/sulamerica-rede-dor/) |
+| 02/04 | Quantas sessões? As que o médico pedir, Dia do Autismo | carrossel | agendado | [quantas-sessoes](2027-04/quantas-sessoes/) |
+| 05/04 | Mentiras que todo mundo conta para o médico | carrossel | agendado | [mentiras-para-o-medico](2027-04/mentiras-para-o-medico/) |
+| 07/04 | Bingo da saúde, Dia Mundial da Saúde | carrossel | agendado | [bingo-da-saude](2027-04/bingo-da-saude/) |
+| 09/04 | Gripe, resfriado ou drama? | carrossel | agendado | [gripe-resfriado-ou-drama](2027-04/gripe-resfriado-ou-drama/) |
+| 12/04 | Bradesco começa em 3 | carrossel | no CRM, aguardando aprovação | [bradesco-3-pessoas](2027-04/bradesco-3-pessoas/) |
+| 14/04 | Enfermaria ou apartamento, e o direito que quase ninguém conhece | Reel | no CRM, aguardando aprovação | [reels](2027-01/reels/) |
+| 16/04 | Rouco há mais de 15 dias? Dia da Voz | carrossel | agendado | [rouco-ha-15-dias](2027-04/rouco-ha-15-dias/) |
 | 19/04 | Plano barato demais? Sinais de golpe | carrossel | no CRM, aguardando aprovação | [plano-barato-demais-v2](2027-04/plano-barato-demais-v2/) |
-| 21/04 | Dente não respeita feriado, urgência odontológica | carrossel | no CRM, aguardando aprovação | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
-| 22/04 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
+| 21/04 | Dente não respeita feriado, urgência odontológica | carrossel | agendado | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 23/04 | O livro que ninguém leu até o fim, Dia Mundial do Livro | carrossel | no CRM, aguardando aprovação | [livro-que-ninguem-leu](2027-04/livro-que-ninguem-leu/) |
-| 26/04 | 12 por 8 não é mais nota 10 | carrossel | no CRM, aguardando aprovação | [doze-por-oito](2027-04/doze-por-oito/) |
-| 28/04 | Dói aqui. Que médico eu procuro? | carrossel | no CRM, aguardando aprovação | [doi-aqui](2027-04/doi-aqui/) |
-| 29/04 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
-| 30/04 | A sua profissão pode dar um plano, adesão | carrossel | no CRM, aguardando aprovação | [profissao-da-plano](2027-04/profissao-da-plano/) |
+| 26/04 | 12 por 8 não é mais nota 10 | carrossel | agendado | [doze-por-oito](2027-04/doze-por-oito/) |
+| 28/04 | Dói aqui. Que médico eu procuro? | carrossel | agendado | [doi-aqui](2027-04/doi-aqui/) |
+| 30/04 | A sua profissão pode dar um plano, adesão | carrossel | agendado | [profissao-da-plano](2027-04/profissao-da-plano/) |
 
 ## Maio de 2027
 
-Artes novas deste mês. Tema **aprovado** em 29/12/2026, com o calendário novo. A arte de cada um ainda precisa do ok antes do CRM. Formato: carrossel, às 19h.
+Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e artes novas. A arte nova ainda precisa do ok deles antes do CRM.
 
 | Data | Tema | Formato | Estado | Arte |
 |---|---|---|---|---|
+| 03/05 | Quem está por trás do seu plano | carrossel | no CRM, aguardando aprovação. A capa ainda diz quinta, 11/03, trocar antes | [quem-esta-por-tras](2027-03/quem-esta-por-tras/) |
 | 05/05 | A gaveta de remédios da sua casa | carrossel | arte pronta, aguardando ok | [gaveta-de-remedios](2027-05/gaveta-de-remedios/) |
 | 07/05 | Mãe marca a consulta de todo mundo. E a dela? | carrossel | arte pronta, aguardando ok | [mae-marca-para-todos](2027-05/mae-marca-para-todos/) |
+| 10/05 | MedSênior, fez 49 | carrossel | no CRM, aguardando aprovação | [medsenior-49](2027-04/medsenior-49/) |
 | 12/05 | Para quem achou a veia de primeira | carrossel | arte pronta, aguardando ok | [achou-a-veia-de-primeira](2027-05/achou-a-veia-de-primeira/) |
+| 14/05 | Contratei, e agora? | carrossel | no CRM, aguardando aprovação | [contratei-v2](2027-01/contratei-v2/) |
+| 17/05 | Somos 2 no CNPJ, quem aceita? | carrossel | no CRM, aguardando aprovação | [dois-no-cnpj](2027-02/dois-no-cnpj/) |
+| 19/05 | Mito ou verdade, raspadinha | carrossel | no CRM, aguardando aprovação | [mitos-v2](2027-01/mitos-v2/) |
+| 21/05 | Porto, o que muda no número | carrossel | no CRM, aguardando aprovação | [porto-numeros](2027-02/porto-numeros/) |
+| 24/05 | Reembolso por livre escolha | carrossel | no CRM, aguardando aprovação | [reembolso-v2](2027-01/reembolso-v2/) |
+| 26/05 | Leve, 14 clínicas próprias | carrossel | no CRM, aguardando aprovação. A capa ainda diz quinta, 25/02, trocar antes | [leve-celular](2027-02/leve-celular/) |
+| 28/05 | Casou ou juntou? Cônjuge como dependente | carrossel | no CRM, aguardando aprovação | [casou-juntou](2027-02/casou-juntou/) |
 
 Faltam desenhar:
 
@@ -148,7 +148,19 @@ Faltam desenhar:
 
 ## Junho de 2027
 
-Artes novas deste mês. Tema **aprovado** em 29/12/2026, com o calendário novo. A arte de cada um ainda precisa do ok antes do CRM. Formato: carrossel, às 19h.
+Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e artes novas. A arte nova ainda precisa do ok deles antes do CRM.
+
+| Data | Tema | Formato | Estado | Arte |
+|---|---|---|---|---|
+| 02/06 | Amil, 26 cidades a mais em uma palavra | carrossel | no CRM, aguardando aprovação | [amil-bronze-mais](2027-01/amil-bronze-mais/) |
+| 04/06 | Teto mensal da coparticipação | carrossel | no CRM, aguardando aprovação | [teto-copart](2027-01/teto-copart/) |
+| 07/06 | NotreDame, Prata, Ouro ou Diamante? | carrossel | no CRM, aguardando aprovação | [notredame-metais](2027-03/notredame-metais/) |
+| 09/06 | Plano odontológico vale a pena? | carrossel | no CRM, aguardando aprovação | [odonto-v2](2027-02/odonto-v2/) |
+| 21/06 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
+| 25/06 | Amil, a sua carência pode contar | carrossel | no CRM, aguardando aprovação | [amil-carencia](2027-03/amil-carencia/) |
+| 30/06 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
+
+Faltam desenhar:
 
 | Data | Tema | Sobre o quê | Ideia de capa |
 |---|---|---|---|
@@ -168,11 +180,12 @@ Os fatos de maio e junho ainda não foram apurados. Antes de desenhar, abra a fo
 | sem data | Boleto atrasado não cancela o plano | arte pronta em [boleto](2026-12/boleto/), sem data no CRM |
 | sem data | Missão, fugir do plano caro | arte pronta em [missao](2026-12/missao/), sem data no CRM |
 | 19/03 | O seu ronco pode ser aviso, Dia do Sono | guardado, deu lugar à série de operadoras. Só a versão antiga em 3D foi feita |
-| 31/03 | Este ou aquele? | guardado, parecido com 24/02 e 29/04 |
-| 12/04 | Pai e mãe com mais de 60 ainda conseguem plano? | trocado pelo post da MedSênior, em 08/04 |
-| 14/04 | Quem é você na sala de espera? | guardado, o humor batia com 05/04. Proposto de novo para 03/05 |
+| 31/03 | Este ou aquele? | guardado, parecido com 24/02 e 30/06 |
+| 12/04 | Pai e mãe com mais de 60 ainda conseguem plano? | trocado pelo post da MedSênior, hoje em 10/05 |
+| 14/04 | Quem é você na sala de espera? | guardado, o humor batia com 05/04 |
 | 23/04 | Os dragões do seu plano, São Jorge | trocado pelo tema do livro. Arte guardada em [dragoes-do-plano](2027-04/dragoes-do-plano/). Cancelado no CRM em 29/12/2026 |
 | maio e junho | Quem é você na sala de espera?; Dá para colocar a sua mãe no seu plano?; Bateu o carro. O plano cobre?; Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; A operadora vai te ligar. E agora?; Consulta de pijama; Leia até a última linha; Revisão dos 40 mil; Por que ninguém fala o preço nos comentários?; A primeira prova da vida é no pé; Quem pode dormir na poltrona?; A sua carteira de vacinação parou nos 10 anos?; Respira por este canudo; Separou. Quem fica com o plano?; Meio do ano. Cadê as metas de janeiro? | guardados em 29/12/2026, o calendário novo encheu esses dias com posts prontos. Podem voltar depois de junho |
+| 18/03 | Plano sem internação existe. Para quem serve? | ficou sem data no calendário de 29/12/2026. Arte feita, fora do repositório, falta escolher entre 2D e 3D |
 | série de operadoras | Nota da ANS por operadora | descartado, o resultado mais novo ainda era preliminar |
 | sem data | Cola da consulta (arte) e soneca do check-up (vídeo) | testes das skills, em [andamento/testes-das-skills](../andamento/testes-das-skills/). Falta eles dizerem se querem usar |
 

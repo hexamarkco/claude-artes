@@ -1,6 +1,6 @@
 # Plano de saúde sabor energético, legenda
 
-Arte aprovada em 29/12/2026. No CRM para 05/01/2027, terça, 19h.
+Arte aprovada em 29/12/2026. No CRM para 06/01/2027, quarta, 19h.
 
 ## Texto para publicar
 

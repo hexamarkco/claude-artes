@@ -1,6 +1,6 @@
 # NotreDame, Prata, Ouro ou Diamante?
 
-Data prevista: 04/03/2027, 19h. Versão editorial aprovada em 29/12/2026. Seis slides 1080 × 1350, JPG.
+Data prevista: 07/06/2027, 19h. Versão editorial aprovada em 29/12/2026. Seis slides 1080 × 1350, JPG.
 
 ## Legenda
 

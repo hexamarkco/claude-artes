@@ -1,4 +1,4 @@
-## 13/01 · Teto mensal da coparticipação
+## 04/06 · Teto mensal da coparticipação
 
 Usou muito o plano no mês? A conta pode ter teto 🪙
 
