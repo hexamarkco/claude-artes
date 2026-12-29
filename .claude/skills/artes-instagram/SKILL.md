@@ -5,7 +5,7 @@ description: Cria ou altera artes de Instagram (carrossel, post, story, capa, de
 
 # Artes de Instagram
 
-Ensina a criar artes com ideia própria, no nível das que o Nick e a Luiza aprovam. Vale para qualquer IA ou pessoa. **Não é um template.** O que se repete é o método, a marca e o cuidado. O desenho nasce de novo a cada post.
+Ensina a criar artes com ideia própria, no nível das que o Nick e a Luiza aprovam. Vale para qualquer IA ou pessoa. **Não é um template para a capa nem para o miolo.** O que se repete é o método, a marca, o cuidado e, no perfil @kifer.saude, a última lâmina padrão. O desenho das demais lâminas nasce de novo a cada post.
 
 Quem pede costuma escrever uma frase, como "faz uma arte sobre carência". Isso basta. **Não peça briefing nem prompt.** Decida o que falta, faça, mostre e diga em uma linha o que decidiu.
 
@@ -20,8 +20,8 @@ Quem pede costuma escrever uma frase, como "faz uma arte sobre carência". Isso 
 4. **Cheque os fatos** do tema na fonte oficial, hoje. Veja [texto-e-fatos.md](references/texto-e-fatos.md).
 5. **Ache a ideia.** Uma metáfora ou situação que só sirva para este assunto. O caminho está em [conceito.md](references/conceito.md). Pense em três capas diferentes e escolha a mais forte.
 6. **Escreva o roteiro das lâminas**, com o texto final de cada uma, o que aparece e o que passa para a próxima.
-7. **Desenhe a faixa inteira** e corte. Medidas e continuidade em [composicao.md](references/composicao.md), ferramentas e comandos em [pipeline.md](references/pipeline.md), foto e IA em [imagens.md](references/imagens.md). Sem execução de código, [sem-codigo.md](references/sem-codigo.md).
-8. **Olhe o resultado e corrija.** Abra a tira, os cortes e cada lâmina em tamanho real, com a lista de [revisao.md](references/revisao.md). A primeira versão quase nunca está pronta. Repita até uma passada inteira sem achar nada.
+7. **Produza os artefatos visuais e monte a faixa inteira.** Use GPT Images (gpt-image) quando uma foto, recorte, objeto ou ilustração editorial enriquecer a ideia; código é a ferramenta de composição, não uma obrigação de desenhar tudo com formas geométricas. Integre imagens e tipografia na mesma cena, componha e corte. Medidas e continuidade em [composicao.md](references/composicao.md), ferramentas e comandos em [pipeline.md](references/pipeline.md), foto e IA em [imagens.md](references/imagens.md). Sem execução de código, [sem-codigo.md](references/sem-codigo.md).
+8. **Faça a revisão obrigatória antes de mostrar, salvar como final ou pedir aprovação.** Abra os arquivos exportados de verdade: tira contínua, miniaturas comparadas com três aprovadas e cada JPG em 1080 px. Passe por todos os itens de [revisao.md](references/revisao.md), inclusive riqueza visual, última lâmina padrão, legibilidade, continuidade, fatos e ortografia. Corrija, renderize e revise novamente; não entregue arte com falha conhecida. Saída sem erro não é aprovação visual.
 9. **Escreva a legenda** e o "Rever antes de publicar".
 10. **Salve no GitHub e atualize o histórico de temas e o `ANDAMENTO.md`**, como manda o `AGENTS.md` da raiz, com o estado certo (aprovado ou aguardando ok).
 11. **Mostre.** As lâminas na ordem, a legenda, a ideia em uma frase e o que falta confirmar. Curto.
@@ -39,16 +39,16 @@ Perguntar só vale quando a resposta muda a arte e não está em lugar nenhum, c
 - **Slides integrados, sem corte seco sem intenção.** A arte é uma faixa única. O que passa da borda de um slide continua no seguinte.
 - **Texto nunca cai em cima do corte** nem some atrás de objeto. O que atravessa é imagem ou elemento gráfico. Palavra decorativa de fundo pode atravessar.
 - **Cada post tem uma ideia visual própria.** Trocar foto e texto sobre o mesmo layout não é um post novo.
-- **Capa que para o dedo.** Um destaque absurdo, um título curto, poucos elementos.
+- **Capa que para o dedo.** Um destaque absurdo, um título curto e poucos elementos, mas visualmente trabalhados. Fundo sólido + texto + ícone simples não é arte pronta. A composição precisa de direção de arte: escala, enquadramento, artefatos com função, recorte e camadas quando fizerem sentido.
 - **As lâminas de dentro seguem a capa.** Um elemento manda em cada uma, com conteúdo de verdade.
-- **Última lâmina fecha** com um convite claro. Todo elemento tem função.
+- **Última lâmina fecha** com um convite claro. Para @kifer.saude, conserve o fechamento padrão aprovado (veja [perfil-kifer-saude.md](references/perfil-kifer-saude.md)); altere apenas os textos e a numeração conforme o tema. Todo elemento tem função.
 - **Nunca invente** fato, número, depoimento ou história.
 - **"Para" em vez de "pra", sem travessão, sem dois pontos, datas com dois dígitos.**
 - **Confira a faixa inteira e cada lâmina sozinha** antes de entregar.
 
 ## Liberdade
 
-Fixo: paleta, fontes, logo, legibilidade, continuidade, verdade dos fatos. Livre: todo o resto. Formato da capa, enquadramento, escala, narrativa, tipo de componente, foto ou desenho, humor ou seriedade, número de lâminas.
+Fixo: paleta, fontes, logo, legibilidade, continuidade, verdade dos fatos e o fechamento padrão da Kifer Saúde. Livre: todo o resto. Formato da capa, enquadramento, escala, narrativa, tipo de componente, foto ou desenho, humor ou seriedade, número de lâminas.
 
 As medidas e funções desta skill são ponto de partida. Se a ideia pede outra coisa e fica legível e bonita, faça. Eles pedem ousadia e reprovam repetição muito mais do que reprovam risco.
 
