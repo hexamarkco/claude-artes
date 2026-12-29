@@ -6,14 +6,14 @@ Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA 
 
 ## Próximo passo
 
-1. **@kifer.saude, abril de 2027:** produzir as 4 artes que faltam (23, 26, 28 e 30/04). Temas aprovados para produção. Roteiros, fatos e rascunhos em [andamento/2027-04/LEIA.md](andamento/2027-04/LEIA.md). Lotes de quatro.
+1. **@kifer.saude, abril de 2027:** as 11 artes estão feitas. Falta o ok deles e, perto de cada data, conferir o "Rever antes de publicar" da legenda.
 2. **@kifer.saude, maio e junho de 2027:** propor os temas de maio e esperar o ok antes de desenhar.
 
 ## Aguardando resposta deles
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| 02, 05, 07, 09, 16, 19 e 21/04 | @kifer.saude | ok nas artes. Imagens, código e legendas em `kifer.saude/2027-04/` |
+| 02, 05, 07, 09, 16, 19, 21, 23, 26, 28 e 30/04 | @kifer.saude | ok nas artes. Imagens, código e legendas em `kifer.saude/2027-04/` |
 | 04/03 e 18/03, série de operadoras | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Artes de janeiro a abril já no índice | @kifer.saude | a aprovação final de cada uma é dada por eles no sistema de agendamento |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
@@ -37,5 +37,5 @@ Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA 
 
 Uma linha por entrega, a mais nova em cima.
 
-- 29/12/2026: artes de 02 a 21/04 salvas com código e legendas, aguardando ok.
+- 29/12/2026: as 11 artes de abril, de 02 a 30/04, salvas com código e legendas, aguardando ok.
 - 29/12/2026: skills de artes e de vídeos escritas, fontes, logos e ícones guardados em `marca/`.

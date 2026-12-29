@@ -13,10 +13,10 @@ Estilo do mês: 2D liso, sem ruído, sem sombra, cada post com desenho próprio.
 | 16/04 | Rouco há mais de 15 dias? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/rouco-ha-15-dias/` |
 | 19/04 | Plano barato demais? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/plano-barato-demais/` |
 | 21/04 | Dente não respeita feriado | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/dente-nao-respeita-feriado/` |
-| 23/04 | Os dragões do plano (São Jorge) | falta. Sem rascunho |
-| 26/04 | 12 por 8 não é mais nota 10 | falta. Sem rascunho |
-| 28/04 | Dói aqui. Que médico eu procuro? | falta. Sem rascunho |
-| 30/04 | A sua profissão pode dar um plano | falta. Sem rascunho |
+| 23/04 | Os dragões do plano (São Jorge) | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/dragoes-do-plano/` |
+| 26/04 | 12 por 8 não é mais nota 10 | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/doze-por-oito/` |
+| 28/04 | Dói aqui. Que médico eu procuro? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/doi-aqui/` |
+| 30/04 | A sua profissão pode dar um plano | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/profissao-da-plano/` |
 
 Os rascunhos nunca foram mostrados a eles. Use, melhore ou descarte. Para ver um: `python andamento/2027-04/rascunhos/21-04-dente-nao-respeita-feriado.py` (sai em `rascunhos/saida/`).
 

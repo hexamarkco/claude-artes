@@ -104,3 +104,59 @@ Qual foi a pior hora que o seu dente escolheu para doer?
 
 > Fontes lidas em 29/12/2026: ANS (urgência odontológica após 24 horas, atendimento imediato), Manual MSD (sinais de alerta), Tua Saúde (bochecho e compressa) e resumo do rol odontológico em site de corretora.
 > Rever antes de publicar. Confirmar a lista de cobertura mínima no rol odontológico da ANS.
+
+## 23/04 · Os dragões do seu plano
+
+Hoje é dia de São Jorge, e a gente trouxe quatro dragões para você enfrentar 🐉
+
+Carência, faixa etária, reajuste e coparticipação. Todo mundo que tem plano já topou com pelo menos um deles. A boa notícia é que cada um tem um ponto fraco, e quase sempre ele está em uma pergunta feita antes de assinar.
+
+Qual deles mais te assusta? Comenta o número.
+
+#saojorge #planodesaude #carencia #reajuste #kifersaude
+
+> Fontes lidas em 29/12/2026: ANS, páginas de carência (24 horas, 180 e 300 dias), de faixa etária (10 faixas, última aos 59, contratos a partir de 2004) e de planos coletivos.
+> Rever antes de publicar. Ver se a ANS mudou regra de coparticipação ou de reajuste, há câmara técnica sobre isso em 2026. É data religiosa, o post fala só do dragão.
+
+## 26/04 · 12 por 8 não é mais nota 10
+
+Aquele 12 por 8 que dava orgulho agora é um aviso 🫀
+
+Desde a diretriz brasileira de 2025, normal é ficar abaixo de 12 por 8. A partir daí já é pré-hipertensão. Não é doença e não quer dizer remédio, quer dizer cuidar do sal, do sono e do sedentarismo antes que vire.
+
+Salva o jeito certo de medir, porque medir errado também assusta à toa.
+
+Quando você mediu a sua pela última vez?
+
+#hipertensao #pressaoalta #coracao #saude #kifersaude
+
+> Fonte lida em 29/12/2026: material para o público da Diretriz Brasileira de Hipertensão 2025 (SBC, SBN e SBH), no site da Sociedade Brasileira de Nefrologia.
+> Rever antes de publicar. Confirmar que a diretriz de 2025 continua valendo. A frase "uma medida por ano já é um bom começo" é orientação geral, confirmar.
+
+## 28/04 · Dói aqui. Que médico eu procuro?
+
+Salva este post para o próximo "que médico eu procuro para isso?" 📌
+
+Da cabeça ao pé, a gente marcou os pontos que mais doem e quem costuma cuidar de cada um. E, se bater a dúvida, comece pelo clínico geral, ele examina e indica o caminho.
+
+Atenção para o slide 7. Aqueles sinais não são de consulta, são de 192.
+
+Manda para quem sempre pergunta isso no grupo da família. Qual desses você está adiando?
+
+#saude #especialidades #guia #planodesaude #kifersaude
+
+> Fontes lidas em 29/12/2026: Ministério da Saúde, página do SAMU 192 (sinais de emergência) e guia de especialidades do Canaltech.
+> Rever antes de publicar. É um guia geral, não substitui avaliação. Se possível, pedir para um médico conhecido dar uma olhada nas indicações.
+
+## 30/04 · A sua profissão pode dar um plano
+
+Amanhã é Dia do Trabalho, e o seu diploma pode valer mais do que parece 👜
+
+Existe um tipo de plano feito para quem tem vínculo com uma entidade da profissão. É o plano por adesão. Não precisa de CNPJ, mas precisa comprovar o vínculo e ler a letra miúda, porque o reajuste não tem teto da ANS.
+
+Comenta a sua profissão, que a gente procura se existe uma entidade para você.
+
+#diadotrabalho #profissoes #planodesaude #adesao #kifersaude
+
+> Fontes lidas em 29/12/2026: ANS, planos coletivos por adesão e empresariais, e duas corretoras do Rio para as profissões e os documentos mais comuns.
+> Rever antes de publicar. Confirmar com a administradora quais profissões e documentos estão aceitos em abril de 2027. A legenda promete procurar a entidade de quem comentar, então alguém precisa responder.

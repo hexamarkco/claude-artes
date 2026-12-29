@@ -118,4 +118,8 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 | 19/04 | Plano barato demais?, **aguardando ok** | [plano-barato-demais](2027-04/plano-barato-demais/) |
 | 21/04 | Dente não respeita feriado, **aguardando ok** | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 22/04 | Assim, do A5 ao A80 | [assim-a5-a80](2027-04/assim-a5-a80/) |
+| 23/04 | Os dragões do seu plano, **aguardando ok** | [dragoes-do-plano](2027-04/dragoes-do-plano/) |
+| 26/04 | 12 por 8 não é mais nota 10, **aguardando ok** | [doze-por-oito](2027-04/doze-por-oito/) |
+| 28/04 | Dói aqui. Que médico eu procuro?, **aguardando ok** | [doi-aqui](2027-04/doi-aqui/) |
 | 29/04 | Qual operadora combina com você? | [qual-combina](2027-04/qual-combina/) |
+| 30/04 | A sua profissão pode dar um plano, **aguardando ok** | [profissao-da-plano](2027-04/profissao-da-plano/) |
