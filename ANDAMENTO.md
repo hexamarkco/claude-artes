@@ -6,7 +6,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 ## Próximo passo
 
-1. **@kifer.saude, maio e junho de 2027:** calendário novo aprovado em 29/12. Faltam 10 artes novas, listadas no [histórico](kifer.saude/TEMAS.md#maio-de-2027). Fazer em lotes, mostrar antes do CRM e deixar 16/06 por último, porque depende do número da ANS.
+1. **@kifer.saude, maio e junho de 2027:** seis artes novas foram para o CRM em 29/12. As de 18, 23 e 28/06 estão prontas e esperam o ok deles. Falta 16/06, que depende do número da ANS.
 2. **@kifer.saude, perto de cada data:** conferir o "Rever antes de publicar" da legenda.
 
 ## Aguardando resposta deles

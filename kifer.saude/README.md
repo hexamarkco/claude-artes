@@ -151,3 +151,6 @@ Feitos em janeiro e espalhados de 20/01 a 14/04, às 12h. O nome do arquivo guar
 | 31/05 | Cheiro de morango, nicotina de verdade | [cheiro-de-morango](2027-05/cheiro-de-morango/) |
 | 11/06 | Quer ser o meu contato de emergência? | [contato-de-emergencia](2027-06/contato-de-emergencia/) |
 | 14/06 | Qual é o seu tipo? | [qual-e-o-seu-tipo](2027-06/qual-e-o-seu-tipo/) |
+| 18/06 | Pasta de dente é para dente | [pasta-de-dente-e-para-dente](2027-06/pasta-de-dente-e-para-dente/) |
+| 23/06 | Monte a escalação da sua saúde | [escalacao-da-saude](2027-06/escalacao-da-saude/) |
+| 28/06 | O nome certo na carteirinha | [nome-certo-na-carteirinha](2027-06/nome-certo-na-carteirinha/) |

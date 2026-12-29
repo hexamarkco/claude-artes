@@ -128,10 +128,10 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | Data | Tema | Formato | Estado | Arte |
 |---|---|---|---|---|
 | 03/05 | Quem está por trás do seu plano | carrossel | no CRM, aguardando aprovação | [quem-esta-por-tras-v2](2027-03/quem-esta-por-tras-v2/) |
-| 05/05 | A gaveta de remédios da sua casa | carrossel | arte pronta, aguardando ok | [gaveta-de-remedios](2027-05/gaveta-de-remedios/) |
-| 07/05 | Mãe marca a consulta de todo mundo. E a dela? | carrossel | arte pronta, aguardando ok | [mae-marca-para-todos](2027-05/mae-marca-para-todos/) |
+| 05/05 | A gaveta de remédios da sua casa | carrossel | no CRM, aguardando aprovação | [gaveta-de-remedios](2027-05/gaveta-de-remedios/) |
+| 07/05 | Mãe marca a consulta de todo mundo. E a dela? | carrossel | no CRM, aguardando aprovação | [mae-marca-para-todos](2027-05/mae-marca-para-todos/) |
 | 10/05 | MedSênior, fez 49 | carrossel | no CRM, aguardando aprovação | [medsenior-49](2027-04/medsenior-49/) |
-| 12/05 | Para quem achou a veia de primeira | carrossel | arte pronta, aguardando ok | [achou-a-veia-de-primeira](2027-05/achou-a-veia-de-primeira/) |
+| 12/05 | Para quem achou a veia de primeira | carrossel | no CRM, aguardando aprovação | [achou-a-veia-de-primeira](2027-05/achou-a-veia-de-primeira/) |
 | 14/05 | Contratei, e agora? | carrossel | no CRM, aguardando aprovação | [contratei-v2](2027-01/contratei-v2/) |
 | 17/05 | Somos 2 no CNPJ, quem aceita? | carrossel | no CRM, aguardando aprovação | [dois-no-cnpj](2027-02/dois-no-cnpj/) |
 | 19/05 | Mito ou verdade, raspadinha | carrossel | no CRM, aguardando aprovação | [mitos-v2](2027-01/mitos-v2/) |
@@ -139,7 +139,7 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 24/05 | Reembolso por livre escolha | carrossel | no CRM, aguardando aprovação | [reembolso-v2](2027-01/reembolso-v2/) |
 | 26/05 | Leve, 14 clínicas próprias | carrossel | no CRM, aguardando aprovação | [leve-celular-v2](2027-02/leve-celular-v2/) |
 | 28/05 | Casou ou juntou? Cônjuge como dependente | carrossel | no CRM, aguardando aprovação | [casou-juntou](2027-02/casou-juntou/) |
-| 31/05 | Cheiro de morango, nicotina de verdade | carrossel | arte pronta, aguardando ok | [cheiro-de-morango](2027-05/cheiro-de-morango/) |
+| 31/05 | Cheiro de morango, nicotina de verdade | carrossel | no CRM, aguardando aprovação | [cheiro-de-morango](2027-05/cheiro-de-morango/) |
 
 
 ## Junho de 2027
@@ -152,10 +152,13 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | 04/06 | Teto mensal da coparticipação | carrossel | no CRM, aguardando aprovação | [teto-copart](2027-01/teto-copart/) |
 | 07/06 | NotreDame, Prata, Ouro ou Diamante? | carrossel | no CRM, aguardando aprovação | [notredame-metais](2027-03/notredame-metais/) |
 | 09/06 | Plano odontológico vale a pena? | carrossel | no CRM, aguardando aprovação | [odonto-v2](2027-02/odonto-v2/) |
-| 11/06 | Quer ser o meu contato de emergência? | carrossel | arte pronta, aguardando ok | [contato-de-emergencia](2027-06/contato-de-emergencia/) |
-| 14/06 | Qual é o seu tipo? | carrossel | arte pronta, aguardando ok | [qual-e-o-seu-tipo](2027-06/qual-e-o-seu-tipo/) |
+| 11/06 | Quer ser o meu contato de emergência? | carrossel | no CRM, aguardando aprovação | [contato-de-emergencia](2027-06/contato-de-emergencia/) |
+| 14/06 | Qual é o seu tipo? | carrossel | no CRM, aguardando aprovação | [qual-e-o-seu-tipo](2027-06/qual-e-o-seu-tipo/) |
+| 18/06 | Pasta de dente é para dente | carrossel | arte pronta, aguardando ok | [pasta-de-dente-e-para-dente](2027-06/pasta-de-dente-e-para-dente/) |
 | 21/06 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
+| 23/06 | Monte a escalação da sua saúde | carrossel | arte pronta, aguardando ok | [escalacao-da-saude](2027-06/escalacao-da-saude/) |
 | 25/06 | Amil, a sua carência pode contar | carrossel | no CRM, aguardando aprovação | [amil-carencia](2027-03/amil-carencia/) |
+| 28/06 | O nome certo na carteirinha | carrossel | arte pronta, aguardando ok | [nome-certo-na-carteirinha](2027-06/nome-certo-na-carteirinha/) |
 | 30/06 | Qual operadora combina com você? | carrossel | no CRM, aguardando aprovação | [qual-combina](2027-04/qual-combina/) |
 
 Faltam desenhar:
@@ -163,11 +166,8 @@ Faltam desenhar:
 | Data | Tema | Sobre o quê | Ideia de capa |
 |---|---|---|---|
 | 16/06 | Saiu o teto de 2027. Você está embaixo dele? | Reajuste novo da ANS e quem fica de fora. Só com o número oficial publicado | teto baixando sobre o título |
-| 18/06 | Pasta de dente é para dente | Festa junina e queimadura, o que não passar e o que fazer | fogueira feita de tubos de pasta |
-| 23/06 | Monte a escalação da sua saúde | Véspera da abertura da Copa Feminina, no Maracanã. Quem é o goleiro do seu plano? | prancheta de técnico |
-| 28/06 | O nome certo na carteirinha | Dia do Orgulho. Nome social no plano de saúde | carteirinha gigante |
 
-Os fatos de maio e junho ainda não foram apurados. Antes de desenhar, abra a fonte oficial de cada um, com atenção a reajuste (16/06, em 2026 o número saiu em 29/05, não inventar o de 2027) e nome social (28/06). Em 23/06, não usar marca, taça nem símbolo oficial da Copa.
+Os fatos das artes de maio e junho foram conferidos em 29/12/2026, com as fontes no fim de cada legenda. O 16/06 depende do número de 2027 da ANS, que em 2026 saiu no fim de maio. Não inventar.
 
 ## Temas trocados, guardados ou descartados
 
