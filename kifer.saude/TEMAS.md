@@ -121,7 +121,7 @@ Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](
 | 09/04 | Gripe, resfriado ou drama? | carrossel | no CRM, aguardando aprovação | [gripe-resfriado-ou-drama](2027-04/gripe-resfriado-ou-drama/) |
 | 15/04 | Bradesco começa em 3 | carrossel | no CRM, aguardando aprovação | [bradesco-3-pessoas](2027-04/bradesco-3-pessoas/) |
 | 16/04 | Rouco há mais de 15 dias? Dia da Voz | carrossel | no CRM, aguardando aprovação | [rouco-ha-15-dias](2027-04/rouco-ha-15-dias/) |
-| 19/04 | Plano barato demais? Sinais de golpe | carrossel | arte corrigida, aguardando ok. A versão antiga está no CRM e não deve ser aprovada | [plano-barato-demais-v2](2027-04/plano-barato-demais-v2/) |
+| 19/04 | Plano barato demais? Sinais de golpe | carrossel | no CRM, aguardando aprovação | [plano-barato-demais-v2](2027-04/plano-barato-demais-v2/) |
 | 21/04 | Dente não respeita feriado, urgência odontológica | carrossel | no CRM, aguardando aprovação | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 22/04 | Assim, do A5 ao A80 | carrossel | no CRM, aguardando aprovação | [assim-a5-a80](2027-04/assim-a5-a80/) |
 | 23/04 | Os dragões do seu plano, São Jorge | carrossel | no CRM, aguardando aprovação | [dragoes-do-plano](2027-04/dragoes-do-plano/) |
