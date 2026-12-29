@@ -13,6 +13,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
+| 31/12, story do réveillon, raio-x da bolsa, 2 telas | @kifer.saude | ok da Luiza na [arte](kifer.saude/2026-12/reveillon-praia/) e no horário (proposto 14h). Precisa estar no CRM e aprovado em 30/12 |
 | Plano sem internação (era 18/03, hoje sem data) | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
@@ -40,6 +41,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 29/12/2026: story do réveillon, bolsa de praia fechada na capa e no raio-x na segunda tela, salvo aguardando ok.
 - 29/12/2026: capas de "Quem está por trás do seu plano" (03/05) e da Leve (26/05) refeitas com a data nova, em pastas `-v2`.
 - 29/12/2026: agenda do @kifer.saude reorganizada em segunda, quarta e sexta, um post por dia, aprovada pela Luiza. 31 posts mudaram de data no CRM e aguardam aprovação de novo. A regra e as datas estão no [histórico de temas](kifer.saude/TEMAS.md#dias-de-post).
 - 29/12/2026: banco de artes para o status do WhatsApp, que divulgam o Instagram. As três de 23/12 e seis novas (05 a 10), a do dedão recusada, em [divulgacao-instagram](kifer.saude/divulgacao-instagram/README.md). As novas aguardam ok.

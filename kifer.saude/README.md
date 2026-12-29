@@ -36,6 +36,7 @@ Artes para o status do WhatsApp, que chamam para seguir o perfil, ficam em [divu
 | 26/12 a 03/01 | Story do recesso, um por dia | [recesso](2026-12/recesso/) | |
 | 28/12 | Plano de saúde pelo MEI | [mei-v2](2026-12/mei-v2/) | [mei](2026-12/mei/) |
 | 30/12 | Compra de carência | [compra-de-carencia-v2](2026-12/compra-de-carencia-v2/) | [compra-de-carencia](2026-12/compra-de-carencia/) |
+| 31/12 | Story do réveillon, raio-x da bolsa | [reveillon-praia](2026-12/reveillon-praia/) | |
 | Sem data no CRM | Boleto atrasado | [boleto](2026-12/boleto/) | |
 | Sem data no CRM | Missão, fugir do plano caro | [missao](2026-12/missao/) | |
 
