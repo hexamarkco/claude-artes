@@ -47,5 +47,5 @@ Abra os arquivos de verdade. Saída sem erro no terminal não quer dizer arte bo
 - [ ] `01.jpg` em diante, 1080 x 1350, sem pular número.
 - [ ] Pasta do mês de **publicação**, tema sem repetir o mês.
 - [ ] `fonte/arte.py` gera de novo sem erro e não aponta para caminho do seu computador.
-- [ ] Índice do perfil e `ANDAMENTO.md` atualizados, com o estado certo.
+- [ ] Histórico de temas, índice do perfil e `ANDAMENTO.md` atualizados, com o estado certo.
 - [ ] Nenhuma senha, chave, telefone, dado de cliente ou arquivo sem licença no envio.

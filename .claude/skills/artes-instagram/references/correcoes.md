@@ -47,6 +47,7 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 ## Combinados de trabalho
 
 - Mostrar o calendário do mês antes de produzir.
+- Todo tema fica anotado no histórico do perfil (`kifer.saude/TEMAS.md`), por qualquer IA. Pedido da Luiza em 29/12/2026.
 - Produzir em lotes pequenos e mostrar a tira com os slides colados.
 - Quando a ideia for nova, mostrar duas ou três capas antes de fazer os seis slides.
 - Imagem de IA em baixa qualidade primeiro.

@@ -5,6 +5,7 @@ Artes e vídeos de Instagram de `@kifer.saude`, `@souluizakifer` e `@sounickmart
 | Procurando | Onde |
 |---|---|
 | O que está pronto, o que espera ok e o que vem depois | [ANDAMENTO.md](ANDAMENTO.md) |
+| Todos os temas do @kifer.saude, de dezembro a junho, e o estado de cada um | [kifer.saude/TEMAS.md](kifer.saude/TEMAS.md) |
 | Instruções para a IA (Claude, ChatGPT, Codex) | [AGENTS.md](AGENTS.md) |
 | Como fazemos as artes | [skill artes-instagram](.claude/skills/artes-instagram/SKILL.md) |
 | Como fazemos os vídeos | [skill videos-reels](.claude/skills/videos-reels/SKILL.md) |
@@ -37,4 +38,4 @@ Exemplo: `kifer.saude/2027-01/dengue/01.jpg`
 - Nos três perfis, os slides de um carrossel são integrados: a arte é uma faixa contínua cortada em lâminas, e algo sempre passa de uma para a outra.
 - O código que gera a arte fica na pasta `fonte/` do tema, a partir de 29/12/2026.
 - As preferências de criação ficam na skill `.claude/skills/artes-instagram/`, e as de vídeo em `.claude/skills/videos-reels/`.
-- Tudo é salvo aqui, com o estado escrito. O que ainda não foi aprovado aparece como **aguardando ok**.
+- Tudo é salvo aqui, aprovado ou não. O estado de cada post fica no histórico de temas do perfil.

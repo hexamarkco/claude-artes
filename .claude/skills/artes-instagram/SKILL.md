@@ -11,7 +11,7 @@ Quem pede costuma escrever uma frase, como "faz uma arte sobre carência". Isso 
 
 ## Do pedido curto à arte pronta
 
-1. **Situe-se.** Traga a versão atual do repositório. Leia `ANDAMENTO.md`, na raiz, para saber se a arte já começou, o que espera ok e o que vem depois.
+1. **Situe-se.** Traga a versão atual do repositório. Leia `ANDAMENTO.md`, na raiz, para saber se a arte já começou, o que espera ok e o que vem depois. Leia também o histórico de temas do perfil ([@kifer.saude](../../../kifer.saude/TEMAS.md)), para não repetir assunto nem ideia de capa.
 2. **Descubra o perfil.** Sem indicação, é `@kifer.saude`. Leia o arquivo do perfil:
    - [@kifer.saude](references/perfil-kifer-saude.md)
    - [@souluizakifer](references/perfil-souluizakifer.md)
@@ -23,12 +23,12 @@ Quem pede costuma escrever uma frase, como "faz uma arte sobre carência". Isso 
 7. **Desenhe a faixa inteira** e corte. Medidas e continuidade em [composicao.md](references/composicao.md), ferramentas e comandos em [pipeline.md](references/pipeline.md), foto e IA em [imagens.md](references/imagens.md). Sem execução de código, [sem-codigo.md](references/sem-codigo.md).
 8. **Olhe o resultado e corrija.** Abra a tira, os cortes e cada lâmina em tamanho real, com a lista de [revisao.md](references/revisao.md). A primeira versão quase nunca está pronta. Repita até uma passada inteira sem achar nada.
 9. **Escreva a legenda** e o "Rever antes de publicar".
-10. **Salve no GitHub e atualize o `ANDAMENTO.md`**, como manda o `AGENTS.md` da raiz, com o estado certo (aprovado ou aguardando ok).
+10. **Salve no GitHub e atualize o histórico de temas e o `ANDAMENTO.md`**, como manda o `AGENTS.md` da raiz, com o estado certo (aprovado ou aguardando ok).
 11. **Mostre.** As lâminas na ordem, a legenda, a ideia em uma frase e o que falta confirmar. Curto.
 
 Perguntar só vale quando a resposta muda a arte e não está em lugar nenhum, como qual hospital ou de quem é a foto. Faça o resto enquanto espera.
 
-**Pedido de vários posts:** mostre primeiro os temas do mês, se ainda não foram aprovados, e depois produza em lotes de dois a quatro.
+**Pedido de vários posts:** mostre primeiro os temas do mês, já anotados no histórico como propostos, e depois do ok produza em lotes de dois a quatro.
 
 **Continuar trabalho parado:** a ficha em `andamento/` diz o que já foi decidido, os fatos já lidos e o rascunho. Comece por ela e confira as fontes de novo.
 

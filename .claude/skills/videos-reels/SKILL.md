@@ -20,7 +20,7 @@ Marca, conceito, escrita e checagem de fatos são os mesmos da skill de artes. L
 
 ## Do pedido curto ao vídeo pronto
 
-1. **Situe-se.** Traga a versão atual do repositório e leia `ANDAMENTO.md`.
+1. **Situe-se.** Traga a versão atual do repositório e leia `ANDAMENTO.md` e o histórico de temas do perfil ([@kifer.saude](../../../kifer.saude/TEMAS.md)), que reúne vídeos e artes.
 2. **Assista à régua.** Veja pelo menos três dos sete vídeos de `kifer.saude/2027-01/reels/`. Se não consegue assistir, extraia quadros (`ffmpeg -i video.mp4 -vf fps=2,scale=200:-1,tile=12x5 folha.jpg`) ou gere a folha dos exemplos.
 3. **Cheque os fatos** na fonte, hoje. Lista de hospital se confere na busca da operadora e se repete na manhã da postagem.
 4. **Ache o mundo do vídeo.** Um lugar ou objeto que se mexe do mesmo jeito que o assunto. Veja [roteiro.md](references/roteiro.md).
@@ -30,7 +30,7 @@ Marca, conceito, escrita e checagem de fatos são os mesmos da skill de artes. L
 8. **Faça a capa própria**, que não corta no feed.
 9. **Exporte** e confira. [pipeline.md](references/pipeline.md) e [revisao.md](references/revisao.md). Repita até uma passada inteira sem achar nada.
 10. **Legenda** e "Rever antes de publicar".
-11. **Salve no GitHub, atualize o `ANDAMENTO.md` e mostre** o vídeo, a capa e a legenda.
+11. **Salve no GitHub, atualize o histórico de temas e o `ANDAMENTO.md`, e mostre** o vídeo, a capa e a legenda.
 
 ## Regras que valem sempre
 

@@ -4,19 +4,21 @@ Os 11 temas abaixo foram aprovados em 28/12/2026 **para produção**. O ok é pa
 
 Estilo do mês: 2D liso, sem ruído, sem sombra, cada post com desenho próprio. Feed às 19h.
 
-| Data | Tema | Estado |
+As 11 artes estão prontas. O estado de cada uma fica no [histórico de temas](../../kifer.saude/TEMAS.md#abril-de-2027).
+
+| Data | Tema | Arte e código |
 |---|---|---|
-| 02/04 | Quantas sessões? As que o médico pedir | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/quantas-sessoes/` |
-| 05/04 | Mentiras que todo mundo conta para o médico | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/mentiras-para-o-medico/` |
-| 07/04 | Bingo da saúde | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/bingo-da-saude/` |
-| 09/04 | Gripe, resfriado ou drama? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/gripe-resfriado-ou-drama/` |
-| 16/04 | Rouco há mais de 15 dias? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/rouco-ha-15-dias/` |
-| 19/04 | Plano barato demais? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/plano-barato-demais/` |
-| 21/04 | Dente não respeita feriado | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/dente-nao-respeita-feriado/` |
-| 23/04 | Os dragões do plano (São Jorge) | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/dragoes-do-plano/` |
-| 26/04 | 12 por 8 não é mais nota 10 | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/doze-por-oito/` |
-| 28/04 | Dói aqui. Que médico eu procuro? | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/doi-aqui/` |
-| 30/04 | A sua profissão pode dar um plano | pronto, aguardando ok. Imagens e código em `kifer.saude/2027-04/profissao-da-plano/` |
+| 02/04 | Quantas sessões? As que o médico pedir | `kifer.saude/2027-04/quantas-sessoes/` |
+| 05/04 | Mentiras que todo mundo conta para o médico | `kifer.saude/2027-04/mentiras-para-o-medico/` |
+| 07/04 | Bingo da saúde | `kifer.saude/2027-04/bingo-da-saude/` |
+| 09/04 | Gripe, resfriado ou drama? | `kifer.saude/2027-04/gripe-resfriado-ou-drama/` |
+| 16/04 | Rouco há mais de 15 dias? | `kifer.saude/2027-04/rouco-ha-15-dias/` |
+| 19/04 | Plano barato demais? | `kifer.saude/2027-04/plano-barato-demais/` |
+| 21/04 | Dente não respeita feriado | `kifer.saude/2027-04/dente-nao-respeita-feriado/` |
+| 23/04 | Os dragões do plano (São Jorge) | `kifer.saude/2027-04/dragoes-do-plano/` |
+| 26/04 | 12 por 8 não é mais nota 10 | `kifer.saude/2027-04/doze-por-oito/` |
+| 28/04 | Dói aqui. Que médico eu procuro? | `kifer.saude/2027-04/doi-aqui/` |
+| 30/04 | A sua profissão pode dar um plano | `kifer.saude/2027-04/profissao-da-plano/` |
 
 Os rascunhos nunca foram mostrados a eles. Use, melhore ou descarte. Para ver um: `python andamento/2027-04/rascunhos/21-04-dente-nao-respeita-feriado.py` (sai em `rascunhos/saida/`).
 

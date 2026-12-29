@@ -1,5 +1,7 @@
 # Artes do @kifer.saude
 
+O que já foi falado, o que vem e o estado de cada post ficam no [histórico de temas](TEMAS.md). Aqui fica só onde está cada arte.
+
 Índice por mês. A pasta da coluna **Versão final** é a que vale para o post. Quando existe versão antiga, ela continua guardada e aparece na última coluna.
 
 - [Dezembro de 2026](#dezembro-de-2026)
@@ -108,18 +110,18 @@ Ficam em [reels](2027-01/reels/), com as [legendas](2027-01/reels/legendas-video
 | Data | Tema | Versão final |
 |---|---|---|
 | 01/04 | SulAmérica e Rede D'Or | [sulamerica-rede-dor](2027-04/sulamerica-rede-dor/) |
-| 02/04 | Quantas sessões? As que o médico pedir, **aguardando ok** | [quantas-sessoes](2027-04/quantas-sessoes/) |
-| 05/04 | Mentiras que todo mundo conta para o médico, **aguardando ok** | [mentiras-para-o-medico](2027-04/mentiras-para-o-medico/) |
-| 07/04 | Bingo da saúde, **aguardando ok** | [bingo-da-saude](2027-04/bingo-da-saude/) |
+| 02/04 | Quantas sessões? As que o médico pedir | [quantas-sessoes](2027-04/quantas-sessoes/) |
+| 05/04 | Mentiras que todo mundo conta para o médico | [mentiras-para-o-medico](2027-04/mentiras-para-o-medico/) |
+| 07/04 | Bingo da saúde | [bingo-da-saude](2027-04/bingo-da-saude/) |
 | 08/04 | MedSênior, fez 49 | [medsenior-49](2027-04/medsenior-49/) |
-| 09/04 | Gripe, resfriado ou drama?, **aguardando ok** | [gripe-resfriado-ou-drama](2027-04/gripe-resfriado-ou-drama/) |
+| 09/04 | Gripe, resfriado ou drama? | [gripe-resfriado-ou-drama](2027-04/gripe-resfriado-ou-drama/) |
 | 15/04 | Bradesco começa em 3 | [bradesco-3-pessoas](2027-04/bradesco-3-pessoas/) |
-| 16/04 | Rouco há mais de 15 dias?, **aguardando ok** | [rouco-ha-15-dias](2027-04/rouco-ha-15-dias/) |
-| 19/04 | Plano barato demais?, **aguardando ok** | [plano-barato-demais](2027-04/plano-barato-demais/) |
-| 21/04 | Dente não respeita feriado, **aguardando ok** | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
+| 16/04 | Rouco há mais de 15 dias? | [rouco-ha-15-dias](2027-04/rouco-ha-15-dias/) |
+| 19/04 | Plano barato demais? | [plano-barato-demais](2027-04/plano-barato-demais/) |
+| 21/04 | Dente não respeita feriado | [dente-nao-respeita-feriado](2027-04/dente-nao-respeita-feriado/) |
 | 22/04 | Assim, do A5 ao A80 | [assim-a5-a80](2027-04/assim-a5-a80/) |
-| 23/04 | Os dragões do seu plano, **aguardando ok** | [dragoes-do-plano](2027-04/dragoes-do-plano/) |
-| 26/04 | 12 por 8 não é mais nota 10, **aguardando ok** | [doze-por-oito](2027-04/doze-por-oito/) |
-| 28/04 | Dói aqui. Que médico eu procuro?, **aguardando ok** | [doi-aqui](2027-04/doi-aqui/) |
+| 23/04 | Os dragões do seu plano | [dragoes-do-plano](2027-04/dragoes-do-plano/) |
+| 26/04 | 12 por 8 não é mais nota 10 | [doze-por-oito](2027-04/doze-por-oito/) |
+| 28/04 | Dói aqui. Que médico eu procuro? | [doi-aqui](2027-04/doi-aqui/) |
 | 29/04 | Qual operadora combina com você? | [qual-combina](2027-04/qual-combina/) |
-| 30/04 | A sua profissão pode dar um plano, **aguardando ok** | [profissao-da-plano](2027-04/profissao-da-plano/) |
+| 30/04 | A sua profissão pode dar um plano | [profissao-da-plano](2027-04/profissao-da-plano/) |

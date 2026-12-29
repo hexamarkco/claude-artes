@@ -2,20 +2,21 @@
 
 Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA lê no começo e atualiza no fim.** Atualizado em 29/12/2026.
 
-**Estados:** `falta`, `em produção`, `aguardando ok`, `aprovada`. Só escreva `aprovada` quando o Nick ou a Luiza disserem. O agendamento fica no sistema deles, e o que está aqui não prova que algo foi agendado ou publicado.
+O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico de temas](kifer.saude/TEMAS.md). Aqui fica só o que está na mesa agora.
 
 ## Próximo passo
 
-1. **@kifer.saude, abril de 2027:** as 11 artes estão feitas. Falta o ok deles e, perto de cada data, conferir o "Rever antes de publicar" da legenda.
-2. **@kifer.saude, maio e junho de 2027:** propor os temas de maio e esperar o ok antes de desenhar.
+1. **@kifer.saude, maio e junho de 2027:** os 26 temas estão propostos no [histórico](kifer.saude/TEMAS.md#maio-de-2027). Esperar o ok deles e só então desenhar, em lotes de dois a quatro, começando por maio.
+2. **@kifer.saude, perto de cada data:** conferir o "Rever antes de publicar" da legenda.
 
 ## Aguardando resposta deles
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| 02, 05, 07, 09, 16, 19, 21, 23, 26, 28 e 30/04 | @kifer.saude | ok nas artes. Imagens, código e legendas em `kifer.saude/2027-04/` |
+| Temas de maio e junho | @kifer.saude | ok nos temas, inteiro ou por linha |
 | 04/03 e 18/03, série de operadoras | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
-| Artes de janeiro a abril já no índice | @kifer.saude | a aprovação final de cada uma é dada por eles no sistema de agendamento |
+| Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
+| 19/04, plano barato demais | @kifer.saude | confirmar se a primeira parcela também se paga à operadora ou à administradora |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
 | Narração dos vídeos de janeiro | @kifer.saude | decidir se terão voz. Funcionam sem |
 
@@ -28,8 +29,7 @@ Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA 
 
 ## Como atualizar
 
-- Terminou uma arte: tire do "Próximo passo", ponha em "Aguardando resposta deles" e acrescente a linha no índice do perfil.
-- Eles aprovaram: tire de "Aguardando" e troque o estado no índice.
+- Propôs um tema, terminou uma arte ou eles aprovaram: troque o estado no histórico de temas e acerte as duas listas acima. Arte nova ganha também a linha no índice do perfil.
 - Parou no meio: escreva na ficha do mês o que está feito, o que falta e o que descobriu.
 - Só fatos do trabalho. Nada de cliente, valor, telefone ou assunto pessoal, porque o repositório é público.
 
@@ -37,5 +37,6 @@ Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 29/12/2026: histórico de temas criado, de dezembro a junho, com maio e junho propostos. Abril inteiro no CRM, aguardando aprovação.
 - 29/12/2026: as 11 artes de abril, de 02 a 30/04, salvas com código e legendas, aguardando ok.
 - 29/12/2026: skills de artes e de vídeos escritas, fontes, logos e ícones guardados em `marca/`.

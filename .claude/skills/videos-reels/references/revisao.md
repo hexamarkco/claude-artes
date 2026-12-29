@@ -48,6 +48,6 @@
 ## 7. Arquivos
 
 - [ ] 1080 x 1920, 30 fps, H.264, yuv420p, som estéreo 48 kHz.
-- [ ] Vídeo, capa, legenda e `fonte/` na pasta do mês. Índice e `ANDAMENTO.md` atualizados.
+- [ ] Vídeo, capa, legenda e `fonte/` na pasta do mês. Histórico de temas, índice e `ANDAMENTO.md` atualizados.
 - [ ] O gerador roda de novo sem caminho do seu computador.
 - [ ] Nada privado no envio.
