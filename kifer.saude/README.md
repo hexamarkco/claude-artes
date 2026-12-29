@@ -12,6 +12,8 @@ O que já foi falado, o que vem e o estado de cada post ficam no [histórico de 
 
 Capas e stories fixos dos destaques ficam em [destaques](destaques/).
 
+Artes para o status do WhatsApp, que chamam para seguir o perfil, ficam em [divulgacao-instagram](divulgacao-instagram/README.md).
+
 ## Dezembro de 2026
 
 | Data | Tema | Versão final | Versão antiga |
