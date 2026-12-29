@@ -18,7 +18,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
 | 19/04, plano barato demais | @kifer.saude | confirmar se a primeira parcela também se paga à operadora ou à administradora |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
-| 10/01, nota da operadora | @kifer.saude | ok na arte e na data. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
+| 10/01, nota da operadora | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
 | Narração dos vídeos de janeiro | @kifer.saude | decidir se terão voz. Funcionam sem |
 
 ## Pronto
@@ -41,7 +41,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 Uma linha por entrega, a mais nova em cima.
 
 - 29/12/2026: carrossel NotreDame Linha Metais (04/03) aprovado; seis lâminas, fonte e legenda salvas. Aguardando agendamento no CRM.
-- 29/12/2026: carrossel da nota da operadora (IDSS 2026), 7 lâminas, boletim em aviãozinho, aguardando ok.
+- 29/12/2026: carrossel da nota da operadora (IDSS 2026), 7 lâminas, boletim em aviãozinho, aprovado e enviado ao CRM.
 - 29/12/2026: histórico de temas criado, de dezembro a junho, com maio e junho propostos. Abril inteiro no CRM, aguardando aprovação.
 - 29/12/2026: as 11 artes de abril, de 02 a 30/04, salvas com código e legendas, aguardando ok.
 - 29/12/2026: skills de artes e de vídeos escritas, fontes, logos e ícones guardados em `marca/`.

@@ -1,6 +1,6 @@
 # Nota da operadora, legenda
 
-Estado: arte pronta, aguardando ok. Data sugerida: 10/01/2027, domingo, 19h.
+Arte aprovada em 29/12/2026. No CRM para 10/01/2027, domingo, 19h.
 
 ## Texto para publicar
 
