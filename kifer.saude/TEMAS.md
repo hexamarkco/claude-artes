@@ -150,7 +150,7 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 | Data | Tema | Formato | Estado | Arte |
 |---|---|---|---|---|
 | 02/06 | Amil, 26 cidades a mais em uma palavra | carrossel | no CRM, aguardando aprovação | [amil-bronze-mais](2027-01/amil-bronze-mais/) |
-| 04/06 | Teto mensal da coparticipação | carrossel | no CRM, aguardando aprovação | [teto-copart](2027-01/teto-copart/) |
+| 04/06 | Teto mensal da coparticipação | carrossel | no CRM, aguardando aprovação. Capa em troca, 3 opções aguardando escolha | [teto-copart](2027-01/teto-copart/) |
 | 07/06 | NotreDame, Prata, Ouro ou Diamante? | carrossel | no CRM, aguardando aprovação | [notredame-metais](2027-03/notredame-metais/) |
 | 09/06 | Plano odontológico vale a pena? | carrossel | no CRM, aguardando aprovação | [odonto-v2](2027-02/odonto-v2/) |
 | 11/06 | Quer ser o meu contato de emergência? | carrossel | no CRM, aguardando aprovação | [contato-de-emergencia](2027-06/contato-de-emergencia/) |

@@ -13,6 +13,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
+| 04/06, teto da coparticipação, capa nova | @kifer.saude | escolher uma das [três opções](kifer.saude/2027-01/teto-copart/opcoes-capa/LEIA.md). O post do CRM segue com a capa das moedas até lá |
 | 30/12, compra de carência, texto novo na lâmina 2 | @kifer.saude | o clique deles no CRM antes das 19h de 30/12. A v2 agendada só é cancelada depois disso |
 | 04/01, ano novo, plano revisado, texto novo na lâmina 5 | @kifer.saude | o clique deles no CRM antes das 19h de 04/01. A v2 agendada só é cancelada depois disso |
 | 31/12, story do réveillon, raio-x da bolsa, 2 telas | @kifer.saude | ok da Luiza na [arte](kifer.saude/2026-12/reveillon-praia/) e no horário (proposto 14h). Precisa estar no CRM e aprovado em 30/12 |
