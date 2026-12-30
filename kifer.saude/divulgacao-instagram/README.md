@@ -8,16 +8,16 @@ Só entra no status arte **aprovada** pela Luiza. O registro de quando cada uma 
 
 | Nº | Arte | Ideia | Estado |
 |---|---|---|---|
-| 01 | [Perfil](01-perfil.png) | o @kifer.saude aberto no celular, com capas dos posts | aprovada |
+| 01 | [Perfil](01-perfil.png) | o @kifer.saude aberto no celular, com capas dos posts | trocada pela 01 v2 |
 | 02 | [Pesquisa](02-pesquisa.png) | as perguntas que todo mundo faz sobre plano | aprovada |
 | 03 | [Enquete](03-enquete.png) | "Você sabe explicar o que é carência?" | aprovada |
-| 01 v2 | [Perfil, com os dias](01-perfil-v2.png) | a mesma 01, com "post novo segunda, quarta e sexta" e sem os botões do Instagram | aguardando ok |
-| 05 | [Novela](05-novela.png) | TV antiga com novela, capítulo novo segunda, quarta e sexta | aguardando ok |
-| 06 | [Cacto](06-cacto.png) | trocadilho, cacto pedindo abraço, "carência não é isso aqui" | aguardando ok |
-| 07 | [Que palavra é essa?](07-que-palavra.png) | faltam duas letras em "reajuste", para responder no próprio status | aguardando ok |
-| 08 | [Banca](08-banca.png) | banca de jornal com duas capas de posts já publicados | aguardando ok |
-| 09 | [Estetoscópio](09-estetoscopio.png) | trocadilho com o @, desenhado com um estetoscópio que escuta a dúvida | aguardando ok |
-| 10 | [Copa](10-copa.png) | trocadilho, "Copa-rticipação não dá taça para ninguém" | aguardando ok |
+| 01 v2 | [Perfil, com os dias](01-perfil-v2.png) | a mesma 01, com "post novo segunda, quarta e sexta" e sem os botões do Instagram | aprovada |
+| 05 | [Novela](05-novela.png) | TV antiga com novela, capítulo novo segunda, quarta e sexta | aprovada |
+| 06 | [Cacto](06-cacto.png) | trocadilho, cacto pedindo abraço, "carência não é isso aqui" | aprovada |
+| 07 | [Que palavra é essa?](07-que-palavra.png) | faltam duas letras em "reajuste", para responder no próprio status | aprovada |
+| 08 | [Banca](08-banca.png) | banca de jornal com duas capas de posts já publicados | aprovada |
+| 09 | [Estetoscópio](09-estetoscopio.png) | trocadilho com o @, desenhado com um estetoscópio que escuta a dúvida | aprovada |
+| 10 | [Copa](10-copa.png) | trocadilho, "Copa-rticipação não dá taça para ninguém" | aprovada |
 
 ### Fora do banco
 
