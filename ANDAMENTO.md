@@ -19,6 +19,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
 | 11/01, nota da operadora | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
 | 06/01, plano de saúde sabor energético | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Reler a regra da ANS sobre cartões (slide 5) antes de sair |
+| Status do WhatsApp, artes 11 a 16, lote sério | @kifer.saude | ok da Luiza em cada uma. Lista e legendas em [divulgacao-instagram](kifer.saude/divulgacao-instagram/README.md) |
 | Narração dos vídeos de janeiro | @kifer.saude | decidir se terão voz. Funcionam sem |
 
 ## Pronto
@@ -40,6 +41,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 30/12/2026: seis artes de status com tom sério (11 a 16), a pedido da Luiza, em [divulgacao-instagram](kifer.saude/divulgacao-instagram/README.md). Aguardam ok.
 - 29/12/2026: story do réveillon, bolsa de praia fechada na capa e no raio-x na segunda tela, salvo aguardando ok.
 - 29/12/2026: capas de "Quem está por trás do seu plano" (03/05) e da Leve (26/05) refeitas com a data nova, em pastas `-v2`.
 - 29/12/2026: agenda do @kifer.saude reorganizada em segunda, quarta e sexta, um post por dia, aprovada pela Luiza. 31 posts mudaram de data no CRM e aguardam aprovação de novo. A regra e as datas estão no [histórico de temas](kifer.saude/TEMAS.md#dias-de-post).

@@ -18,6 +18,12 @@ Só entra no status arte **aprovada** pela Luiza. O registro de quando cada uma 
 | 08 | [Banca](08-banca.png) | banca de jornal com duas capas de posts já publicados | aprovada |
 | 09 | [Estetoscópio](09-estetoscopio.png) | trocadilho com o @, desenhado com um estetoscópio que escuta a dúvida | aprovada |
 | 10 | [Copa](10-copa.png) | trocadilho, "Copa-rticipação não dá taça para ninguém" | aprovada |
+| 11 | [Decisão séria](11-decisao-seria.png) | foto da Luiza, "Plano de saúde é decisão séria" | aguardando ok |
+| 12 | [24 horas](12-24-horas.png) | o prazo máximo de carência para urgência e emergência, em número gigante | aguardando ok |
+| 13 | [Cuidar](13-cuidar.png) | foto de mãe e filha, "Cuidar de quem cuidou de você" | aguardando ok |
+| 14 | [Contrato](14-contrato.png) | contrato com a linha da carência marcada | aguardando ok |
+| 15 | [Dúvida](15-duvida.png) | foto, "Dúvida sobre plano de saúde se tira antes" | aguardando ok |
+| 16 | [Quatro palavras](16-quatro-palavras.png) | carência, rede, reajuste e coparticipação em faixas de cor | aguardando ok |
 
 ### Fora do banco
 
@@ -38,13 +44,19 @@ Só entra no status arte **aprovada** pela Luiza. O registro de quando cada uma 
 - **08** Chegou novidade na banca. Passa lá. instagram.com/kifer.saude
 - **09** Qual é a sua dúvida sobre plano de saúde? Me responde aqui 🩺 instagram.com/kifer.saude
 - **10** Você sabe se o seu plano tem coparticipação? Me responde aqui 🏆 instagram.com/kifer.saude
+- **11** Plano de saúde é para escolher com calma e informação. Tem dúvida? Me responde aqui. instagram.com/kifer.saude
+- **12** Muita gente acha que precisa esperar meses para tudo. Te explico os prazos em instagram.com/kifer.saude
+- **13** Está pensando em um plano para a sua mãe ou o seu pai? Me chama aqui. instagram.com/kifer.saude
+- **14** Já assinou ou vai assinar? Vale olhar os prazos de carência. instagram.com/kifer.saude
+- **15** Pode perguntar, eu respondo. Também explico em instagram.com/kifer.saude
+- **16** Qual dessas palavras você quer entender primeiro? Me responde aqui. instagram.com/kifer.saude
 
 O endereço vai na legenda porque a imagem não abre link. Conferir na primeira postagem se ele aparece clicável.
 
 ## Regras deste banco
 
 - **É status de WhatsApp**, lembrete da Luiza em 29/12/2026. A imagem passa sozinha em poucos segundos. Uma ideia só, frase curta, letra grande. Nada de rolar, arrastar, tocar em botão ou "Seguir". O que a pessoa pode fazer ali é responder ao status.
-- A Luiza gostou da linha dos trocadilhos com palavras do plano. Seguir por aí.
+- A Luiza gostou da linha dos trocadilhos com palavras do plano. Em 30/12/2026 pediu também versões mais sérias. O banco reveza os dois tons.
 - Cada arte tem ideia e composição próprias. Leia a tabela antes de criar a próxima.
 - O símbolo oficial do Instagram vai em cor chapada da marca, solto ou dentro de um círculo. Nunca quadrado dentro de bloco arredondado, e sem o degradê colorido. Correção da Luiza em 24/12/2026.
 - Nada de número de seguidores, selo de verificado, preço, prêmio, telefone ou promessa.
@@ -56,5 +68,7 @@ O endereço vai na legenda porque a imagem não abre link. Conferir na primeira 
 
 - `fonte/artes_01_a_03.py` gera as três primeiras e a 01 v2, com WeasyPrint.
 - `fonte/artes_04_a_10.py` gera as demais, com as peças do kit da skill de artes. `fonte/base.py` guarda a folha de 1080 x 1920 e o símbolo do Instagram.
-- Tudo desenhado em código, sem imagem de IA nova.
+- `fonte/artes_11_a_16.py` gera o lote sério. As fotos das 11, 13 e 15 são do site da Kifer, não ficam no repositório, e a pasta delas é indicada em `KIFER_FOTOS`. As pessoas das 13 e 15 são imagens ilustrativas, não clientes.
+- Tudo montado em código, sem imagem de IA nova.
+- O prazo de 24 horas da 12 está na mesma cartilha da ANS citada abaixo, conferida em 29/12/2026.
 - A 07 é "reajuste". Definições de coparticipação e reajuste conferidas em 29/12/2026 na [cartilha da ANS](https://www.gov.br/ans/pt-br/arquivos/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude/cartilha_plano_de_saude.pdf), que também traz os prazos de carência.
