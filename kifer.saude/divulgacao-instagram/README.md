@@ -18,12 +18,12 @@ Só entra no status arte **aprovada** pela Luiza. O registro de quando cada uma 
 | 08 | [Banca](08-banca.png) | banca de jornal com duas capas de posts já publicados | aprovada |
 | 09 | [Estetoscópio](09-estetoscopio.png) | trocadilho com o @, desenhado com um estetoscópio que escuta a dúvida | aprovada |
 | 10 | [Copa](10-copa.png) | trocadilho, "Copa-rticipação não dá taça para ninguém" | aprovada |
-| 11 | [Decisão séria](11-decisao-seria.png) | foto da Luiza, "Plano de saúde é decisão séria" | aguardando ok |
-| 12 | [24 horas](12-24-horas.png) | o prazo máximo de carência para urgência e emergência, em número gigante | aguardando ok |
-| 13 | [Cuidar](13-cuidar.png) | foto de mãe e filha, "Cuidar de quem cuidou de você" | aguardando ok |
-| 14 | [Contrato](14-contrato.png) | contrato com a linha da carência marcada | aguardando ok |
-| 15 | [Dúvida](15-duvida.png) | foto, "Dúvida sobre plano de saúde se tira antes" | aguardando ok |
-| 16 | [Quatro palavras](16-quatro-palavras.png) | carência, rede, reajuste e coparticipação em faixas de cor | aguardando ok |
+| 11 | [Decisão séria](11-decisao-seria.png) | foto da Luiza, "Plano de saúde é decisão séria" | aprovada |
+| 12 | [24 horas](12-24-horas.png) | o prazo máximo de carência para urgência e emergência, em número gigante | aprovada |
+| 13 | [Cuidar](13-cuidar.png) | foto de mãe e filha, "Cuidar de quem cuidou de você" | aprovada |
+| 14 | [Contrato](14-contrato.png) | contrato com a linha da carência marcada | aprovada |
+| 15 | [Dúvida](15-duvida.png) | foto, "Dúvida sobre plano de saúde se tira antes" | aprovada |
+| 16 | [Quatro palavras](16-quatro-palavras.png) | carência, rede, reajuste e coparticipação em faixas de cor | aprovada |
 
 ### Fora do banco
 
@@ -62,7 +62,7 @@ O endereço vai na legenda porque a imagem não abre link. Conferir na primeira 
 - Nada de número de seguidores, selo de verificado, preço, prêmio, telefone ou promessa.
 - Texto e @ ficam entre 240 e 1680 px de altura. O WhatsApp cobre o topo com o nome e o rodapé com a legenda e a resposta. As artes 01 a 03 são anteriores a esta regra.
 - Arte nova entra como "aguardando ok" e só vira "aprovada" com a palavra da Luiza.
-- Meta de 12 artes e depois 24, em lotes.
+- Em 30/12/2026 são 15 aprovadas. Próxima meta, 24, em lotes, sem pressa.
 
 ## Código e fontes
 
