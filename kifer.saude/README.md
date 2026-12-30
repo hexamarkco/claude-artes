@@ -143,7 +143,7 @@ Feitos em janeiro e espalhados de 20/01 a 14/04, às 12h. O nome do arquivo guar
 | Data | Tema | Versão final |
 |---|---|---|
 | 02/06 | Amil, 26 cidades a mais | [amil-bronze-mais](2027-01/amil-bronze-mais/) |
-| 04/06 | Teto da coparticipação | [teto-copart](2027-01/teto-copart/) |
+| 04/06 | Teto da coparticipação | [teto-copart](2027-01/teto-copart/), no CRM. [teto-copart-v2](2027-06/teto-copart-v2/), aguardando ok |
 | 07/06 | NotreDame, Prata, Ouro ou Diamante? | [notredame-metais](2027-03/notredame-metais/) |
 | 09/06 | Plano odontológico vale a pena? | [odonto-v2](2027-02/odonto-v2/) |
 | 21/06 | Assim, do A5 ao A80 | [assim-a5-a80](2027-04/assim-a5-a80/) |

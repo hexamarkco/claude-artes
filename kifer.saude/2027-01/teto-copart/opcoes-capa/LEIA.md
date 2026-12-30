@@ -9,3 +9,5 @@ Aguardando a escolha da Luiza e do Nick. Nenhuma está no CRM. O post de lá con
 | [3, esmagado](3-esmagado/) | as palavras do uso são esmagadas pelo TETO | só letra, a faixa passa para o slide 2 |
 
 Cada pasta tem a capa (01) e o slide 2 (02), porque o slide 2 atual tem restos das moedas na borda e precisa mudar em qualquer opção. Os slides 3 a 6 continuam valendo no texto. Com a 1 ou a 3, combina mais refazer os quatro em 2D liso.
+
+Escolha feita em 30/12/2026, opção 1, girafa. O carrossel completo está em [teto-copart-v2](../../../2027-06/teto-copart-v2/).
