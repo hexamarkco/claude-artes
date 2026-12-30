@@ -24,6 +24,15 @@ Só entra no status arte **aprovada** pela Luiza. O registro de quando cada uma 
 | 14 | [Contrato](14-contrato.png) | contrato com a linha da carência marcada | aprovada |
 | 15 | [Dúvida](15-duvida.png) | foto, "Dúvida sobre plano de saúde se tira antes" | aprovada |
 | 16 | [Quatro palavras](16-quatro-palavras.png) | carência, rede, reajuste e coparticipação em faixas de cor | aprovada |
+| 17 | [Plano A, plano B](17-plano-a-plano-b.png) | trocadilho, três portas, a do plano de saúde está aberta | aguardando ok |
+| 18 | [Caiu a rede?](18-rede.png) | trocadilho, sinal de internet e rede credenciada | aguardando ok |
+| 19 | [Reajuste](19-reajuste.png) | trocadilho, calça com a barra marcada para ajustar | aguardando ok |
+| 20 | [Cobertura](20-cobertura.png) | trocadilho, calda de chocolate com granulado | aguardando ok |
+| 21 | [Sete dias úteis](21-sete-dias.png) | calendário com o prazo máximo da consulta básica | aguardando ok |
+| 22 | [Empresa pequena](22-empresa.png) | foto, "Empresa pequena também pode ter plano de saúde" | aguardando ok |
+| 23 | [Quem você mais ama](23-quem-voce-ama.png) | foto de pai e filha | aguardando ok |
+| 24 | [Além do preço](24-alem-do-preco.png) | etiqueta gigante com três perguntas no lugar do preço | aguardando ok |
+| 25 | [Tem gente](25-tem-gente.png) | foto da Luiza dentro do anel do status | aguardando ok |
 
 ### Fora do banco
 
@@ -50,6 +59,15 @@ Só entra no status arte **aprovada** pela Luiza. O registro de quando cada uma 
 - **14** Já assinou ou vai assinar? Vale olhar os prazos de carência. instagram.com/kifer.saude
 - **15** Pode perguntar, eu respondo. Também explico em instagram.com/kifer.saude
 - **16** Qual dessas palavras você quer entender primeiro? Me responde aqui. instagram.com/kifer.saude
+- **17** Tem plano para tudo, e o de saúde? Me chama aqui que eu te explico 🚪 instagram.com/kifer.saude
+- **18** Essa rede eu sei explicar 📶 instagram.com/kifer.saude
+- **19** Você sabe quando o seu plano reajusta? Me responde aqui 🧵 instagram.com/kifer.saude
+- **20** A minha é de chocolate, e a sua? 🍫 A do plano eu explico em instagram.com/kifer.saude
+- **21** Vale para um profissional da rede do plano, depois da carência. Tem mais em instagram.com/kifer.saude
+- **22** Tem uma empresa pequena? Me chama aqui que eu te explico. instagram.com/kifer.saude
+- **23** Se é para a sua família, vale escolher com calma. Me chama aqui. instagram.com/kifer.saude
+- **24** O que você olha primeiro em um plano? Me responde aqui. instagram.com/kifer.saude
+- **25** Sou eu que respondo por aqui. Pode me chamar. instagram.com/kifer.saude
 
 O endereço vai na legenda porque a imagem não abre link. Conferir na primeira postagem se ele aparece clicável.
 
@@ -62,13 +80,15 @@ O endereço vai na legenda porque a imagem não abre link. Conferir na primeira 
 - Nada de número de seguidores, selo de verificado, preço, prêmio, telefone ou promessa.
 - Texto e @ ficam entre 240 e 1680 px de altura. O WhatsApp cobre o topo com o nome e o rodapé com a legenda e a resposta. As artes 01 a 03 são anteriores a esta regra.
 - Arte nova entra como "aguardando ok" e só vira "aprovada" com a palavra da Luiza.
-- Em 30/12/2026 são 15 aprovadas. Próxima meta, 24, em lotes, sem pressa.
+- Em 30/12/2026 são 15 aprovadas e nove aguardando ok (17 a 25). Com elas o banco chega a 24.
 
 ## Código e fontes
 
 - `fonte/artes_01_a_03.py` gera as três primeiras e a 01 v2, com WeasyPrint.
 - `fonte/artes_04_a_10.py` gera as demais, com as peças do kit da skill de artes. `fonte/base.py` guarda a folha de 1080 x 1920 e o símbolo do Instagram.
 - `fonte/artes_11_a_16.py` gera o lote sério. As fotos das 11, 13 e 15 são do site da Kifer, não ficam no repositório, e a pasta delas é indicada em `KIFER_FOTOS`. As pessoas das 13 e 15 são imagens ilustrativas, não clientes.
+- `fonte/artes_17_a_25.py` gera o terceiro lote. As fotos das 22, 23 e 25 são do site da Kifer, também lidas de `KIFER_FOTOS`. As pessoas das 22 e 23 são imagens ilustrativas, não clientes.
+- O prazo de 7 dias úteis da 21 está na [cartilha de prazos máximos da ANS](https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/prazos-maximos-de-atendimento-1/Cartilha_Prazos_Mximos_de_Atendimento_2025.pdf), conferida em 30/12/2026.
 - Tudo montado em código, sem imagem de IA nova.
 - O prazo de 24 horas da 12 está na mesma cartilha da ANS citada abaixo, conferida em 29/12/2026.
 - A 07 é "reajuste". Definições de coparticipação e reajuste conferidas em 29/12/2026 na [cartilha da ANS](https://www.gov.br/ans/pt-br/arquivos/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude/cartilha_plano_de_saude.pdf), que também traz os prazos de carência.
