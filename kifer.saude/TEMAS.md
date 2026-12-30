@@ -46,7 +46,7 @@ Regra da Luiza, de 29/12/2026. **Segunda, quarta e sexta, um post por dia.** Car
 | 26/12 | Prazos máximos de atendimento | foto única | publicado | [prazos](2026-12/prazos/) |
 | 26/12 a 03/01 | Recesso de fim de ano, um por dia | story | publicado de 26 a 28/12, agendado de 29/12 a 03/01 | [recesso](2026-12/recesso/) |
 | 28/12 | Plano de saúde pelo MEI, e quem cuida de você? | carrossel | publicado | [mei-v2](2026-12/mei-v2/) |
-| 30/12 | Compra de carência ao trocar de plano | carrossel | agendado | [compra-de-carencia-v2](2026-12/compra-de-carencia-v2/) |
+| 30/12 | Compra de carência ao trocar de plano | carrossel | texto novo no CRM, aguardando aprovação. A v2 segue agendada até lá | [compra-de-carencia-v3](2026-12/compra-de-carencia-v3/) |
 | 31/12 | Raio-x da bolsa do réveillon na praia, o que levar | story, 2 telas | arte pronta, aguardando ok | [reveillon-praia](2026-12/reveillon-praia/) |
 
 ## Janeiro de 2027
