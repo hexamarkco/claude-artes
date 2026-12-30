@@ -54,7 +54,7 @@ Regra da Luiza, de 29/12/2026. **Segunda, quarta e sexta, um post por dia.** Car
 | Data | Tema | Formato | Estado | Arte |
 |---|---|---|---|---|
 | 01/01 | Feliz Ano Novo | foto única | agendado | [ano-novo](2027-01/ano-novo/) |
-| 04/01 | Ano novo, plano revisado | carrossel | agendado | [resolucoes-v2](2027-01/resolucoes-v2/) |
+| 04/01 | Ano novo, plano revisado | carrossel | texto novo no CRM, aguardando aprovação. A v2 segue agendada até lá | [resolucoes-v3](2027-01/resolucoes-v3/) |
 | 06/01 | Plano de saúde sabor energético, cartão de desconto não é plano | carrossel | no CRM, aguardando aprovação | [sabor-energetico](2027-01/sabor-energetico/) |
 | 08/01 | 2027 vai ser meu ano, janeiro contra dezembro | carrossel | no CRM, aguardando aprovação | [meu-ano](2027-01/meu-ano/) |
 | 11/01 | A sua operadora tirou nota. Você sabe qual foi? IDSS da ANS, sem citar operadora | carrossel | no CRM, aguardando aprovação | [nota-da-operadora](2027-01/nota-da-operadora/) |

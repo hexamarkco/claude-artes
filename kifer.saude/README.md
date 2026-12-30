@@ -45,7 +45,7 @@ Artes para o status do WhatsApp, que chamam para seguir o perfil, ficam em [divu
 | Data | Tema | Versão final | Versão antiga |
 |---|---|---|---|
 | 01/01 | Feliz Ano Novo | [ano-novo](2027-01/ano-novo/) | |
-| 04/01 | Ano novo, plano revisado | [resolucoes-v2](2027-01/resolucoes-v2/) | [resolucoes](2027-01/resolucoes/) |
+| 04/01 | Ano novo, plano revisado | [resolucoes-v3](2027-01/resolucoes-v3/) | [resolucoes-v2](2027-01/resolucoes-v2/), [resolucoes](2027-01/resolucoes/) |
 | 06/01 | Plano de saúde sabor energético | [sabor-energetico](2027-01/sabor-energetico/) | |
 | 08/01 | 2027 vai ser meu ano | [meu-ano](2027-01/meu-ano/) | |
 | 11/01 | A sua operadora tirou nota | [nota-da-operadora](2027-01/nota-da-operadora/) | |
