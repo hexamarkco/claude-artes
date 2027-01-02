@@ -24,15 +24,15 @@ Só entra no status arte **aprovada** pela Luiza. O registro de quando cada uma 
 | 14 | [Contrato](14-contrato.png) | contrato com a linha da carência marcada | aprovada |
 | 15 | [Dúvida](15-duvida.png) | foto, "Dúvida sobre plano de saúde se tira antes" | aprovada |
 | 16 | [Quatro palavras](16-quatro-palavras.png) | carência, rede, reajuste e coparticipação em faixas de cor | aprovada |
-| 17 | [Plano A, plano B](17-plano-a-plano-b.png) | trocadilho, três portas, a do plano de saúde está aberta | aguardando ok |
-| 18 | [Caiu a rede?](18-rede.png) | trocadilho, sinal de internet e rede credenciada | aguardando ok |
-| 19 | [Reajuste](19-reajuste.png) | trocadilho, calça com a barra marcada para ajustar | aguardando ok |
-| 20 | [Cobertura](20-cobertura.png) | trocadilho, calda de chocolate com granulado | aguardando ok |
-| 21 | [Sete dias úteis](21-sete-dias.png) | calendário com o prazo máximo da consulta básica | aguardando ok |
-| 22 | [Empresa pequena](22-empresa.png) | foto, "Empresa pequena também pode ter plano de saúde" | aguardando ok |
-| 23 | [Quem você mais ama](23-quem-voce-ama.png) | foto de pai e filha | aguardando ok |
-| 24 | [Além do preço](24-alem-do-preco.png) | etiqueta gigante com três perguntas no lugar do preço | aguardando ok |
-| 25 | [Tem gente](25-tem-gente.png) | foto da Luiza dentro do anel do status | aguardando ok |
+| 17 | [Plano A, plano B](17-plano-a-plano-b.png) | trocadilho, três portas, a do plano de saúde está aberta | aprovada |
+| 18 | [Caiu a rede?](18-rede.png) | trocadilho, sinal de internet e rede credenciada | aprovada |
+| 19 | [Reajuste](19-reajuste.png) | trocadilho, calça com a barra marcada para ajustar | aprovada |
+| 20 | [Cobertura](20-cobertura.png) | trocadilho, calda de chocolate com granulado | aprovada |
+| 21 | [Sete dias úteis](21-sete-dias.png) | calendário com o prazo máximo da consulta básica | aprovada |
+| 22 | [Empresa pequena](22-empresa.png) | foto, "Empresa pequena também pode ter plano de saúde" | aprovada |
+| 23 | [Quem você mais ama](23-quem-voce-ama.png) | foto de pai e filha | aprovada |
+| 24 | [Além do preço](24-alem-do-preco.png) | etiqueta gigante com três perguntas no lugar do preço | aprovada |
+| 25 | [Tem gente](25-tem-gente.png) | foto da Luiza dentro do anel do status | aprovada |
 
 ### Fora do banco
 
@@ -80,7 +80,7 @@ O endereço vai na legenda porque a imagem não abre link. Conferir na primeira 
 - Nada de número de seguidores, selo de verificado, preço, prêmio, telefone ou promessa.
 - Texto e @ ficam entre 240 e 1680 px de altura. O WhatsApp cobre o topo com o nome e o rodapé com a legenda e a resposta. As artes 01 a 03 são anteriores a esta regra.
 - Arte nova entra como "aguardando ok" e só vira "aprovada" com a palavra da Luiza.
-- Em 30/12/2026 são 15 aprovadas e nove aguardando ok (17 a 25). Com elas o banco chega a 24.
+- Em 01/01/2027 são 24 aprovadas, entre leves e sérias. As de 17 a 25 foram aprovadas nesse dia. Cada arte volta só depois de todas saírem, cerca de oito semanas.
 
 ## Código e fontes
 

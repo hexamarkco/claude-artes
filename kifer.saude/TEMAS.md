@@ -37,7 +37,7 @@ Artes em pé que a Luiza posta no status, ou que os amigos postam por ela. Não 
 | 24 e 25/12 | Cartinha de Natal | story em vídeo | entregue para ela postar, postagem não conferida | [natal-cartinha](2026-12/natal-cartinha/) |
 | 26/12 a 03/01 | Recesso de fim de ano | status e story | aprovado | [recesso](2026-12/recesso/) |
 | 31/12 e 01/01 | Cartinha de Ano Novo | story em vídeo | entregue para ela postar, postagem não conferida | [ano-novo-cartinha](2027-01/ano-novo-cartinha/) |
-| Segunda, quarta e sexta, desde 04/01 | Divulgação do @kifer.saude, 24 artes em rodízio | status | 15 aprovadas, 17 a 25 aguardando ok | [divulgacao-instagram](divulgacao-instagram/README.md) |
+| Segunda, quarta e sexta, desde 04/01 | Divulgação do @kifer.saude, 24 artes em rodízio | status | 24 aprovadas | [divulgacao-instagram](divulgacao-instagram/README.md) |
 | Sem data | Indicação, para os amigos postarem, 8 artes | status | aguardando ok | [status-amigos](status-amigos/README.md) |
 
 ## Dezembro de 2026
