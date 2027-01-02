@@ -35,6 +35,7 @@ Exemplo: `kifer.saude/2027-01/dengue/01.jpg`
 - Vídeos ficam em `<perfil>/<ano-mês>/reels/`, com a capa e a legenda.
 - Capas e stories fixos dos destaques ficam em `<perfil>/destaques/`, sem mês.
 - Artes de status do WhatsApp que divulgam o Instagram ficam em [kifer.saude/divulgacao-instagram/](kifer.saude/divulgacao-instagram/README.md), sem mês, com a lista do que está aprovado.
+- Artes para os amigos postarem no status deles ficam em [kifer.saude/status-amigos/](kifer.saude/status-amigos/README.md), sem mês.
 - Estudos de identidade ficam em `<perfil>/design-system/`, sem mês.
 - Nos três perfis, os slides de um carrossel são integrados: a arte é uma faixa contínua cortada em lâminas, e algo sempre passa de uma para a outra.
 - O código que gera a arte fica na pasta `fonte/` do tema, a partir de 29/12/2026.

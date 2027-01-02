@@ -18,6 +18,8 @@ Capas e stories fixos dos destaques ficam em [destaques](destaques/).
 
 Artes para o status do WhatsApp, que chamam para seguir o perfil, ficam em [divulgacao-instagram](divulgacao-instagram/README.md).
 
+Artes para amigos postarem no status deles e indicarem a Luiza ficam em [status-amigos](status-amigos/README.md).
+
 ## Dezembro de 2026
 
 | Data | Tema | Versão final | Versão antiga |
@@ -31,6 +33,8 @@ Artes para o status do WhatsApp, que chamam para seguir o perfil, ficam em [divu
 | 19/12 | Férias, o plano vai na mala? | [ferias](2026-12/ferias/) | |
 | 21/12 | Mudança de faixa etária | [faixa-etaria](2026-12/faixa-etaria/) | |
 | 23/12 | Rol da ANS | [rol-ans](2026-12/rol-ans/) | |
+| 23/12 | Status e story, voltamos para o número de sempre | [numero-de-sempre](2026-12/numero-de-sempre/) | |
+| 24 e 25/12 | Story, cartinha de Natal em vídeo | [natal-cartinha](2026-12/natal-cartinha/) | |
 | 25/12 | Feliz Natal (duas opções de arte) | [natal](2026-12/natal/) | |
 | 26/12 | Prazos máximos de atendimento | [prazos](2026-12/prazos/) | |
 | 26/12 a 03/01 | Story do recesso, um por dia | [recesso](2026-12/recesso/) | |
@@ -44,6 +48,7 @@ Artes para o status do WhatsApp, que chamam para seguir o perfil, ficam em [divu
 
 | Data | Tema | Versão final | Versão antiga |
 |---|---|---|---|
+| 31/12 e 01/01 | Story, cartinha de Ano Novo em vídeo | [ano-novo-cartinha](2027-01/ano-novo-cartinha/) | |
 | 01/01 | Feliz Ano Novo | [ano-novo](2027-01/ano-novo/) | |
 | 04/01 | Ano novo, plano revisado | [resolucoes-v3](2027-01/resolucoes-v3/) | [resolucoes-v2](2027-01/resolucoes-v2/), [resolucoes](2027-01/resolucoes/) |
 | 06/01 | Plano de saúde sabor energético | [sabor-energetico](2027-01/sabor-energetico/) | |

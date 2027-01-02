@@ -18,6 +18,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 | 04/01, ano novo, plano revisado, texto novo na lâmina 5 | @kifer.saude | o clique deles no CRM antes das 19h de 04/01. A v2 agendada só é cancelada depois disso |
 | 31/12, story do réveillon, raio-x da bolsa, 2 telas | @kifer.saude | ok da Luiza na [arte](kifer.saude/2026-12/reveillon-praia/) e no horário (proposto 14h). Precisa estar no CRM e aprovado em 30/12 |
 | Artes de status 17 a 25, terceiro lote | status do WhatsApp | ok da Luiza nas [nove artes](kifer.saude/divulgacao-instagram/README.md) |
+| Oito artes para os amigos postarem no status | status do WhatsApp | ok da Luiza nas [oito](kifer.saude/status-amigos/README.md) |
 | Plano sem internação (era 18/03, hoje sem data) | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
@@ -44,6 +45,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 01/01/2027: tudo o que foi feito para status guardado aqui, a pedido da Luiza. Entraram as oito artes para amigos (aguardando ok), o aviso do número de sempre, as cartinhas de Natal e de Ano Novo e o código do recesso.
 - 30/12/2026: ano novo, plano revisado (04/01) com "Filho cresceu" no lugar de "Saiu de casa" na lâmina 5, salvo em `resolucoes-v3`.
 - 30/12/2026: compra de carência (30/12) com a tabela da lâmina 2 mais clara, aprovada e salva em `compra-de-carencia-v3`.
 - 30/12/2026: mais nove artes de status (17 a 25), quatro trocadilhos e cinco sérias, em [divulgacao-instagram](kifer.saude/divulgacao-instagram/README.md), aguardando ok.

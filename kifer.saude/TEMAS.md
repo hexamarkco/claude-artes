@@ -27,6 +27,19 @@ Regra da Luiza, de 29/12/2026. **Segunda, quarta e sexta, um post por dia.** Car
 - Antes de marcar, veja nas tabelas se o dia já tem post. De 04/01 a 30/06/2027 todos os dias têm dono.
 - Mudou a data no CRM? Troque a linha para a data nova aqui e no [índice](README.md). A pasta da arte fica onde está, mesmo que o mês seja outro.
 
+## Status do WhatsApp
+
+Artes em pé que a Luiza posta no status, ou que os amigos postam por ela. Não ocupam dia do feed.
+
+| Quando | Tema | Formato | Estado | Arte |
+|---|---|---|---|---|
+| 23/12 | Voltamos para o número de sempre | status e story | arte aceita pela Luiza, postagem não conferida | [numero-de-sempre](2026-12/numero-de-sempre/) |
+| 24 e 25/12 | Cartinha de Natal | story em vídeo | entregue para ela postar, postagem não conferida | [natal-cartinha](2026-12/natal-cartinha/) |
+| 26/12 a 03/01 | Recesso de fim de ano | status e story | aprovado | [recesso](2026-12/recesso/) |
+| 31/12 e 01/01 | Cartinha de Ano Novo | story em vídeo | entregue para ela postar, postagem não conferida | [ano-novo-cartinha](2027-01/ano-novo-cartinha/) |
+| Segunda, quarta e sexta, desde 04/01 | Divulgação do @kifer.saude, 24 artes em rodízio | status | 15 aprovadas, 17 a 25 aguardando ok | [divulgacao-instagram](divulgacao-instagram/README.md) |
+| Sem data | Indicação, para os amigos postarem, 8 artes | status | aguardando ok | [status-amigos](status-amigos/README.md) |
+
 ## Dezembro de 2026
 
 | Data | Tema | Formato | Estado | Arte |
