@@ -18,10 +18,11 @@ def arraste(faixa, x, y, cor, chamada='Arraste'):
     faixa.traco([(ponta - 10, y + 7), (ponta, y + 17), (ponta - 10, y + 27)], cor, 3)
 
 
-def fachada():
-    f = Faixa(1, [PS])
+def fachada(f=None):
+    if f is None:
+        f = Faixa(1, [PS])
     f.circulo(795, 785, 372, SD)
-    f.ret(0, 1228, 1080, 122, CR)
+    f.ret(0, 1228, 1147, 122, CR)
     f.ret(191, 687, 964, 543, TE)
     f.ret(225, 743, 155, 375, CR, 3)
     f.ret(243, 762, 119, 335, DD, 2)

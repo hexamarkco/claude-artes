@@ -1,8 +1,8 @@
-# Legenda sugerida
+# Legenda
 
 Seu MEI ganhou espaço para crescer em 2027. E seu plano de saúde?
 
-Desde 01/01, o MEI pode registrar até dois funcionários. Para o faturamento anual, a lei prevê um teto de R$ 110 mil em 2027, ante R$ 81 mil em 2026. O aumento está condicionado à previsão no Orçamento da União.
+Desde 01/01, o MEI pode registrar até dois funcionários. O teto anual de faturamento previsto para 2027 é de R$ 110 mil. Em 2026, era de R$ 81 mil. O aumento depende da previsão no Orçamento da União.
 
 Quem tem MEI pode contratar um plano de saúde empresarial para si e incluir funcionários registrados e familiares elegíveis, conforme o contrato. Para contratar, é preciso comprovar pelo menos seis meses de atividade, com inscrição no órgão competente e cadastro regular na Receita Federal.
 

@@ -14,7 +14,7 @@ O estado de cada post do @kifer.saude, de dezembro de 2026 a dezembro de 2027, f
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| 02 ou 03/01, MEI em 2027 | @kifer.saude | escolher entre as [capas A, B e C](kifer.saude/2027-01/mei-regras-2027/capas/tres-capas.jpg) para montar o carrossel curto. A [legenda sugerida](kifer.saude/2027-01/mei-regras-2027/fonte/legenda.md) registra o que conferir sobre o teto |
+| 02 ou 03/01, MEI em 2027 | @kifer.saude | revisar as [seis lâminas com a capa A](kifer.saude/2027-01/mei-regras-2027/fonte/previa.jpg) e a [legenda](kifer.saude/2027-01/mei-regras-2027/fonte/legenda.md) |
 | Jejum para exame de sangue | @kifer.saude | escolher data e horário para o [carrossel](kifer.saude/2027-01/jejum-exame-de-sangue/fonte/previa.jpg) em Rascunhos sem data no CRM |
 | 02/07, Consulta de pijama | @kifer.saude | revisar o [carrossel com a capa B](kifer.saude/2027-07/consulta-de-pijama/fonte/previa.jpg) e a [legenda](kifer.saude/2027-07/consulta-de-pijama/fonte/legenda.md) |
 | 04/06, teto da coparticipação, capa nova | @kifer.saude | capa da girafa escolhida em 30/12. Falta o ok no [carrossel inteiro](kifer.saude/2027-06/teto-copart-v2/). Só depois ele entra no CRM no lugar da versão das moedas |
@@ -49,6 +49,8 @@ O estado de cada post do @kifer.saude, de dezembro de 2026 a dezembro de 2027, f
 ## Diário
 
 Uma linha por entrega, a mais nova em cima.
+
+- 02/01/2027, [MEI em 2027](kifer.saude/2027-01/mei-regras-2027/). Capa A escolhida e carrossel de seis lâminas com a fachada entregue para revisão.
 
 - 02/01/2027, [MEI em 2027](kifer.saude/2027-01/mei-regras-2027/). Três propostas de capa com uma legenda sugerida. Pauta de fim de semana sobre as novas regras do MEI, que antecede o post de 18/01 sobre plano pelo CNPJ.
 
