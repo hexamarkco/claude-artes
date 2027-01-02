@@ -192,7 +192,7 @@ Estado dos 79 temas abaixo: **tema aprovado** pela Luiza em 02/01/2027, todos de
 
 | Data | Tema | Formato | Tipo | Dia | Sobre o quê | Ideia de capa | A conferir |
 |---|---|---|---|---|---|---|---|
-| 02/07 | Consulta de pijama | Carrossel | Plano | móvel | Telemedicina, o que dá para resolver sem sair de casa e o que pede consulta presencial | [três propostas com ilustrações chapadas do GPT Images](../andamento/consulta-de-pijama-v4/), aguardando escolha entre porta, lente e bilhete | cobertura e regras da teleconsulta na ANS |
+| 02/07 | Consulta de pijama | Carrossel | Plano | móvel | Telemedicina, o que dá para conversar por vídeo e quando avaliar presencialmente | capa B escolhida, [carrossel pronto, aguardando ok](2027-07/consulta-de-pijama/) | reconferir CFM e Lei 14.510/2022 antes da publicação |
 | 05/07 | Do lado de lá da ponte | Carrossel | Operadora | móvel | Klini, que tem sede em Niterói. Em que lado da Baía cada plano dela atende, do 200 ao 600 | a ponte Rio-Niterói atravessa os slides, e cada pilar é uma cidade | rede por cidade com a Klini, na semana do post |
 | 07/07 | Bateu o carro. O plano cobre? | Reel | Plano | móvel | Férias na estrada. Urgência, carência de 24 horas e o que vale quando é acidente de trabalho | rua vista de cima, com dois carrinhos | página da ANS sobre urgência no mês do post |
 | 09/07 | Meia empresa, meia funcionário | Carrossel | Venda | fixo | Véspera do Dia da Pizza. Como a empresa divide a conta do plano com a equipe e o que muda em cada divisão | pizza meia a meia, uma fatia sai em cada slide | regras de contribuição e de adesão mínima de cada operadora |
