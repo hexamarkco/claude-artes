@@ -24,6 +24,8 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 
 Na Consulta de pijama, as três capas antigas foram recusadas por estarem fora do padrão atualizado. As propostas para escolha já precisam trazer a assinatura oficial da Kifer Saúde e o acabamento previsto em [CRIAR.md](../CRIAR.md).
 
+As ilustrações chapadas seguem bem-vindas. Quando o GPT Images estiver disponível, use-o também para criar ilustrações nesse estilo e gerar cenas, objetos e recortes. Aplique as fontes e a assinatura oficial na montagem.
+
 | O que era | O que disseram ou por que caiu | O que fazer |
 |---|---|---|
 | Vários posts com o mesmo layout e outro assunto | "tudo mais do mesmo, cadê a criatividade" | uma ideia por post |
