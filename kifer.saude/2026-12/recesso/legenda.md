@@ -1,6 +1,6 @@
 # Recesso de fim de ano
 
-A mesma arte saiu nos stories do Instagram e no status do WhatsApp da Luiza, de 26/12/2026 a 03/01/2027. Aprovada por ela em 25/12/2026.
+A mesma arte serve para os stories do Instagram, um por dia de 26/12/2026 a 03/01/2027, e para o status do WhatsApp da Luiza. Aprovada por ela em 25/12/2026.
 
 ## Legenda para o status
 
