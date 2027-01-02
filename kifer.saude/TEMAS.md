@@ -183,7 +183,7 @@ Os fatos das artes de maio e junho foram conferidos em 29/12/2026, com as fontes
 
 | Era para | Tema | O que houve |
 |---|---|---|
-| sem data | Jejum para exame de sangue | arte pronta, aguardando ok. Em 02/01/2027, capa B escolhida entre as [três propostas](../andamento/jejum-exame-de-sangue/tres-capas.jpg). [Carrossel com seis lâminas](2027-01/jejum-exame-de-sangue/) |
+| sem data | Jejum para exame de sangue | [Carrossel com seis lâminas](2027-01/jejum-exame-de-sangue/) e capa B entre as [três propostas](../andamento/jejum-exame-de-sangue/tres-capas.jpg). Arte aprovada em 02/01/2027 e salva no CRM como rascunho sem data. Falta definir data e horário para enviar à aprovação no CRM |
 | sem data | Boleto atrasado não cancela o plano | arte pronta em [boleto](2026-12/boleto/), sem data no CRM |
 | sem data | Missão, fugir do plano caro | arte pronta em [missao](2026-12/missao/), sem data no CRM |
 | 19/03 | O seu ronco pode ser aviso, Dia do Sono | guardado, deu lugar à série de operadoras. Só a versão antiga em 3D foi feita |
