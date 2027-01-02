@@ -7,11 +7,12 @@ Artes e vídeos de Instagram de `@kifer.saude`, `@souluizakifer` e `@sounickmart
 | O que está pronto, o que espera ok e o que vem depois | [ANDAMENTO.md](ANDAMENTO.md) |
 | Todos os temas do @kifer.saude, de dezembro a junho, e o estado de cada um | [kifer.saude/TEMAS.md](kifer.saude/TEMAS.md) |
 | Instruções para a IA (Claude, ChatGPT, Codex) | [AGENTS.md](AGENTS.md) |
+| Ideias prontas, à espera de produção | [kifer.saude/fichas](kifer.saude/fichas/README.md) |
 | Como fazemos as artes | [skill artes-instagram](.claude/skills/artes-instagram/SKILL.md) |
 | Como fazemos os vídeos | [skill videos-reels](.claude/skills/videos-reels/SKILL.md) |
 | Fontes, logos, ícones e cores | [marca/](marca/README.md) |
 
-**Para pedir uma arte**, basta escrever à IA que já enxerga este repositório, por exemplo, "faz uma arte sobre carência" ou "continua as artes de abril".
+**Para pedir uma arte**, basta escrever à IA que já enxerga este repositório, por exemplo, "faz uma arte sobre carência" ou "continua as artes de abril". O ChatGPT mostra três capas e espera a escolha de vocês antes de fazer o resto.
 
 ## Onde fica cada arte
 

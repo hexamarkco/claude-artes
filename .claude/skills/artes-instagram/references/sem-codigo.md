@@ -7,7 +7,7 @@ Antes, veja se existe um meio-termo: se o ambiente roda Python, mesmo sem intern
 ## Passo a passo
 
 1. Faça o conceito, o texto e a checagem de fatos do mesmo jeito (`conceito.md`, `texto-e-fatos.md`).
-2. Escreva a **ficha do carrossel**, um bloco por lâmina: fundo com código de cor, desenho, posição, texto exato, tamanho relativo e o que passa para a próxima.
+2. Veja se o tema tem ficha pronta em `kifer.saude/fichas/`. Se tem, a `base.png` já traz fundo e texto, e basta encaixar as imagens nas medidas do `montagem.json`, em qualquer editor. Se não tem, escreva a **ficha do carrossel**, um bloco por lâmina: fundo com código de cor, desenho, posição, texto exato, tamanho relativo e o que passa para a próxima.
 3. Gere **as lâminas em panorâmica**, de duas em duas ou de três em três, e corte. Peça a panorâmica **sem texto**, com o espaço vazio marcado.
 4. Coloque o texto por fora, em qualquer editor (Canva, Figma, editor do celular), com Sora e Poppins. As duas são gratuitas no Google Fonts e estão em `marca/fontes/`.
 5. Se for obrigatório que o gerador escreva o texto, use frases de até seis palavras, uma por lâmina. Confira **letra por letra**, com acento e cedilha. Errou, gere de novo. Nunca entregue com erro.

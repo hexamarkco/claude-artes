@@ -51,12 +51,15 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 
 | Arte de status do WhatsApp com dedo rolando a tela e botão Seguir | Luiza, 29/12: "lembrando que é status de WhatsApp" | uma ideia que se entende em segundos, sem rolar nem tocar. Ela gostou dos trocadilhos. Regras em `kifer.saude/divulgacao-instagram/README.md` |
 
+| Ideia e layout decididos pelo GPT sozinho | Luiza, 01/01/2027: tem pecado no layout, e a criatividade é fraca | a ideia vem em ficha, o GPT produz e mostra três capas antes de seguir. Veja [PRODUCAO.md](../PRODUCAO.md) e [ideia-que-manda.md](ideia-que-manda.md) |
+
 ## Fatos que eles corrigiram
 
 - **Para quem se paga.** Mensalidade vai para a operadora ou a administradora. No plano por adesão existe também a **taxa de adesão, paga ao corretor**. Nunca trate todo Pix para uma pessoa, nem essa taxa, como sinal de golpe. Luiza, 29/12/2026, no post de 19/04.
 
 ## Combinados de trabalho
 
+- Divisão do trabalho: o Claude cria a ideia em ficha, o GPT gera as imagens e monta, a Luiza ou o Nick escolhem entre três capas. Aceito pela Luiza em 01/01/2027.
 - Mostrar o calendário do mês antes de produzir.
 - Todo tema fica anotado no histórico do perfil (`kifer.saude/TEMAS.md`), por qualquer IA. Pedido da Luiza em 29/12/2026.
 - Produzir em lotes pequenos e mostrar a tira com os slides colados.

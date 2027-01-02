@@ -6,6 +6,8 @@
 
 - [ ] O post cabe em uma frase, e a capa já conta essa frase.
 - [ ] A metáfora só serve para este assunto.
+- [ ] Com as imagens trocadas por blocos cinza, o layout ainda é forte.
+- [ ] Produção de outra IA: a capa foi escolhida pela Luiza ou pelo Nick, e a ficha foi seguida.
 - [ ] A capa não se parece com nenhuma das outras do mês. Compare lado a lado, em miniatura.
 - [ ] Existe surpresa, humor ou emoção. Não é só informação em cartão.
 - [ ] A composição tem direção de arte comparável às referências: título integrado à cena, artefatos visuais com propósito e enquadramento trabalhado. Não é fundo sólido + texto + um ícone genérico.

@@ -10,7 +10,7 @@ A parte mais importante do trabalho. Um layout bonito sem ideia foi reprovado v�
 4. **Procure o encaixe:** qual deles faz a mesma coisa que o assunto faz? O elevador sobe andares como a categoria do plano sobe. O infinito não tem fim como as sessões não têm limite. O leão morde como o imposto.
 5. **Teste a exclusividade.** Troque o assunto. Se a metáfora servir para qualquer post, está fraca. Bandeira, lâmpada, alvo, quebra-cabeça e aperto de mão servem para tudo.
 6. **Faça a ideia trabalhar no carrossel inteiro.** O objeto da capa muda, abre, quebra, enche ou anda a cada slide. Capa forte com miolo de catálogo foi reprovada.
-7. **Pense em três capas bem diferentes** antes de escolher uma. Olhe as capas do mês e das semanas vizinhas e fique com a que menos se parece com elas.
+7. **Pense em três capas bem diferentes** antes de escolher uma. Olhe as capas do mês e das semanas vizinhas e fique com a que menos se parece com elas. Quem produz sem ficha mostra as três e espera a escolha, como manda o [PRODUCAO.md](../PRODUCAO.md).
 
 ## Metáforas que já saíram, para entender o raciocínio
 

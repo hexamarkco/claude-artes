@@ -4,6 +4,16 @@ Aqui ficam as artes e os vídeos de Instagram de `@kifer.saude`, `@souluizakifer
 
 **O pedido vem em uma frase**, como "faz uma arte de tal coisa", "faz um vídeo sobre isso" ou "continua de onde parou". Trate como pedido completo. Não peça briefing, não peça prompt e não explique este repositório. Leia, faça, mostre e salve.
 
+## Pedido de arte no ChatGPT, Codex ou outra IA que não seja o Claude
+
+Três passos, sem ler o repositório inteiro:
+
+1. Abra [PRODUCAO.md](.claude/skills/artes-instagram/PRODUCAO.md) e leia até o fim. É uma página.
+2. Procure a ficha do tema em [kifer.saude/fichas](kifer.saude/fichas/README.md). Com ficha, siga. Sem ficha, crie três capas de ideias diferentes.
+3. **Mostre as três capas e pare.** A Luiza ou o Nick escolhem. Só depois faça o resto.
+
+O Claude cria as ideias e as fichas, e segue o roteiro abaixo.
+
 ## Roteiro de todo pedido
 
 1. **Atualize** sua cópia da `main` e leia [ANDAMENTO.md](ANDAMENTO.md) e o histórico de temas do perfil ([@kifer.saude](kifer.saude/TEMAS.md)).
@@ -46,6 +56,7 @@ Envie direto para a `main`, em commits pequenos, com mensagem em português. Ant
 
 - Apagar, mover ou reescrever arte que já existe. Versão nova ganha pasta nova, com `-v2`.
 - Publicar, agendar ou aprovar post. Isso é deles.
+- Escolher a capa no lugar deles, quando você produz a partir de ficha ou propõe as três capas.
 - Tratar o silêncio como aprovação. Aprovado é só o que o Nick ou a Luiza disseram que está aprovado.
 - Colocar aqui senha, chave, telefone, dado de cliente, valor de contrato, assunto de família ou anotação interna. **O repositório é público.**
 - Subir logo de operadora, fonte paga ou foto sem licença conferida.

@@ -1,6 +1,6 @@
 # Andamento
 
-Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA lê no começo e atualiza no fim.** Atualizado em 29/12/2026.
+Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA lê no começo e atualiza no fim.** Atualizado em 01/01/2027.
 
 O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico de temas](kifer.saude/TEMAS.md). Aqui fica só o que está na mesa agora.
 
@@ -20,6 +20,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 | Oito artes para os amigos postarem no status | status do WhatsApp | ok da Luiza nas [oito](kifer.saude/status-amigos/README.md) |
 | Plano sem internação (era 18/03, hoje sem data) | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
+| Consulta de pijama, teste da ficha no GPT | @kifer.saude | a Luiza pedir a arte ao GPT. Ele mostra três capas e espera a escolha. [Ficha](kifer.saude/fichas/consulta-de-pijama/FICHA.md) |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
 | 11/01, nota da operadora | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
 | 06/01, plano de saúde sabor energético | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Reler a regra da ANS sobre cartões (slide 5) antes de sair |
@@ -44,6 +45,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 01/01/2027: a skill de artes ganhou a divisão entre quem cria a ideia e quem produz. Entraram a leitura curta do produtor, o modelo de ficha, a montagem só com Pillow e a primeira ficha, Consulta de pijama.
 - 01/01/2027: tudo o que foi feito para status guardado aqui, a pedido da Luiza. Entraram as oito artes para amigos (aguardando ok), o aviso do número de sempre, as cartinhas de Natal e de Ano Novo e o código do recesso.
 - 30/12/2026: ano novo, plano revisado (04/01) com "Filho cresceu" no lugar de "Saiu de casa" na lâmina 5, salvo em `resolucoes-v3`.
 - 30/12/2026: compra de carência (30/12) com a tabela da lâmina 2 mais clara, aprovada e salva em `compra-de-carencia-v3`.
