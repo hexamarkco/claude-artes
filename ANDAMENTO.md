@@ -1,6 +1,6 @@
 # Andamento
 
-Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA lê no começo e atualiza no fim.** Atualizado em 01/01/2027.
+Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA lê no começo e atualiza no fim.** Atualizado em 02/01/2027.
 
 O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico de temas](kifer.saude/TEMAS.md). Aqui fica só o que está na mesa agora.
 
@@ -13,6 +13,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
+| Jejum para exame de sangue, sem data | @kifer.saude | escolher uma das [três capas](andamento/jejum-exame-de-sangue/tres-capas.jpg) para continuar o carrossel |
 | Consulta de pijama, sem data | @kifer.saude | falta a marca KS e o acabamento nas [três capas](andamento/consulta-de-pijama/tres-capas.jpg), como manda o [CRIAR.md](.claude/skills/artes-instagram/CRIAR.md). Depois, escolher uma |
 | 04/06, teto da coparticipação, capa nova | @kifer.saude | capa da girafa escolhida em 30/12. Falta o ok no [carrossel inteiro](kifer.saude/2027-06/teto-copart-v2/). Só depois ele entra no CRM no lugar da versão das moedas |
 | 30/12, compra de carência, texto novo na lâmina 2 | @kifer.saude | o clique deles no CRM antes das 19h de 30/12. A v2 agendada só é cancelada depois disso |
@@ -47,6 +48,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 02/01/2027, [Jejum para exame de sangue](andamento/jejum-exame-de-sangue/). Três capas revisadas, com café, despertador e biscoito. Legenda sugerida e fontes salvas.
 - 01/01/2027: a receita passou a exigir a assinatura KS na capa e uma etapa de acabamento, a pedido da Luiza. As três capas da Consulta de pijama ainda são de antes disso.
 - 01/01/2027: [Consulta de pijama](andamento/consulta-de-pijama/), três capas montadas e revisadas. Aguardando escolha entre blazer, sala de espera e jaleco.
 - 01/01/2027: a receita de criar arte mora em uma página da skill, `CRIAR.md`, com oito gestos de composição, antes e depois e um kit para anexar em chat. A ficha por post foi retirada. Consulta de pijama ficou de exemplo.
