@@ -33,8 +33,8 @@ Kifer Saúde, corretora de planos de saúde no Rio de Janeiro. Público: famíli
 
 ## Logo e assinatura
 
-- `marca/logos/kifer-ks.svg` é o símbolo oficial. Assinatura: símbolo pequeno mais "Kifer Saúde" em Sora 600, em geral só no último slide.
-- Como textura de fundo, use **grande, cortado e girado**, em contorno ou tom sobre tom. Nunca pequeno e reconhecível repetido, e não em todo post.
+- `marca/logos/kifer-ks.svg` é o símbolo oficial. Assinatura: símbolo pequeno mais "Kifer Saúde" em Sora 600, **na capa e no último slide**. Na capa, o símbolo tem de 40 a 56 px de largura, em um canto calmo, que muda de post para post. Regra de 01/01/2027, que troca a antiga, só no último slide.
+- Como textura de fundo, use **grande, cortado e girado**, em contorno ou tom sobre tom. Nunca pequeno e reconhecível repetido, e não em todo post. A assinatura da capa é outra coisa, aparece uma vez e precisa ser lida.
 - **WhatsApp:** só o logo oficial (`marca/logos/whatsapp.svg`). Eles não gostam da versão da biblioteca Phosphor, por isso ela foi retirada da lista de ícones.
 
 ## Fechamento padrão obrigatório dos carrosséis

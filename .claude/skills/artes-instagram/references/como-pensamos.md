@@ -64,6 +64,12 @@ Nas duas últimas linhas, volta às aulas. **Antes**, a mochila fica no canto de
 
 Desenhar prata, ouro e diamante não era a saída. Versões com joias e lingotes caíram por serem literais. "Ao pé da letra" funciona quando o outro sentido **surpreende**, como no teto. Quando é o primeiro que todo mundo pensaria, vira ilustração do título.
 
+### 4. Capa sem marca ou capa da Kifer
+
+![Acabamento](acabamento.jpg)
+
+A ideia e a foto são as mesmas. **Antes**, título e legenda. **Depois**, a assinatura no alto, o selo que diz o assunto, o título em dois pesos com a virada no mais forte, o recado que aponta para a cama e a KS gigante quase invisível na parede. Cada detalhe responde a uma pergunta. De quem é, sobre o que é, qual é a graça.
+
 ## Um caso inteiro, passo a passo
 
 [Consulta de pijama](../exemplos/consulta-de-pijama/FICHA.md) tem a ideia, as três capas, o texto, a tabela da faixa, os pedidos de imagem prontos e as fontes. É um exemplo resolvido. Não é preciso escrever um documento assim para cada post.

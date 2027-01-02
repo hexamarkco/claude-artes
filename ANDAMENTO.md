@@ -13,7 +13,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| Consulta de pijama, sem data | @kifer.saude | escolher uma das [três capas](andamento/consulta-de-pijama/tres-capas.jpg) para montar as outras cinco lâminas |
+| Consulta de pijama, sem data | @kifer.saude | falta a marca KS e o acabamento nas [três capas](andamento/consulta-de-pijama/tres-capas.jpg), como manda o [CRIAR.md](.claude/skills/artes-instagram/CRIAR.md). Depois, escolher uma |
 | 04/06, teto da coparticipação, capa nova | @kifer.saude | capa da girafa escolhida em 30/12. Falta o ok no [carrossel inteiro](kifer.saude/2027-06/teto-copart-v2/). Só depois ele entra no CRM no lugar da versão das moedas |
 | 30/12, compra de carência, texto novo na lâmina 2 | @kifer.saude | o clique deles no CRM antes das 19h de 30/12. A v2 agendada só é cancelada depois disso |
 | 04/01, ano novo, plano revisado, texto novo na lâmina 5 | @kifer.saude | o clique deles no CRM antes das 19h de 04/01. A v2 agendada só é cancelada depois disso |
@@ -47,6 +47,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 01/01/2027: a receita passou a exigir a assinatura KS na capa e uma etapa de acabamento, a pedido da Luiza. As três capas da Consulta de pijama ainda são de antes disso.
 - 01/01/2027: [Consulta de pijama](andamento/consulta-de-pijama/), três capas montadas e revisadas. Aguardando escolha entre blazer, sala de espera e jaleco.
 - 01/01/2027: a receita de criar arte mora em uma página da skill, `CRIAR.md`, com oito gestos de composição, antes e depois e um kit para anexar em chat. A ficha por post foi retirada. Consulta de pijama ficou de exemplo.
 - 01/01/2027: tudo o que foi feito para status guardado aqui, a pedido da Luiza. Entraram as oito artes para amigos (aguardando ok), o aviso do número de sempre, as cartinhas de Natal e de Ano Novo e o código do recesso.

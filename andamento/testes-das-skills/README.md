@@ -1,6 +1,12 @@
 # Testes das skills
 
+## Acabamento da capa, 01/01/2027
+
+[acabamento_da_capa.py](acabamento_da_capa.py) aplica a marca e três detalhes em uma cópia da capa B da Consulta de pijama, com a mesma foto. O resultado é o [antes e depois](../../.claude/skills/artes-instagram/references/acabamento.jpg). O que o teste pegou: a seta apontava para a cadeira vazia e passou a apontar para a cama, e a KS de fundo estava forte demais e foi clareada.
+
 ## Quem dorme na poltrona?, 01/01/2027
+
+Feito antes da regra da assinatura na capa. Se virar post, a capa precisa da marca e do acabamento.
 
 Feito a partir de "faz uma arte sobre quem pode dormir na poltrona do hospital", seguindo só o [CRIAR.md](../../.claude/skills/artes-instagram/CRIAR.md) e usando **só o kit-para-chat.zip**, sem o resto do repositório. Nenhuma imagem de IA foi gerada.
 

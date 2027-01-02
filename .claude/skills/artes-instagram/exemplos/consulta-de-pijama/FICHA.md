@@ -30,6 +30,8 @@ Um elemento que cruza todos os slides já foi reprovado antes, no cordão de cra
 
 ## As três capas
 
+Os esboços abaixo são de antes da regra do acabamento e estão sem a marca. Na arte, entram a assinatura e os detalhes do [CRIAR.md](../../CRIAR.md). Veja a capa B acabada em [acabamento.jpg](../../references/acabamento.jpg).
+
 Mostre as três lado a lado e pare. Esboço em [esboco-capas.jpg](esboco-capas.jpg).
 
 | | Ideia | Título exato | O que ocupa a tela |

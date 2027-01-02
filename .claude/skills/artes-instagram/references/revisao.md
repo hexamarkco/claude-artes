@@ -15,6 +15,9 @@
 - [ ] O miolo mantém o nível da capa.
 - [ ] Alguém fora do assunto entende sem explicação.
 
+- [ ] A capa tem a assinatura, símbolo KS oficial e Kifer Saúde, pequena e legível.
+- [ ] A capa tem dois ou três detalhes de acabamento com função, diferentes dos do post anterior, e não está cheia.
+
 ## 2. Cada lâmina, sozinha, em 1080 px
 
 - [ ] Um elemento manda.

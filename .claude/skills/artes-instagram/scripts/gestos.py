@@ -13,6 +13,8 @@ o tamanho e o lugar. Dá para misturar dois. Se a ideia pede outro, desenhe com 
     fechamento(f, 'Título final<br>em duas linhas', 'Apoio em uma ou duas linhas.', 'Chamada do cartão')
     f.salvar('kifer.saude/2027-07/meu-tema')
 
+Depois da ideia, o acabamento da capa: marca(), rotulo(), recado(), arraste(), ks_textura(), textura_icones(), veu().
+
 Veja todos desenhados:  python gestos.py <pasta>      (gera composicoes.jpg)
 A coordenada é sempre a da faixa inteira. X(2) é onde começa o slide 2.
 """
@@ -108,6 +110,63 @@ def invade(f, i, cor, quanto=220, lado='d', barriga=.5):
     """a cor do slide i avança em curva para dentro do vizinho. Troca o corte seco por uma barriga"""
     x = X(i)+W if lado == 'd' else X(i); s = 1 if lado == 'd' else -1
     f.poligono([(x-s, 0)] + [(x+s*quanto*math.sin(math.pi*min(1, max(0, k/40)))**(1/max(.2, barriga*2)), H*k/40) for k in range(41)] + [(x-s, H)], cor)
+
+# ---------- acabamento: a marca e os detalhes que entram na capa depois da ideia
+def _cola(f, cam, cx, cy, graus=0, so=None):
+    if graus: cam = cam.rotate(graus, expand=True, resample=Image.BICUBIC)
+    a, b = round(cx-cam.width/2), round(cy-cam.height/2)
+    if so: e, d = max(0, X(so)-a), min(cam.width, X(so)+W-a); cam = cam.crop((e, 0, max(e, d), cam.height)); a += e
+    f.im.paste(cam, (a, b), cam)
+def _tinta(w, h, desenha, cor, forca=1.0):
+    """desenha(g) pinta com '#fff' em uma folha preta, e a folha vira tinta na cor pedida"""
+    g = Faixa.__new__(Faixa); g.n = 1+int(w)//W; g.im = Image.new('RGB', (g.n*W, max(H, int(h)))); desenha(g)
+    m = g.im.crop((0, 0, int(w), int(h))).convert('L').point(lambda v: int(v*forca)); c = Image.new('RGBA', m.size, cor); c.putalpha(m); return c
+def fundo_claro(f, x, y, w, h):
+    """True se o pedaço da arte é claro. Avisa quando ele é agitado demais para receber texto"""
+    from PIL import ImageStat
+    e = ImageStat.Stat(f.im.crop((int(x), int(y), int(x+w), int(y+h))).convert('L'))
+    if e.stddev[0] > 30: print(f'AVISO: fundo agitado em x={int(x)}, y={int(y)}. Procure um canto mais calmo para a marca ou o texto.')
+    return e.mean[0] > 140
+def marca(f, x, y, s=46, cor=None, cor_texto=None, so_simbolo=False):
+    """símbolo KS oficial e Kifer Saúde, pequeno e legível. Sem cor, escolhe pelo fundo. s é a largura do símbolo, 40 a 56"""
+    w = s*(1 if so_simbolo else 4.6); claro = fundo_claro(f, x, y, w, s*.8); cor = cor or (TE if claro else GO)
+    f.logo('kifer-ks.svg', x, y, s, cor)
+    if not so_simbolo: f.texto(x+s*1.3, y+s*.07, 'Kifer Saúde', s*.61, cor_texto or (TE if claro else OF), 600, ls=-.03)
+def rotulo(f, x, y, t, icone=None, fundo=DD, cor=OF, tam=24, graus=0, al='l'):
+    """selo de assunto, em pílula com ícone. x, y é o canto de cima à esquerda, ou à direita com al='r'"""
+    t = t.upper(); tw = f.largura(t, tam, 700, ls=.14); h = tam*2.3; i = tam*1.9 if icone else 0; w = tw+i+tam*2.1; x = x-w if al == 'r' else x
+    def d(g):
+        g.ret(0, 0, w, h, fundo, h/2)
+        if icone: g.icone(icone, tam*1.65, h/2, tam*1.4, cor)
+        g.texto(tam+i, h/2-tam*.52, t, tam, cor, 700, ls=.14, lh=1.03)
+    m = _tinta(w, h, lambda g: g.ret(0, 0, w, h, '#fff', h/2), '#fff'); g = Faixa.__new__(Faixa); g.n = 1+int(w)//W; g.im = Image.new('RGB', (g.n*W, H), fundo); d(g)
+    c = g.im.crop((0, 0, int(w), int(h))).convert('RGBA'); c.putalpha(m.getchannel('A')); _cola(f, c, x+w/2, y+h/2, graus); return w
+def recado(f, x, y, t, tam=52, cor=TE, graus=5, seta=None, so=None):
+    """frase manuscrita curta, como quem comenta por cima. x, y é o canto de cima à esquerda. seta='d' puxa para o próximo slide, 'b' aponta para baixo, 'e' para baixo e à esquerda. A seta tem que cair em cima do que a frase comenta"""
+    L = t.split('<br>'); w = max(fonte('mao', 400, tam).getlength(l) for l in L)+tam*(3.4 if seta == 'd' else 1); h = tam*(1.75*len(L)+1.1+(1.9 if seta in ('b', 'e') else 0)); e = tam*.085
+    def d(g):
+        q = ImageDraw.Draw(g.im)
+        for k, l in enumerate(L): q.text((tam*.4, tam*(1.5+k*1.75)), l, font=fonte('mao', 400, tam), fill='#fff', anchor='ls')
+        b = tam*(1.25+(len(L)-1)*1.75); a = w-tam*2.5
+        if seta == 'd': g.traco(pontos(f'M{a} {b} C{a+tam*.7} {b-tam*.5} {a+tam*1.3} {b-tam*.45} {a+tam*2} {b}'), '#fff', e); g.traco([(a+tam*1.45, b-tam*.42), (a+tam*2, b), (a+tam*1.4, b+tam*.28)], '#fff', e)
+        if seta == 'e': m, b = w*.42, h-tam*2; g.traco(pontos(f'M{m} {b} C{m+tam*.1} {b+tam*.9} {m-tam*.7} {b+tam*1.5} {m-tam*1.9} {b+tam*1.5}'), '#fff', e); g.traco([(m-tam*1.3, b+tam*1.05), (m-tam*1.9, b+tam*1.5), (m-tam*1.25, b+tam*1.85)], '#fff', e)
+        if seta == 'b': m, b = w*.5, h-tam*2; g.traco(pontos(f'M{m} {b} C{m+tam*.6} {b+tam*.5} {m+tam*.5} {b+tam*1.1} {m} {b+tam*1.7}'), '#fff', e); g.traco([(m+tam*.02, b+tam*1.15), (m, b+tam*1.7), (m+tam*.55, b+tam*1.5)], '#fff', e)
+    _cola(f, _tinta(w, h, d, cor), x+w/2, y+h/2, graus, so)
+def arraste(f, i, t='arraste', cor=OF, x=None, y=1236, tam=32):
+    """convite discreto para o próximo slide, com seta. Troque a palavra pelo assunto, como 'abre a gaveta'"""
+    w = f.largura(t, tam, 500, 'poppins'); x = X(i)+W-A-w-58 if x is None else x; f.texto(x, y, t, tam, cor, 500, 'poppins', lh=1); f.icone('arrow-right', x+w+36, y+tam*.55, tam*1.15, cor, 'bold')
+def ks_textura(f, i, cx, cy, larg, cor, forca=.10, graus=-12):
+    """símbolo KS gigante e cortado, só textura, preso ao slide i. cx, cy dentro do slide. Use em no máximo um slide do post, e não em todo post"""
+    t = (MARCA/'logos/kifer-ks.svg').read_text(encoding='utf8'); vb = [float(v) for v in re.search(r'viewBox="([^"]+)"', t)[1].split()]; h = larg*vb[3]/vb[2]; k = min(1, 1000/max(larg, h))
+    c = _tinta(larg*k, h*k, lambda g: g.logo('kifer-ks.svg', 0, 0, larg*k, '#fff'), cor, forca).resize((int(larg), int(h)), Image.LANCZOS); _cola(f, c, X(i)+cx, cy, graus, i)
+def textura_icones(f, i, nomes, cor, tam=230, forca=.10):
+    """poucos ícones do assunto, grandes, tortos e cortados pelas bordas, quase da cor do fundo"""
+    for k, (x, y) in enumerate(((60, 250), (980, 120), (1010, 760), (40, 860), (560, 1290))):
+        c = _tinta(tam, tam, lambda g, n=nomes[k % len(nomes)]: g.icone(n, tam/2, tam/2, tam, '#fff'), cor, forca); _cola(f, c, X(i)+x, y, (-18, 14, -10, 20, 8)[k], i)
+def veu(f, i, cor=DD, lado='baixo', ate=.55, forca=.82):
+    """escurece (ou clareia) um lado da foto para o texto se ler. É só para foto, nunca para fundo chapado"""
+    m = Image.new('L', (1, H)); v = [int(255*forca*max(0, 1-(H-1-y if lado == 'baixo' else y)/(H*ate))**1.3) for y in range(H)]; m.putdata(v)
+    f.im.paste(cor, (X(i), 0, X(i)+W, H), m.resize((W, H)))
 
 # ---------- catálogo: oito gestos, três slides cada, com objetos bobos de propósito
 def _dem():

@@ -11,7 +11,7 @@ Antes de aceitar este caminho, confira se o chat roda Python. Se roda, peça o `
 3. Para o par seguinte, mande o par anterior como referência e diga o que entra pela borda esquerda, em que altura e de que cor.
 4. Repita em todos os pedidos a mesma frase de estilo, com as cores em código, sem resumir.
 5. Texto pelo gerador, só aqui. Até oito palavras no título e vinte no apoio, entre aspas, "letra geométrica sem serifa, extra grossa, no estilo da Sora". Confira **letra por letra**, com acento e cedilha. Errou, gere de novo.
-6. Não peça o símbolo da Kifer nem o do WhatsApp. O gerador inventa. Deixe o lugar vazio e diga que os oficiais estão em `marca/logos/`.
+6. Não peça o símbolo da Kifer nem o do WhatsApp. O gerador inventa. Reserve um canto calmo na capa e no último slide e avise que a assinatura oficial, em `marca/logos/`, entra por cima. Capa sem ela não está pronta. Selo, seta e frase manuscrita podem sair do gerador, com até quatro palavras cada.
 7. O último slide é o padrão, e com gerador ele quase nunca sai igual. Use `kifer.saude/2027-03/preventivo-mudou/06.jpg` como referência de imagem.
 
 ## Modelo de pedido para um par

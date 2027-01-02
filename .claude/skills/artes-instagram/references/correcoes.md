@@ -51,6 +51,7 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 
 | Arte de status do WhatsApp com dedo rolando a tela e botão Seguir | Luiza, 29/12: "lembrando que é status de WhatsApp" | uma ideia que se entende em segundos, sem rolar nem tocar. Ela gostou dos trocadilhos. Regras em `kifer.saude/divulgacao-instagram/README.md` |
 
+| Três capas de Consulta de pijama, só com título e imagem | Luiza, 01/01/2027: "mas cadê nossa logo KS e as outras coisas? não tem" | assinatura na capa e etapa de acabamento no [CRIAR.md](../CRIAR.md). Antes e depois em [acabamento.jpg](acabamento.jpg) |
 | Artes do GPT com layout e ideia fracos | Luiza, 01/01/2027 | o método de achar a ideia mora na skill, em [CRIAR.md](../CRIAR.md), com três capas antes de seguir. Raciocínio em [como-pensamos.md](como-pensamos.md) |
 
 ## Fatos que eles corrigiram

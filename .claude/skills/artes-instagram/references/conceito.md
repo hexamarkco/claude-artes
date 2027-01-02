@@ -66,6 +66,7 @@ Antes de desenhar, responda para cada post:
 - **O asset conta a ideia**, não enfeita. Capas que o Nick aprovou ("é isso"): prato que é relógio com garfo e faca marcando 18h; body com o título estampado no peito; celular gigante com a notificação da Culpa.
 - **O título pode morar no asset** ou ser cortado por ele, desde que continue legível.
 - **O fundo também varia:** cor, textura, lugar e luz. Duas capas seguidas com o mesmo fundo verde já são repetição. Na Luiza, alterne verde, dourado, creme e marrom.
+- **Assinatura e acabamento:** a capa leva a marca KS e dois ou três detalhes com função. A etapa está no [CRIAR.md](../CRIAR.md).
 - **Varie a escala:** ora asset enorme, ora discreto, ora só tipografia.
 - **O fundo faz parte da ideia.** O Nick detestou a boia em cima de mesa de madeira e pediu areia de praia. Escolha o lugar onde os objetos fariam sentido de verdade. Tampo de madeira genérico, não. O cenário pode evoluir entre os slides, como o mar que chega no último.
 - **Texto direto no fundo tem que ornar com ele.** Verde chapado em cima da areia pareceu colado. Tire a cor do texto do próprio cenário (areia molhada na areia) e, quando fizer sentido, dê o efeito do material, como o filtro `riscado` do gerador. Efeito leve, sem deformar a Playfair.

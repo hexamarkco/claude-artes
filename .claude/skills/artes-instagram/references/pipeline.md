@@ -67,7 +67,7 @@ São ferramentas soltas. **Nenhuma decide o layout.** HTML, CSS e SVG escritos �
 | `g_(...)` com `ci`, `rt`, `poli`, `pa`, `tr`, `tx`, `gt`, `icg` | desenho SVG: círculo, retângulo, polígono, caminho, traço, texto, grupo, ícone |
 | `ic(nome, tam, cor)`, `quad` | ícone Phosphor. `icones('heart')` procura nomes, em inglês |
 | `zap`, `zp` | logo oficial do WhatsApp e cartão de contato |
-| `ks`, `kslinha`, `lock` | símbolo da Kifer, contorno para textura, assinatura |
+| `ks`, `kslinha`, `lock` | símbolo da Kifer, contorno para textura, assinatura. `lock` entra na capa e no último slide |
 | `foto`, `img` | foto em janela, imagem solta |
 | `PONTO(cor)` | pontilhado discreto para o `st` do `chao` |
 
