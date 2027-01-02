@@ -1,6 +1,6 @@
 # Histórico de temas do @kifer.saude
 
-De dezembro de 2026 a junho de 2027. **É aqui que se vê o que já foi falado.** Toda IA lê antes de propor tema e atualiza quando um tema nasce ou muda de estado. Quem manda no que é publicado são o Nick e a Luiza.
+De dezembro de 2026 a dezembro de 2027. De julho em diante, só temas propostos. **É aqui que se vê o que já foi falado.** Toda IA lê antes de propor tema e atualiza quando um tema nasce ou muda de estado. Quem manda no que é publicado são o Nick e a Luiza.
 
 Estados conferidos no CRM em **29/12/2026**. Para saber se algo saiu depois disso, olhe o CRM.
 
@@ -17,14 +17,14 @@ Estados conferidos no CRM em **29/12/2026**. Para saber se algo saiu depois diss
 | publicado | já está no Instagram |
 | trocado, guardado ou descartado | vai para a última tabela, com o motivo |
 
-Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](#fevereiro-de-2027), [março](#março-de-2027), [abril](#abril-de-2027), [maio](#maio-de-2027), [junho](#junho-de-2027) ou [temas que saíram](#temas-trocados-guardados-ou-descartados).
+Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](#fevereiro-de-2027), [março](#março-de-2027), [abril](#abril-de-2027), [maio](#maio-de-2027), [junho](#junho-de-2027), [julho a dezembro, proposto](#segundo-semestre-de-2027-proposto) ou [temas que saíram](#temas-trocados-guardados-ou-descartados).
 
 ## Dias de post
 
 Regra da Luiza, de 29/12/2026. **Segunda, quarta e sexta, um post por dia.** Carrossel e foto às 19h, vídeo às 12h. Vídeo ocupa o dia, não sai junto com carrossel.
 
 - Só foge da regra o que precisa de uma data certa, como os stories do recesso (até 03/01) e o 1º de abril.
-- Antes de marcar, veja nas tabelas se o dia já tem post. De 04/01 a 30/06/2027 todos os dias têm dono.
+- Antes de marcar, veja nas tabelas se o dia já tem post. De 04/01 a 30/06/2027 todos os dias têm dono. De 02/07 a 31/12/2027 há um tema proposto por dia, aguardando ok.
 - Mudou a data no CRM? Troque a linha para a data nova aqui e no [índice](README.md). A pasta da arte fica onde está, mesmo que o mês seja outro.
 
 ## Status do WhatsApp
@@ -179,6 +179,146 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 
 Os fatos das artes de maio e junho foram conferidos em 29/12/2026, com as fontes no fim de cada legenda. O 16/06 depende do número de 2027 da ANS, que em 2026 saiu no fim de maio. Não inventar.
 
+## Segundo semestre de 2027, proposto
+
+Estado dos 79 temas abaixo: **proposto, aguardando ok**, desde 02/01/2027. Não desenhar antes do ok do Nick ou da Luiza. Quando um tema for aprovado, trocado ou recusado, escreva isso na linha dele.
+
+- **Fixo** é o tema que depende daquele dia. **Móvel** pode trocar de lugar ou dar vez a um assunto do momento.
+- **Lista local** é vídeo com hospitais, sem citar operadora na legenda.
+- Vídeo às 12h, o resto às 19h. ★ marca os favoritos de quem propôs.
+- A coluna "A conferir" é o mínimo para abrir em fonte atual antes de desenhar. As regras lidas em 02/01/2027 estão em [fontes do semestre](#fontes-do-segundo-semestre).
+
+### Julho de 2027
+
+| Data | Tema | Formato | Tipo | Dia | Sobre o quê | Ideia de capa | A conferir |
+|---|---|---|---|---|---|---|---|
+| 02/07 | Consulta de pijama | Carrossel | Plano | móvel | Telemedicina, o que dá para resolver sem sair da cama e o que pede consulta presencial | as três capas já existem, falta escolher uma | cobertura e regras da teleconsulta na ANS |
+| 05/07 | Do lado de lá da ponte | Carrossel | Operadora | móvel | Klini, que tem sede em Niterói. Em que lado da Baía cada plano dela atende, do 200 ao 600 | a ponte Rio-Niterói atravessa os slides, e cada pilar é uma cidade | rede por cidade com a Klini, na semana do post |
+| 07/07 | Bateu o carro. O plano cobre? | Reel | Plano | móvel | Férias na estrada. Urgência, carência de 24 horas e o que vale quando é acidente de trabalho | rua vista de cima, com dois carrinhos | página da ANS sobre urgência no mês do post |
+| 09/07 | Meia empresa, meia funcionário | Carrossel | Venda | fixo | Véspera do Dia da Pizza. Como a empresa divide a conta do plano com a equipe e o que muda em cada divisão | pizza meia a meia, uma fatia sai em cada slide | regras de contribuição e de adesão mínima de cada operadora |
+| 12/07 | Jogo dos 7 erros da sua sala | Carrossel | Saúde | móvel | Férias escolares. Sete perigos para criança escondidos em uma sala comum, para achar antes de arrastar | sala desenhada que continua nos slides, com um erro aceso por vez | lista de acidentes em fonte do Ministério da Saúde ou da SBP |
+| 14/07 | Não é vaidade | Carrossel | Plano | móvel | Cirurgias plásticas que o plano cobre, como a reparadora depois da bariátrica e a da mama depois do câncer | espelho grande com a palavra vaidade riscada | Tema 1.069 do STJ e Rol da ANS |
+| 16/07 | ★ Volto já. Fui ao médico | Carrossel | Venda | fixo | Dia do Comerciante. O que uma loja com três ou quatro pessoas precisa separar para contratar o plano | plaquinha de porta de loja que vira a cada slide | documentos e mínimo de pessoas por operadora |
+| 19/07 | Pronto-socorro em Niterói e São Gonçalo | Reel | Lista local | móvel | Lista para salvar, com os hospitais por bairro | letreiro de barca com os nomes chegando | rede na busca oficial na semana e de novo na manhã do post |
+| 21/07 | A operadora vai te ligar. E agora? | Carrossel | Venda | móvel | A entrevista médica antes de contratar, o que perguntam e por que responder a verdade protege você | tela de chamada tocando | cartilha da ANS de doença preexistente |
+| 23/07 | Revisão dos 40 mil | Carrossel | Saúde | fixo | Antes do Dia do Motorista, 25/07. O que olhar na saúde aos 20, 30, 40, 50 e 60, como revisão de carro | painel de carro em que a quilometragem é a idade | exames por idade em fonte do Ministério da Saúde |
+| 26/07 | ★ O que a sua avó receitou | Carrossel | Humor | fixo | Dia dos Avós. Canja, chá e pomada no peito, o que ajuda de verdade e o que é só carinho | receituário médico assinado pela vó | cada receita em fonte médica |
+| 28/07 | Esse alicate é só seu? | Carrossel | Saúde | fixo | Dia Mundial contra as Hepatites. O que passa no salão, a vacina contra a hepatite B e o teste de graça no SUS | alicate de unha gigante, aberto como uma boca | material do Julho Amarelo de 2027 |
+| 30/07 | Por que ninguém fala o preço nos comentários? | Carrossel | Venda | móvel | O que muda o valor, da idade à cidade, passando pelo CNPJ e pelo quarto | etiqueta de preço em branco que vai sendo preenchida | nada com data |
+
+### Agosto de 2027
+
+| Data | Tema | Formato | Tipo | Dia | Sobre o quê | Ideia de capa | A conferir |
+|---|---|---|---|---|---|---|---|
+| 02/08 | Aberto 24 horas | Carrossel | Saúde | fixo | Semana Mundial da Amamentação. As pausas da mãe no trabalho até os 6 meses e como doar leite | placa de lanchonete 24 horas, com uma mamadeira no lugar do hambúrguer | artigo 396 da CLT e bancos de leite do Rio |
+| 04/08 | Direto ao ponto | Carrossel | Operadora | móvel | SulAmérica. O que a linha Direto corta para custar menos e o que o Clássico e o Especial trazem de volta | uma seta reta que corta um caminho cheio de curvas | ficha das linhas no material oficial e logo liberado |
+| 06/08 | ★ Tradutor de pai | Carrossel | Humor | fixo | Antes do Dia dos Pais, 08/08. "É só um mau jeito" quer dizer três semanas de dor | aplicativo de tradução, de um lado Pai, do outro Português | nada com data |
+| 09/08 | Cabem o pai e a mãe no seu plano? | Carrossel | Venda | móvel | Quem pode entrar como dependente, por que depende do contrato e quando vale um plano só deles | carteira antiga, com a sanfona de retratos abrindo pelos slides | quais operadoras aceitam pais como dependentes |
+| 11/08 | Passou de ano e saiu do plano? | Carrossel | Plano | fixo | Dia do Estudante. A ANS não define uma idade única, cada contrato tem a sua, e o que fazer antes dela chegar | capelo de formatura voando para fora do slide | limite de idade dos filhos em cada operadora |
+| 13/08 | Dá azar ou dá pronto-socorro? | Carrossel | Humor | fixo | Sexta-feira 13. Escada, espelho quebrado e gato preto, com o que machuca de verdade | escada gigante, e alguém decidindo se passa embaixo | cuidados com corte e arranhão em fonte oficial |
+| 16/08 | O hospital mudou-se | Carrossel | Plano | móvel | Hospital saiu da rede, e agora? O aviso de 30 dias e os seus direitos | carta devolvida com o carimbo Mudou-se | RN 585 da ANS. Aqui a ANS usa a palavra portabilidade, decidir como citar |
+| 18/08 | A sua empresa e a padaria no mesmo barco | Carrossel | Venda | móvel | Contrato com menos de 30 pessoas recebe o mesmo reajuste dos outros pequenos da operadora. O que dá para fazer | barquinho com padaria, salão e oficina remando juntos | a ANS estuda mudar a RN 565 em 2027 |
+| 20/08 | Pronto-socorro infantil na Zona Norte | Reel | Lista local | móvel | Lista para salvar, com os hospitais por bairro | amarelinha, uma casa para cada hospital | rede na busca oficial na semana e de novo na manhã do post |
+| 23/08 | A sua carteira de vacinação parou nos 10 anos? | Carrossel | Saúde | móvel | As vacinas de adulto que quase ninguém lembra e quais são de graça no posto | cartão de vacina antigo com os espaços vazios | calendário de adulto do Ministério da Saúde |
+| 25/08 | Olha o plano, freguesa! | Carrossel | Venda | fixo | Dia do Feirante. Três barracas, individual, CNPJ e adesão. O que cada uma vende e para quem serve | barraca de feira com plaquinhas de preço escritas à mão | regras de contratação da ANS |
+| 27/08 | Não se mexa. Como está o seu pescoço agora? | Reel | Saúde | móvel | Quem está vendo o vídeo está torto no celular. O que isso faz no pescoço e três ajustes | a cabeça pesando cada vez mais, como uma bola de boliche | o número de quilos só entra com o estudo aberto |
+| 30/08 | Sopa de letrinhas | Carrossel | Saúde | móvel | TSH, TGO, TGP e PCR. O que cada sigla do exame de sangue está olhando | prato de sopa em que as letras formam as siglas | explicação de cada exame em fonte médica |
+
+### Setembro de 2027
+
+| Data | Tema | Formato | Tipo | Dia | Sobre o quê | Ideia de capa | A conferir |
+|---|---|---|---|---|---|---|---|
+| 01/09 | ★ Nome de plano ou nome de colchão? | Carrossel | Operadora | móvel | Efetivo, Ideal, Flex, Conforto. Um jogo para explicar as linhas da Bradesco | etiqueta de colchão com o nome do plano | linhas à venda no Rio em setembro, com a Bradesco |
+| 03/09 | Plano sem internação existe. Para quem serve? | Carrossel | Operadora | móvel | O plano só de consultas e exames de Klini, Leve e Assim, e o que ele não cobre | arte já feita, falta escolher entre 2D e 3D | se os três seguem à venda |
+| 06/09 | ★ Independência ou carência? | Carrossel | Venda | fixo | Véspera do 7 de Setembro. A ordem certa para sair do plano antigo sem ficar descoberto | o grito da Independência, com uma carteirinha no lugar da espada | aviso para cancelar plano de empresa. Falar em contrato novo e compra de carência |
+| 08/09 | O craque de domingo | Carrossel | Humor | fixo | Dia Mundial da Fisioterapia. Jogou 20 minutos, sentiu o joelho. Quando é gelo e quando é médico | álbum de figurinhas do craque com joelheira | regra da ANS para sessões de fisioterapia |
+| 10/09 | Tudo bem? | Foto única | Saúde | fixo | Dia Mundial de Prevenção ao Suicídio. Como perguntar de verdade e escutar, com o CVV no 188. Sem piada e sem venda | só a pergunta, com muito espaço em volta | orientação do CVV e do Ministério da Saúde |
+| 13/09 | Maternidades em Niterói e São Gonçalo | Reel | Lista local | móvel | Lista para salvar, com as maternidades por cidade | móbile de berço, um nome em cada peça | rede na busca oficial na semana e de novo na manhã do post |
+| 15/09 | Procura-se corretor | Carrossel | Venda | fixo | Dia do Cliente. Vendeu o plano e sumiu. O que a Kifer faz depois da assinatura | cartaz de procurado de faroeste | o que vocês querem prometer de pós-venda |
+| 17/09 | Tira os óculos e tenta ler | Carrossel | Plano | móvel | Com que grau o plano é obrigado a cobrir a cirurgia de miopia e hipermetropia | título desfocado que vai ficando nítido | a regra do Rol da ANS em setembro |
+| 20/09 | Cadê a minha chave? | Carrossel | Saúde | fixo | Véspera do Dia Mundial do Alzheimer. O esquecimento comum e o que pede médico | a chave escondida em todos os slides, para achar | material da ABRAz ou do Ministério da Saúde |
+| 22/09 | Passou da linha do Rol | Carrossel | Operadora | móvel | Amil. O que alguns planos dela cobrem além do mínimo que a ANS exige | linha de chegada no chão, com os itens que passaram dela | lista no manual oficial da Amil, só li em site de corretora |
+| 24/09 | Boleto atrasado não cancela o plano na hora | Foto única | Plano | móvel | As regras do aviso antes de cancelar por falta de pagamento | arte já feita em dezembro | RN 593 da ANS e a partir de quando vale o contrato |
+| 27/09 | ★ Mãe, preciso te contar uma coisa | Carrossel | Saúde | fixo | Dia Nacional da Doação de Órgãos. Quem decide é a família, então ela precisa saber | a frase sozinha na capa, a resposta só no slide 2 | regra da autorização da família em 2027 |
+| 29/09 | Coração está digitando | Reel | Saúde | fixo | Dia Mundial do Coração. Os avisos do infarto, e por que na mulher podem ser diferentes | três pontinhos batendo como um coração | material da Sociedade Brasileira de Cardiologia |
+
+### Outubro de 2027
+
+| Data | Tema | Formato | Tipo | Dia | Sobre o quê | Ideia de capa | A conferir |
+|---|---|---|---|---|---|---|---|
+| 01/10 | Ninguém é velho demais para ter plano | Carrossel | Venda | fixo | Dia da Pessoa Idosa. A operadora não pode recusar pela idade, e existem planos feitos para essa fase | bolo com tanta vela que ele atravessa os slides | planos sênior de MedSênior, Leve e Klini em outubro |
+| 04/10 | ★ O Caramelo não entra no plano | Carrossel | Humor | fixo | Dia dos Animais. Quem pode ser dependente e, se ele te morder, o que fazer | vira-lata caramelo posando para a carteirinha | orientação sobre raiva do Ministério da Saúde |
+| 06/10 | Aperta quanto? | Carrossel | Saúde | fixo | Outubro Rosa. O medo da mamografia, sem rodeio. Desde 10/2026 o plano cobre a digital em qualquer idade, com pedido médico | duas mãos apertando a palavra QUANTO | regra da ANS e idade recomendada |
+| 08/10 | Ele pediu aumento | Carrossel | Venda | fixo | Semana da Micro e Pequena Empresa. Plano de saúde como jeito de segurar funcionário bom | envelope na mesa do chefe, abrindo pelos slides | artigo 458 da CLT, com um contador |
+| 11/10 | Ele engoliu o quê? | Carrossel | Saúde | fixo | Véspera do Dia das Crianças. Moeda, pilha e ímã, e quais não podem esperar | cofrinho de porquinho com a moeda entrando | manual da Sociedade Brasileira de Pediatria |
+| 13/10 | Põe na conta do plano | Carrossel | Operadora | móvel | Porto. A cobertura opcional de remédio de farmácia, com o que ela paga e o que fica de fora | caderninho de fiado da farmácia do bairro | preço, limite e carência em outubro, com a Porto |
+| 15/10 | Professora, copia do quadro | Carrossel | Venda | fixo | Dia do Professor. O plano por adesão para quem é da educação | quadro de giz, com a matéria continuando de um slide para o outro | entidades e documentos aceitos, com a administradora |
+| 18/10 | ★ Você consegue ler isto? | Carrossel | Humor | fixo | Dia do Médico. Adivinhe a receita. No fim, o seu direito a uma receita legível | garrancho gigante que se desenrola | regra do CFM sobre receita legível |
+| 20/10 | Quem pode dormir na poltrona? | Carrossel | Plano | móvel | Quem tem direito a acompanhante na internação | poltrona de hospital gigante, já existe um teste feito | regra da ANS para acompanhante |
+| 22/10 | Ninguém vai te contar isso | Carrossel | Saúde | fixo | Semana do Dia do Dentista. Mau hálito, de onde vem e como descobrir. Para mandar no direct, sem marcar | alguém cochichando, com a mão na boca | origem do mau hálito em fonte odontológica |
+| 25/10 | ★ Gostosuras ou reajustes? | Carrossel | Venda | fixo | Semana do Halloween. Como se preparar antes do aniversário do contrato | balde de doces cheio de boletos | índices de reajuste de cada operadora em 2027 |
+| 27/10 | Por que o médico perguntou a sua cor? | Carrossel | Saúde | fixo | Dia de Mobilização pela Saúde da População Negra. Por que essa resposta muda o cuidado. Tom sério | ficha de consultório com um campo só | boletim do Ministério da Saúde, aberto e lido inteiro |
+| 29/10 | Pede para ela sorrir | Reel | Saúde | fixo | Dia Mundial do AVC. Sorriso, abraço, música e urgência, o teste que cabe em 15 segundos | um sorriso que só sobe de um lado | material do Ministério da Saúde |
+
+### Novembro de 2027
+
+| Data | Tema | Formato | Tipo | Dia | Sobre o quê | Ideia de capa | A conferir |
+|---|---|---|---|---|---|---|---|
+| 01/11 | Quando o titular falta | Carrossel | Plano | fixo | Véspera de Finados. O que acontece com quem era dependente. Tom sóbrio, sem venda | uma cadeira vazia à mesa | súmula 13 da ANS e regra para plano de empresa |
+| 03/11 | Pode fazer a piada. Só não foge da conversa | Carrossel | Saúde | móvel | Novembro Azul. O que o Ministério e os urologistas dizem, onde discordam e o que perguntar ao médico | luva gigante fazendo sinal de positivo | posição do Ministério e da SBU em 2027 |
+| 05/11 | Comida de casa ou delivery? | Carrossel | Operadora | móvel | Rede própria ou credenciada. Como funciona em NotreDame, Leve e MedSênior, e para quem cada uma serve | marmita de um lado, sacola de entrega do outro | unidades próprias no Rio e ok da NotreDame |
+| 08/11 | Maternidades na Zona Oeste | Reel | Lista local | móvel | Lista para salvar, com as maternidades por bairro | trenzinho, um vagão por bairro | rede na busca oficial na semana e de novo na manhã do post |
+| 10/11 | Hã? | Reel | Saúde | fixo | Dia de Combate à Surdez. O volume do fone, os sinais e o que o plano cobre | a palavra Hã sozinha, com o som abafado | cobertura de implante e de aparelho auditivo na ANS |
+| 12/11 | Quantas colheres tem aqui? | Carrossel | Saúde | fixo | Antes do Dia do Diabetes, 14/11. Adivinhe o açúcar do refrigerante, do suco de caixinha e do ketchup | colheres de açúcar que se empilham na altura de cada produto | rótulo de cada produto na semana |
+| 15/11 | Quem é você na sala de espera? | Carrossel | Humor | móvel | Feriado. Os tipos que todo mundo reconhece, para marcar os amigos | fileira de cadeiras que atravessa os slides | nada com data |
+| 17/11 | Nasceu com pressa | Carrossel | Plano | fixo | Dia Mundial da Prematuridade. A cobertura do recém-nascido e o prazo de 30 dias para incluir o bebê | pulseirinha de maternidade que corre pelos slides | súmula 25 da ANS e carência do titular |
+| 19/11 | ★ Conheça a diretoria | Carrossel | Venda | fixo | Dia do Empreendedorismo Feminino. Presidente, financeiro, entrega e faxina, tudo a mesma mulher. E quando ela adoece? | organograma com a mesma foto em todos os cargos | quem será a foto |
+| 22/11 | Deu negado. E agora? | Carrossel | Plano | móvel | O passo a passo quando o plano diz não, com os prazos da reclamação na ANS | carimbo NEGADO que perde letras até sumir | prazos da NIP e da RN 623 |
+| 24/11 | Separou. Quem fica com o plano? | Carrossel | Plano | móvel | O que acontece com o ex que era dependente | porta-retrato rasgado ao meio | contrato de cada operadora e decisões recentes |
+| 26/11 | 50% de desconto em quê? | Carrossel | Venda | fixo | Black Friday. Promoção de plano existe, e o que ler antes de correr | etiqueta de oferta gigante com letra miúda | campanhas reais das operadoras na semana |
+| 29/11 | Assim ou assado? | Carrossel | Operadora | móvel | Assim Saúde. Duas escolhas dentro da mesma operadora e para quem cada uma serve | cardápio de restaurante com dois pratos | a venda da Assim depende da ANS. Se não estiver resolvida, entra a reserva |
+
+### Dezembro de 2027
+
+| Data | Tema | Formato | Tipo | Dia | Sobre o quê | Ideia de capa | A conferir |
+|---|---|---|---|---|---|---|---|
+| 01/12 | Que pinta é essa? | Carrossel | Saúde | fixo | Dezembro Laranja. As cinco letras para olhar as pintas em casa | uma pinta que cresce e muda de um slide para o outro | material da Sociedade Brasileira de Dermatologia |
+| 03/12 | O 13º já tem dono? | Carrossel | Venda | fixo | Para onde o dinheiro costuma ir e quanto sobra para cuidar da saúde | panetone fatiado, cada fatia com um dono | datas de pagamento do 13º de 2027 |
+| 06/12 | Toc toc. É o exame de sangue | Carrossel | Operadora | móvel | Leve. A coleta de exame em casa, como pedir e quando vale | olho mágico da porta, do outro lado está a maleta | bairros atendidos e regras com a Leve |
+| 08/12 | O meu amigo oculto vive com dor de cabeça | Carrossel | Humor | fixo | Cada slide descreve um amigo que todo mundo tem, para marcar | papelzinho de sorteio se desdobrando | nada com data |
+| 10/12 | Pronto-socorro na Região dos Lagos | Reel | Lista local | móvel | Para salvar antes de viajar, de Saquarema a Búzios | placas de estrada passando | rede e abrangência na semana e de novo na manhã do post |
+| 13/12 | Leia até a última linha | Carrossel | Saúde | fixo | Dia Nacional da Pessoa com Deficiência Visual. O glaucoma tira a visão sem avisar | cartaz de exame de vista em que as bordas vão sumindo | idade e frequência do exame em fonte oftalmológica |
+| 15/12 | Só vou dar um tempo | Carrossel | Venda | móvel | Cancelar em dezembro e voltar em março. O que acontece com a carência | duas escovas de dente no copo, uma indo embora | regras de retorno de cada operadora |
+| 17/12 | ★ Afogamento não faz barulho | Reel | Saúde | móvel | Verão e piscina. Vídeo sem som nenhum, de propósito. Adulto a um braço de distância | água parada e uma boia vazia | boletim mais novo da Sobrasa |
+| 20/12 | ★ Check-up do Papai Noel | Carrossel | Humor | fixo | Saco pesado, noite virada e biscoito em toda casa. Os exames que ele precisa fazer | Papai Noel na maca, com as botas passando para o slide seguinte | exames de check-up em fonte oficial |
+| 22/12 | Até que dia vale o peru? | Carrossel | Saúde | fixo | Quanto tempo a ceia aguenta fora e dentro da geladeira | peru com calendário de folhinha no lugar da etiqueta | orientação da Anvisa |
+| 24/12 | Hoje a única fila é a do pavê | Foto única | Data | fixo | Mensagem de Natal, leve, sem venda | travessa de pavê com uma colher já dentro | se sai pela manhã |
+| 27/12 | O exame que você nunca foi buscar | Carrossel | Humor | móvel | Achados e perdidos dos resultados esquecidos. Convite para abrir e levar ao médico | balcão de achados e perdidos com envelopes de exame | ano do estudo sobre exames não acessados |
+| 29/12 | A sua retrospectiva de saúde | Carrossel | Humor | fixo | Você passou 9 horas na sala de espera e abriu a geladeira 4 mil vezes. Para postar e marcar | placar colorido de retrospectiva, com números exagerados | nada com data, os números são piada |
+| 31/12 | Em 2028, a gente continua aqui | Foto única | Data | fixo | Mensagem de Ano Novo | o 7 de 2027 tombando e virando o começo do 8 | horário de atendimento do recesso |
+
+### Reserva do semestre
+
+Entram se algum tema for recusado: Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; Respira por este canudo; Missão, fugir do plano caro (arte pronta em [missao](2026-12/missao/)); O seu ronco pode ser aviso (refazer em 2D).
+
+### Fontes do segundo semestre
+
+Lidas em 02/01/2027. São a base dos temas, não dispensam a conferência de cada arte.
+
+- Datas: [calendário de 2027](https://www.calendarr.com/brasil/datas-comemorativas-2027/), [datas da saúde](https://www.calendarr.com/brasil/datas-comemorativas-da-saude/) e [datas do comércio, Sebrae](https://diariodocomercio.com.br/negocios/datas-comemorativas-2027-sebrae/).
+- [Hospital que sai da rede](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-tem-novas-regras-para-alteracao-de-rede-hospitalar): aviso individual com 30 dias, desde 31/12/2024 (RN 585).
+- [Falta de pagamento](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-aplica-novas-regras-para-notificacao-por-falta-de-pagamento): no mínimo duas mensalidades, para contratos feitos a partir de 01/12/2024 (RN 593).
+- [Reclamação na ANS](https://www.gov.br/ans/pt-br/assuntos/consumidor/notificacao-de-intermediacao-preliminar-nip): resposta em 5 dias úteis para cobertura e 10 para o resto.
+- [Recém-nascido](https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/dia-das-maes): cobertura nos 30 primeiros dias em plano com obstetrícia e inclusão em 30 dias (súmula 25).
+- [Morte do titular](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-publica-entendimento-sobre-remissao-de-contratos): o fim da remissão não extingue o plano familiar (súmula 13, de 2010).
+- [Cirurgia dos olhos](https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/transparencia-institucional/pareceres-tecnicos-da-ans/2018/parecer_08-2018_cirurgia-refrativa-prk-ou-lasik_verso-final_21122017.pdf): miopia de 5 a 10 graus e hipermetropia até 6, acima de 18 anos e grau estável há 1 ano. Parecer de 2018, reler.
+- [Mamografia digital](https://forbes.com.br/forbes-saude/2026/09/plano-de-saude-tera-que-cobrir-mamografia-digital-para-todas-as-idades/): sem limite de idade desde 01/10/2026, com indicação médica.
+- [MEI e empresário individual, cartilha da ANS](https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_mei_empresrio_individual_2025.pdf) e [regras para 2027](https://younik.com.br/como-ficam-os-planos-de-saude-empresariais-para-2027/): reajuste único para contratos com menos de 30 pessoas.
+- [Recusa por idade](https://consumidormoderno.com.br/doenca-ou-idade-nao-podem-impedir-acesso-a-planos-de-saude/): proibida (súmula 27, de 2015).
+- [Próstata](https://www.jb.com.br/editorias/2026/10/29/novembro-azul-exame-prostata-ministerio-saude-urologistas.html): Ministério e SBU discordam sobre o exame de rotina. Mostrar os dois.
+- [Venda da Assim Saúde](https://enfoco.com.br/noticias/regiao/assim-saude-confirma-venda/): negociação confirmada em 09/2026, depende da ANS.
+- [Remédios na Porto](https://revistaapolice.com.br/2026/09/porto-amplia-cobertura-de-medicamentos/), [Klini](https://klinisaude.com.br/planos/), [Leve](https://www.levesaude.com.br/) e [MedSênior](https://planodesaude.medsenior.com.br/plano-rio-de-janeiro).
+
 ## Temas trocados, guardados ou descartados
 
 | Era para | Tema | O que houve |
@@ -191,7 +331,7 @@ Os fatos das artes de maio e junho foram conferidos em 29/12/2026, com as fontes
 | 12/04 | Pai e mãe com mais de 60 ainda conseguem plano? | trocado pelo post da MedSênior, hoje em 10/05 |
 | 14/04 | Quem é você na sala de espera? | guardado, o humor batia com 05/04 |
 | 23/04 | Os dragões do seu plano, São Jorge | trocado pelo tema do livro. Arte guardada em [dragoes-do-plano](2027-04/dragoes-do-plano/). Cancelado no CRM em 29/12/2026 |
-| maio e junho | Quem é você na sala de espera?; Dá para colocar a sua mãe no seu plano?; Bateu o carro. O plano cobre?; Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; A operadora vai te ligar. E agora?; Leia até a última linha; Revisão dos 40 mil; Por que ninguém fala o preço nos comentários?; A primeira prova da vida é no pé; A sua carteira de vacinação parou nos 10 anos?; Respira por este canudo; Separou. Quem fica com o plano?; Meio do ano. Cadê as metas de janeiro? | guardados em 29/12/2026, o calendário novo encheu esses dias com posts prontos. Podem voltar depois de junho |
+| maio e junho | Quem é você na sala de espera?; Dá para colocar a sua mãe no seu plano?; Bateu o carro. O plano cobre?; Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; A operadora vai te ligar. E agora?; Leia até a última linha; Revisão dos 40 mil; Por que ninguém fala o preço nos comentários?; A primeira prova da vida é no pé; A sua carteira de vacinação parou nos 10 anos?; Respira por este canudo; Separou. Quem fica com o plano?; Meio do ano. Cadê as metas de janeiro? | guardados em 29/12/2026, o calendário novo encheu esses dias com posts prontos. Podem voltar depois de junho. Em 02/01/2027, nove deles voltaram na proposta do segundo semestre: sala de espera, mãe no plano, bateu o carro, operadora vai te ligar, última linha, revisão dos 40 mil, preço nos comentários, vacinação e separou |
 | 18/03 | Plano sem internação existe. Para quem serve? | ficou sem data no calendário de 29/12/2026. Arte feita, fora do repositório, falta escolher entre 2D e 3D |
 | série de operadoras | Nota da ANS por operadora | descartado, o resultado mais novo ainda era preliminar |
 | sem data | Consulta de pijama | em 01/01/2027, [três capas apresentadas](../andamento/consulta-de-pijama/tres-capas.jpg) a partir do [exemplo da skill](../.claude/skills/artes-instagram/exemplos/consulta-de-pijama/FICHA.md). Aguardando escolha para continuar o carrossel |

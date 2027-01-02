@@ -2,7 +2,7 @@
 
 Quadro único do que está pronto, do que espera e do que vem depois. **Toda IA lê no começo e atualiza no fim.** Atualizado em 02/01/2027.
 
-O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico de temas](kifer.saude/TEMAS.md). Aqui fica só o que está na mesa agora.
+O estado de cada post do @kifer.saude, de dezembro de 2026 a dezembro de 2027, fica no [histórico de temas](kifer.saude/TEMAS.md). Aqui fica só o que está na mesa agora.
 
 ## Próximo passo
 
@@ -13,6 +13,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 | O quê | Perfil | O que falta |
 |---|---|---|
+| Temas de julho a dezembro de 2027, 79 dias | @kifer.saude | ok da Luiza ou do Nick, tema a tema, na [proposta](kifer.saude/TEMAS.md#segundo-semestre-de-2027-proposto). Nenhuma arte antes disso |
 | Jejum para exame de sangue | @kifer.saude | escolher data e horário para o [carrossel](kifer.saude/2027-01/jejum-exame-de-sangue/fonte/previa.jpg) em Rascunhos sem data no CRM |
 | Consulta de pijama, sem data | @kifer.saude | falta a marca KS e o acabamento nas [três capas](andamento/consulta-de-pijama/tres-capas.jpg), como manda o [CRIAR.md](.claude/skills/artes-instagram/CRIAR.md). Depois, escolher uma |
 | 04/06, teto da coparticipação, capa nova | @kifer.saude | capa da girafa escolhida em 30/12. Falta o ok no [carrossel inteiro](kifer.saude/2027-06/teto-copart-v2/). Só depois ele entra no CRM no lugar da versão das moedas |
@@ -48,6 +49,7 @@ O estado de cada post do @kifer.saude, de dezembro a junho, fica no [histórico 
 
 Uma linha por entrega, a mais nova em cima.
 
+- 02/01/2027: temas do @kifer.saude de julho a dezembro propostos, um para cada segunda, quarta e sexta, com ideia de capa e o que conferir. Aguardando ok.
 - 02/01/2027, [Jejum para exame de sangue](kifer.saude/2027-01/jejum-exame-de-sangue/). Arte aprovada e enviada ao CRM com as seis imagens e a legenda, sem agendamento.
 - 02/01/2027, [Jejum para exame de sangue](kifer.saude/2027-01/jejum-exame-de-sangue/). Seis lâminas com o despertador da capa B, legenda e fontes conferidas.
 - 02/01/2027, [Jejum para exame de sangue](andamento/jejum-exame-de-sangue/). Três capas revisadas, com café, despertador e biscoito. Legenda sugerida e fontes salvas.
