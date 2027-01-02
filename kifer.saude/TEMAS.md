@@ -67,6 +67,7 @@ Artes em pé que a Luiza posta no status, ou que os amigos postam por ela. Não 
 | Data | Tema | Formato | Estado | Arte |
 |---|---|---|---|---|
 | 01/01 | Feliz Ano Novo | foto única | agendado | [ano-novo](2027-01/ano-novo/) |
+| 02 ou 03/01, proposta | MEI em 2027, teto de faturamento, até dois empregados e plano empresarial | carrossel | aguardando escolha da capa | [mei-regras-2027](2027-01/mei-regras-2027/) |
 | 04/01 | Ano novo, plano revisado | carrossel | texto novo no CRM, aguardando aprovação. A v2 segue agendada até lá | [resolucoes-v3](2027-01/resolucoes-v3/) |
 | 06/01 | Plano de saúde sabor energético, cartão de desconto não é plano | carrossel | no CRM, aguardando aprovação | [sabor-energetico](2027-01/sabor-energetico/) |
 | 08/01 | 2027 vai ser meu ano, janeiro contra dezembro | carrossel | no CRM, aguardando aprovação | [meu-ano](2027-01/meu-ano/) |

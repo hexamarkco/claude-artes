@@ -54,6 +54,7 @@ Artes para amigos postarem no status deles e indicarem a Luiza ficam em [status-
 |---|---|---|---|
 | 31/12 e 01/01 | Story, cartinha de Ano Novo em vídeo | [ano-novo-cartinha](2027-01/ano-novo-cartinha/) | |
 | 01/01 | Feliz Ano Novo | [ano-novo](2027-01/ano-novo/) | |
+| 02 ou 03/01, proposta | MEI em 2027, novas regras e plano empresarial | [Três opções de capa](2027-01/mei-regras-2027/) | |
 | 04/01 | Ano novo, plano revisado | [resolucoes-v3](2027-01/resolucoes-v3/) | [resolucoes-v2](2027-01/resolucoes-v2/), [resolucoes](2027-01/resolucoes/) |
 | 06/01 | Plano de saúde sabor energético | [sabor-energetico](2027-01/sabor-energetico/) | |
 | 08/01 | 2027 vai ser meu ano | [meu-ano](2027-01/meu-ano/) | |
