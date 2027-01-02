@@ -7,24 +7,24 @@ O estado de cada post do @kifer.saude, de dezembro de 2026 a dezembro de 2027, f
 ## Próximo passo
 
 1. **@kifer.saude, 16/06/2027, teto de reajuste:** as outras nove artes novas de maio e junho estão no CRM, aguardando aprovação. Esta está em esboço, falta só o número oficial de 2027 da ANS, que costuma sair no fim de maio (ver o topo do [arte.py](kifer.saude/2027-06/teto-2027/fonte/arte.py)). Mostrar a eles antes do CRM.
-2. **@kifer.saude, perto de cada data:** conferir o "Rever antes de publicar" da legenda.
+2. **@kifer.saude, julho a dezembro de 2027:** os 79 temas estão [aprovados](kifer.saude/TEMAS.md#segundo-semestre-de-2027). As artes começam quando eles pedirem, conferindo antes a coluna "A conferir".
+3. **@kifer.saude, perto de cada data:** conferir o "Rever antes de publicar" da legenda.
 
 ## Aguardando resposta deles
 
 | O quê | Perfil | O que falta |
 |---|---|---|
-| Temas de julho a dezembro de 2027, 79 dias | @kifer.saude | ok da Luiza ou do Nick, tema a tema, na [proposta](kifer.saude/TEMAS.md#segundo-semestre-de-2027-proposto). Nenhuma arte antes disso |
 | Jejum para exame de sangue | @kifer.saude | escolher data e horário para o [carrossel](kifer.saude/2027-01/jejum-exame-de-sangue/fonte/previa.jpg) em Rascunhos sem data no CRM |
-| Consulta de pijama, sem data | @kifer.saude | falta a marca KS e o acabamento nas [três capas](andamento/consulta-de-pijama/tres-capas.jpg), como manda o [CRIAR.md](.claude/skills/artes-instagram/CRIAR.md). Depois, escolher uma |
+| 02/07, Consulta de pijama, tema aprovado | @kifer.saude | falta a marca KS e o acabamento nas [três capas](andamento/consulta-de-pijama/tres-capas.jpg), como manda o [CRIAR.md](.claude/skills/artes-instagram/CRIAR.md). Depois, escolher uma |
 | 04/06, teto da coparticipação, capa nova | @kifer.saude | capa da girafa escolhida em 30/12. Falta o ok no [carrossel inteiro](kifer.saude/2027-06/teto-copart-v2/). Só depois ele entra no CRM no lugar da versão das moedas |
 | 30/12, compra de carência, texto novo na lâmina 2 | @kifer.saude | o clique deles no CRM antes das 19h de 30/12. A v2 agendada só é cancelada depois disso |
 | 04/01, ano novo, plano revisado, texto novo na lâmina 5 | @kifer.saude | o clique deles no CRM antes das 19h de 04/01. A v2 agendada só é cancelada depois disso |
 | 31/12, story do réveillon, raio-x da bolsa, 2 telas | @kifer.saude | ok da Luiza na [arte](kifer.saude/2026-12/reveillon-praia/) e no horário (proposto 14h). Precisa estar no CRM e aprovado em 30/12 |
 | Oito artes para os amigos postarem no status | status do WhatsApp | ok da Luiza nas [oito](kifer.saude/status-amigos/README.md) |
-| Plano sem internação (era 18/03, hoje sem data) | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
+| 03/09, plano sem internação, tema aprovado (era 18/03) | @kifer.saude | escolher entre a versão 2D e a 3D. As imagens ainda não estão no repositório |
 | Posts "no CRM, aguardando aprovação" | @kifer.saude | o clique deles no CRM |
 | Receita geral na skill de artes, teste no GPT | @kifer.saude | a Luiza pedir uma arte de um tema qualquer. Ele mostra três capas e espera a escolha |
-| Quem dorme na poltrona?, teste da skill | @kifer.saude | dizer se querem usar. Está em [testes-das-skills](andamento/testes-das-skills/), sem data |
+| 20/10, Quem pode dormir na poltrona?, tema aprovado | @kifer.saude | dizer se querem usar a arte do teste, em [testes-das-skills](andamento/testes-das-skills/) |
 | Dois testes das skills, cola da consulta e soneca do check-up | @kifer.saude | dizer se querem usar. Estão em [andamento/testes-das-skills](andamento/testes-das-skills/), sem data |
 | 11/01, nota da operadora | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Se sair depois de 12/01, trocar a frase do recurso no slide 6 e na legenda |
 | 06/01, plano de saúde sabor energético | @kifer.saude | arte aprovada em 29/12, falta o clique no CRM na data nova. Reler a regra da ANS sobre cartões (slide 5) antes de sair |
@@ -49,6 +49,7 @@ O estado de cada post do @kifer.saude, de dezembro de 2026 a dezembro de 2027, f
 
 Uma linha por entrega, a mais nova em cima.
 
+- 02/01/2027: a Luiza aprovou os 79 temas do @kifer.saude de julho a dezembro. Nenhuma arte feita ainda.
 - 02/01/2027: temas do @kifer.saude de julho a dezembro propostos, um para cada segunda, quarta e sexta, com ideia de capa e o que conferir. Aguardando ok.
 - 02/01/2027, [Jejum para exame de sangue](kifer.saude/2027-01/jejum-exame-de-sangue/). Arte aprovada e enviada ao CRM com as seis imagens e a legenda, sem agendamento.
 - 02/01/2027, [Jejum para exame de sangue](kifer.saude/2027-01/jejum-exame-de-sangue/). Seis lâminas com o despertador da capa B, legenda e fontes conferidas.

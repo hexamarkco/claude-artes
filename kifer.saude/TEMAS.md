@@ -1,6 +1,6 @@
 # Histórico de temas do @kifer.saude
 
-De dezembro de 2026 a dezembro de 2027. De julho em diante, só temas propostos. **É aqui que se vê o que já foi falado.** Toda IA lê antes de propor tema e atualiza quando um tema nasce ou muda de estado. Quem manda no que é publicado são o Nick e a Luiza.
+De dezembro de 2026 a dezembro de 2027. De julho em diante, temas aprovados, ainda sem arte. **É aqui que se vê o que já foi falado.** Toda IA lê antes de propor tema e atualiza quando um tema nasce ou muda de estado. Quem manda no que é publicado são o Nick e a Luiza.
 
 Estados conferidos no CRM em **29/12/2026**. Para saber se algo saiu depois disso, olhe o CRM.
 
@@ -17,14 +17,14 @@ Estados conferidos no CRM em **29/12/2026**. Para saber se algo saiu depois diss
 | publicado | já está no Instagram |
 | trocado, guardado ou descartado | vai para a última tabela, com o motivo |
 
-Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](#fevereiro-de-2027), [março](#março-de-2027), [abril](#abril-de-2027), [maio](#maio-de-2027), [junho](#junho-de-2027), [julho a dezembro, proposto](#segundo-semestre-de-2027-proposto) ou [temas que saíram](#temas-trocados-guardados-ou-descartados).
+Ir para [dezembro](#dezembro-de-2026), [janeiro](#janeiro-de-2027), [fevereiro](#fevereiro-de-2027), [março](#março-de-2027), [abril](#abril-de-2027), [maio](#maio-de-2027), [junho](#junho-de-2027), [julho a dezembro](#segundo-semestre-de-2027) ou [temas que saíram](#temas-trocados-guardados-ou-descartados).
 
 ## Dias de post
 
 Regra da Luiza, de 29/12/2026. **Segunda, quarta e sexta, um post por dia.** Carrossel e foto às 19h, vídeo às 12h. Vídeo ocupa o dia, não sai junto com carrossel.
 
 - Só foge da regra o que precisa de uma data certa, como os stories do recesso (até 03/01) e o 1º de abril.
-- Antes de marcar, veja nas tabelas se o dia já tem post. De 04/01 a 30/06/2027 todos os dias têm dono. De 02/07 a 31/12/2027 há um tema proposto por dia, aguardando ok.
+- Antes de marcar, veja nas tabelas se o dia já tem post. De 04/01 a 30/06/2027 todos os dias têm dono. De 02/07 a 31/12/2027 há um tema aprovado por dia, sem arte ainda.
 - Mudou a data no CRM? Troque a linha para a data nova aqui e no [índice](README.md). A pasta da arte fica onde está, mesmo que o mês seja outro.
 
 ## Status do WhatsApp
@@ -179,9 +179,9 @@ Calendário aprovado em 29/12/2026. Posts prontos que vieram de outros meses e a
 
 Os fatos das artes de maio e junho foram conferidos em 29/12/2026, com as fontes no fim de cada legenda. O 16/06 depende do número de 2027 da ANS, que em 2026 saiu no fim de maio. Não inventar.
 
-## Segundo semestre de 2027, proposto
+## Segundo semestre de 2027
 
-Estado dos 79 temas abaixo: **proposto, aguardando ok**, desde 02/01/2027. Não desenhar antes do ok do Nick ou da Luiza. Quando um tema for aprovado, trocado ou recusado, escreva isso na linha dele.
+Estado dos 79 temas abaixo: **tema aprovado** pela Luiza em 02/01/2027, todos de uma vez. O ok vale para o tema. Cada arte ainda passa por eles antes do CRM. Quando um tema for trocado ou ganhar arte, escreva isso na linha dele.
 
 - **Fixo** é o tema que depende daquele dia. **Móvel** pode trocar de lugar ou dar vez a um assunto do momento.
 - **Lista local** é vídeo com hospitais, sem citar operadora na legenda.
@@ -299,7 +299,7 @@ Estado dos 79 temas abaixo: **proposto, aguardando ok**, desde 02/01/2027. Não 
 
 ### Reserva do semestre
 
-Entram se algum tema for recusado: Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; Respira por este canudo; Missão, fugir do plano caro (arte pronta em [missao](2026-12/missao/)); O seu ronco pode ser aviso (refazer em 2D).
+Entram se algum tema for trocado: Um médico disse sim. O outro disse não; Você sabe onde fica todo banheiro da cidade?; Respira por este canudo; Missão, fugir do plano caro (arte pronta em [missao](2026-12/missao/)); O seu ronco pode ser aviso (refazer em 2D).
 
 ### Fontes do segundo semestre
 
