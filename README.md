@@ -7,7 +7,7 @@ Artes e vídeos de Instagram de `@kifer.saude`, `@souluizakifer` e `@sounickmart
 | O que está pronto, o que espera ok e o que vem depois | [ANDAMENTO.md](ANDAMENTO.md) |
 | Todos os temas do @kifer.saude, de dezembro a junho, e o estado de cada um | [kifer.saude/TEMAS.md](kifer.saude/TEMAS.md) |
 | Instruções para a IA (Claude, ChatGPT, Codex) | [AGENTS.md](AGENTS.md) |
-| Ideias prontas, à espera de produção | [kifer.saude/fichas](kifer.saude/fichas/README.md) |
+| Como criar uma arte, em uma página | [CRIAR.md](.claude/skills/artes-instagram/CRIAR.md) |
 | Como fazemos as artes | [skill artes-instagram](.claude/skills/artes-instagram/SKILL.md) |
 | Como fazemos os vídeos | [skill videos-reels](.claude/skills/videos-reels/SKILL.md) |
 | Fontes, logos, ícones e cores | [marca/](marca/README.md) |

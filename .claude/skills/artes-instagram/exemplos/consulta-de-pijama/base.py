@@ -1,7 +1,7 @@
-"""Desenha a base da ficha "Consulta de pijama" (fundo, perna e textos) e as camadas das capas B e C.
+"""Desenha a base do exemplo "Consulta de pijama" (fundo, perna e textos) e as camadas das capas B e C.
 
 Só precisa rodar se um texto, uma cor ou a perna mudar, e pede navegador (veja references/pipeline.md da skill).
-Para juntar as imagens geradas com a base pronta, use scripts/montar_ficha.py, que só precisa de Pillow.
+Para juntar as imagens geradas com a base pronta, use montar.py, que só precisa de Pillow.
 """
 import sys, pathlib
 raiz = next(p for p in pathlib.Path(__file__).resolve().parents if (p/'marca').is_dir())

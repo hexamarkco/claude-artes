@@ -1,6 +1,6 @@
 # Artes do @kifer.saude
 
-O que já foi falado, o que vem e o estado de cada post ficam no [histórico de temas](TEMAS.md). Aqui fica só onde está cada arte. Ideia pronta, ainda sem arte, fica em [fichas](fichas/README.md).
+O que já foi falado, o que vem e o estado de cada post ficam no [histórico de temas](TEMAS.md). Aqui fica só onde está cada arte.
 
 **Dias de post:** segunda, quarta e sexta, um por dia. A regra inteira está no [histórico de temas](TEMAS.md#dias-de-post).
 

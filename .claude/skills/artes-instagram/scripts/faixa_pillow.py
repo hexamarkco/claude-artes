@@ -87,11 +87,12 @@ class Faixa:
     def paragrafo(s, x, y, t, larg, tam, cor, peso=400, fam='poppins', lh=1.46, ls=None):
         L = []
         for par in t.split('<br>'):
-            at = ''
+            at = ''; ini = len(L)
             for p in par.split():
                 n = (at + ' ' + p).strip()
                 if at and s.largura(n, tam, peso, fam, ls) > larg: L.append(at); at = p
                 else: at = n
+            if L and at and ' ' not in at and ' ' in L[-1] and len(L) > ini: L[-1], ult = L[-1].rsplit(' ', 1); at = ult + ' ' + at   # sem palavra sozinha no fim
             L.append(at)
         return s.texto(x, y, '<br>'.join(L), tam, cor, peso, fam, lh, ls)
     def pagina(s, i, cor): s.texto(X(i) + W - A, 94, f'{i:02d} / {s.n:02d}', 23, cor, 600, ls=.1, al='r')

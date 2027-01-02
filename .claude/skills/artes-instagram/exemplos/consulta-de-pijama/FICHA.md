@@ -1,7 +1,16 @@
 # Consulta de pijama
 
-**Estado:** pronta para produzir. Nenhuma capa mostrada ainda.
-**Perfil e formato:** @kifer.saude, carrossel de 6 lâminas, 1080 x 1350. Sem data. É o teste do processo de ficha.
+**Exemplo resolvido.** Mostra como sair de um tema e chegar na ideia, nas três capas e em cada lâmina. Não é um modelo de documento, e não se escreve uma ficha por post. As imagens nunca foram geradas.
+
+Perfil @kifer.saude, 6 lâminas de 1080 x 1350.
+
+## Como a ideia apareceu
+
+- O fato é que a consulta por vídeo vale como consulta, mas não resolve tudo.
+- Primeira leva, todas de banco de imagem: médico na tela, celular na mão, estetoscópio com ícone de câmera.
+- Porta "cena confessável". O que a pessoa faz na chamada e não conta? Veste só a metade que aparece.
+- Qual é o **verbo**? A parte escondida cresce. A perna do pijama **estica** e atravessa o carrossel.
+- Cada fato ganha um trecho da perna. O pé só aparece no fim, pisando no chão, na hora em que a pessoa precisa levantar.
 
 ![Esboço do carrossel](esboco.jpg)
 
@@ -84,8 +93,8 @@ Os textos já estão na `base.png`, com acento e quebra conferidos. Posição em
 
 ## Como montar
 
-    python .claude/skills/artes-instagram/scripts/montar_ficha.py kifer.saude/fichas/consulta-de-pijama capas
-    python .claude/skills/artes-instagram/scripts/montar_ficha.py kifer.saude/fichas/consulta-de-pijama
+    python .claude/skills/artes-instagram/exemplos/consulta-de-pijama/montar.py .claude/skills/artes-instagram/exemplos/consulta-de-pijama capas
+    python .claude/skills/artes-instagram/exemplos/consulta-de-pijama/montar.py .claude/skills/artes-instagram/exemplos/consulta-de-pijama
 
 O resultado sai em `saida/`. Para mover uma imagem, mude os números no `montagem.json`.
 

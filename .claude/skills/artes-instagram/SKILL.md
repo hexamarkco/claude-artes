@@ -7,17 +7,11 @@ description: Cria ou altera artes de Instagram (carrossel, post, story, capa, de
 
 Ensina a criar artes com ideia própria, no nível das que o Nick e a Luiza aprovam. Vale para qualquer IA ou pessoa. **Não é um template para a capa nem para o miolo.** O que se repete é o método, a marca, o cuidado e, no perfil @kifer.saude, a última lâmina padrão. O desenho das demais lâminas nasce de novo a cada post.
 
-## Quem faz o quê
+## Por onde começar
 
-| Papel | Quem | O que faz |
-|---|---|---|
-| **Direção de arte** | Claude | cria a ideia, o texto e o desenho de cada lâmina, em uma [ficha](references/modelo-de-ficha.md). Também pode produzir a arte inteira, quando pedem a ele |
-| **Produção** | ChatGPT, Codex ou outra IA | segue a ficha, gera as imagens, monta, mostra três capas e **para** |
-| **Escolha** | Luiza ou Nick | escolhem a capa e aprovam a arte. Nenhuma IA escolhe por eles |
+**Abra [CRIAR.md](CRIAR.md) e siga.** É uma página e leva do pedido à arte, inclusive a ideia. Serve para o ChatGPT, o Codex, o Claude ou outra IA. Funciona rodando os scripts ou só gerando imagem. O resto desta pasta é consulta, para quando a página mandar.
 
-**Se você é o produtor, abra agora [PRODUCAO.md](PRODUCAO.md) e siga por lá.** É curto, começa pelo que reprova um layout e diz quando abrir o resto. Sem ficha, você mesmo propõe três capas de ideias diferentes, mostra e para do mesmo jeito. O restante desta página é o caminho completo, da ideia à arte.
-
-Combinado em 01/01/2027: as imagens do GPT são boas, mas a ideia e o layout saíam fracos quando ele decidia tudo sozinho.
+Uma regra não muda. Quem produz pelo ChatGPT, Codex ou outra IA mostra **três capas de ideias diferentes e para**, até a Luiza ou o Nick escolherem.
 
 Quem pede costuma escrever uma frase, como "faz uma arte sobre carência". Isso basta. **Não peça briefing nem prompt.** Decida o que falta, faça, mostre e diga em uma linha o que decidiu.
 
@@ -30,7 +24,7 @@ Quem pede costuma escrever uma frase, como "faz uma arte sobre carência". Isso 
    - [@sounickmartins](references/perfil-sounickmartins.md)
 3. **Veja a régua.** Abra as imagens de três carrosséis aprovados (a lista está em [correcoes.md](references/correcoes.md)) e as capas do mês da nova arte. Você precisa enxergar o nível e o que não pode repetir. Leia também o que foi reprovado.
 4. **Cheque os fatos** do tema na fonte oficial, hoje. Veja [texto-e-fatos.md](references/texto-e-fatos.md).
-5. **Ache a ideia.** Uma metáfora ou situação que só sirva para este assunto. O caminho está em [conceito.md](references/conceito.md). Pense em três capas de ideias diferentes. O Claude pode seguir com a mais forte quando o pedido é para ele fazer a arte, ou mostrar as três quando a ideia é nova. Se quem vai produzir é outra IA, pare aqui e escreva a [ficha](references/modelo-de-ficha.md), com esboço e base montada, em `<perfil>/fichas/`.
+5. **Ache a ideia.** Uma metáfora ou situação que só sirva para este assunto. As seis portas e os testes estão em [CRIAR.md](CRIAR.md), e mais exemplos, em [conceito.md](references/conceito.md). Pense em três capas de ideias diferentes. O Claude pode seguir com a mais forte quando o pedido é para ele fazer a arte, ou mostrar as três quando a ideia é nova. As outras IAs mostram as três e param.
 6. **Escreva o roteiro das lâminas**, com o texto final de cada uma, o que aparece e o que passa para a próxima.
 7. **Produza os artefatos visuais e monte a faixa inteira.** Use GPT Images (gpt-image) quando uma foto, recorte, objeto ou ilustração editorial enriquecer a ideia; código é a ferramenta de composição, não uma obrigação de desenhar tudo com formas geométricas. Integre imagens e tipografia na mesma cena, componha e corte. Medidas e continuidade em [composicao.md](references/composicao.md), ferramentas e comandos em [pipeline.md](references/pipeline.md), foto e IA em [imagens.md](references/imagens.md). Sem execução de código, [sem-codigo.md](references/sem-codigo.md).
 8. **Faça a revisão obrigatória antes de mostrar, salvar como final ou pedir aprovação.** Abra os arquivos exportados de verdade: tira contínua, miniaturas comparadas com três aprovadas e cada JPG em 1080 px. Passe por todos os itens de [revisao.md](references/revisao.md), inclusive riqueza visual, última lâmina padrão, legibilidade, continuidade, fatos e ortografia. Corrija, renderize e revise novamente; não entregue arte com falha conhecida. Saída sem erro não é aprovação visual.
@@ -68,9 +62,10 @@ As medidas e funções desta skill são ponto de partida. Se a ideia pede outra 
 
 | Arquivo | Para quê |
 |---|---|
-| `PRODUCAO.md` | leitura curta de quem produz: o que reprova, a parada nas três capas, a montagem |
-| `references/modelo-de-ficha.md` | como passar a ideia para outra IA produzir |
-| `references/ideia-que-manda.md` | foto em caixa ou ideia que organiza o carrossel, com um caso |
+| `CRIAR.md` | a página única, da ideia à entrega |
+| `kit-para-chat.zip` | fontes, ícones e scripts para anexar em um chat que roda Python e não enxerga o repositório |
+| `references/como-pensamos.md` | o raciocínio por trás das aprovadas, e antes e depois |
+| `references/composicoes.jpg` | oito gestos de composição, desenhados |
 | `references/conceito.md` | da ideia à metáfora, capas e fundos |
 | `references/composicao.md` | faixa contínua, hierarquia, tipografia, medidas |
 | `references/imagens.md` | foto, desenho em código e IA |
@@ -81,7 +76,8 @@ As medidas e funções desta skill são ponto de partida. Se a ideia pede outra 
 | `references/revisao.md` | lista de conferência visual e técnica |
 | `references/perfil-*.md` | identidade de cada perfil |
 | `scripts/kit.py` | desenha e corta a faixa |
-| `scripts/montar_ficha.py` | junta a base da ficha com as imagens geradas, só com Pillow |
+| `scripts/gestos.py` | esticar, encher, medir, acumular, aproximar, abrir, virar letra, desenrolar. Só com Pillow |
+| `scripts/empacotar_kit.py` | refaz o kit-para-chat.zip depois de mudar a página ou os scripts |
 | `scripts/faixa_pillow.py` | plano reserva, sem navegador |
 | `scripts/conferir.py` | folhas de conferência |
 | `scripts/checar_ambiente.py` | diz o que dá para fazer neste ambiente |

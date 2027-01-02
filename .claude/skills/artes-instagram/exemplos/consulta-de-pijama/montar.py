@@ -1,10 +1,10 @@
-"""Junta a base pronta de uma ficha com as imagens geradas. Só precisa de Pillow, sem navegador e sem internet.
+"""Junta a base pronta deste exemplo com as imagens geradas. Só precisa de Pillow, sem navegador e sem internet.
 
-    python montar_ficha.py <pasta da ficha> capas      as três capas lado a lado, para mostrar e parar
-    python montar_ficha.py <pasta da ficha>            01.jpg em diante e a tira, depois da escolha
-    python montar_ficha.py <pasta da ficha> --saida <pasta>
+    python montar.py <pasta> capas      as três capas lado a lado, para mostrar e parar
+    python montar.py <pasta>            01.jpg em diante e a tira, depois da escolha
+    python montar.py <pasta> --saida <pasta>
 
-A pasta da ficha tem montagem.json (posições, na coordenada da faixa inteira), base.png (fundo, desenho e texto
+A pasta tem montagem.json (posições, na coordenada da faixa inteira), base.png (fundo, desenho e texto
 já no lugar) e imagens/. Para mover ou aumentar uma imagem, mude os números do montagem.json.
 Imagem que ainda não existe aparece como bloco riscado, e o programa avisa. Arte com bloco riscado não está pronta.
 """

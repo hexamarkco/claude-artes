@@ -51,7 +51,7 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 
 | Arte de status do WhatsApp com dedo rolando a tela e botão Seguir | Luiza, 29/12: "lembrando que é status de WhatsApp" | uma ideia que se entende em segundos, sem rolar nem tocar. Ela gostou dos trocadilhos. Regras em `kifer.saude/divulgacao-instagram/README.md` |
 
-| Ideia e layout decididos pelo GPT sozinho | Luiza, 01/01/2027: tem pecado no layout, e a criatividade é fraca | a ideia vem em ficha, o GPT produz e mostra três capas antes de seguir. Veja [PRODUCAO.md](../PRODUCAO.md) e [ideia-que-manda.md](ideia-que-manda.md) |
+| Artes do GPT com layout e ideia fracos | Luiza, 01/01/2027 | o método de achar a ideia mora na skill, em [CRIAR.md](../CRIAR.md), com três capas antes de seguir. Raciocínio em [como-pensamos.md](como-pensamos.md) |
 
 ## Fatos que eles corrigiram
 
@@ -59,7 +59,7 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 
 ## Combinados de trabalho
 
-- Divisão do trabalho: o Claude cria a ideia em ficha, o GPT gera as imagens e monta, a Luiza ou o Nick escolhem entre três capas. Aceito pela Luiza em 01/01/2027.
+- Receita geral na skill, e não uma ficha por post. Luiza, 01/01/2027: "você tem que passar a receita geral na skill e não ter receita a cada post". Fazer a ideia em uma IA e a produção em outra gasta dos dois lados.
 - Mostrar o calendário do mês antes de produzir.
 - Todo tema fica anotado no histórico do perfil (`kifer.saude/TEMAS.md`), por qualquer IA. Pedido da Luiza em 29/12/2026.
 - Produzir em lotes pequenos e mostrar a tira com os slides colados.

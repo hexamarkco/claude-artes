@@ -1,4 +1,33 @@
-# Testes das skills, 29/12/2026
+# Testes das skills
+
+## Quem dorme na poltrona?, 01/01/2027
+
+Feito a partir de "faz uma arte sobre quem pode dormir na poltrona do hospital", seguindo só o [CRIAR.md](../../.claude/skills/artes-instagram/CRIAR.md) e usando **só o kit-para-chat.zip**, sem o resto do repositório. Nenhuma imagem de IA foi gerada.
+
+![As três capas](quem-dorme-na-poltrona/tres-capas.jpg)
+
+| Capa | Porta | Verbo |
+|---|---|---|
+| Dormir torto é direito | cena confessável | reclina |
+| Quem dorme na poltrona? | formato emprestado, cartão de embarque | embarca |
+| Puxa uma cadeira | frase que já existe | acumula |
+
+A segunda foi montada inteira **só para testar**. A escolha continua sendo deles.
+
+![A faixa](quem-dorme-na-poltrona/tira.jpg)
+
+O que a autocrítica pegou, e o que mudou:
+
+- "Puxa uma cadeira" não dizia o assunto com o desenho. Ganhou a linha "No hospital, ela é sua por lei".
+- O slide 5 estava vazio embaixo e mandava procurar a ouvidoria sem fonte. Saiu a frase, e o carimbo cresceu.
+- Palavra sozinha na última linha em três textos. Agora `paragrafo()` evita isso sozinho.
+- Placa girada com borda serrilhada. Corrigido em `gestos.py`.
+
+Fontes, lidas em 01/01/2027: criança e adolescente, [Lei 8.069, artigo 12](https://www.planalto.gov.br/ccivil_03/leis/l8069.htm). Pessoa idosa, [Lei 10.741, artigos 1º e 16](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm). Pessoa com deficiência, [Lei 13.146, artigo 22](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm). Mulher, [Lei 14.737/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14737.htm). Antes de publicar, acrescente na legenda as exceções de centro cirúrgico e UTI da Lei 14.737. Quem paga a diária e a refeição do acompanhante não foi conferido e não está no post.
+
+Limite: quem testou foi a mesma IA que escreveu a skill. **Não foi testado dentro do ChatGPT.**
+
+## Duas peças de 29/12/2026
 
 Duas peças feitas do zero, em uma cópia nova do repositório, a partir de um pedido de uma frase, para provar que as skills bastam. **Não são posts aprovados nem agendados.** Se eles gostarem, podem virar.
 
