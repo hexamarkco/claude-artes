@@ -1,0 +1,14 @@
+{
+  "base": "base-encaixe.png",
+  "figuras": [
+    {"nome": "IMAGEM 1", "arquivo": "1-pessoa.png", "x": 161, "y": 457, "w": 942, "h": 640, "ancora": [0, 1]},
+    {"nome": "IMAGEM 2", "arquivo": "2-gato.png", "x": 2410, "y": 35, "w": 300, "h": 215, "ancora": [0.5, 1]},
+    {"nome": "IMAGEM 3", "arquivo": "3-estetoscopio.png", "x": 3710, "y": 925, "w": 360, "h": 410, "ancora": [0.5, 0]},
+    {"nome": "IMAGEM 4", "arquivo": "4-pantufa.png", "x": 5010, "y": 1030, "w": 360, "h": 255, "ancora": [0.5, 1]}
+  ],
+  "capas": [
+    {"nome": "a", "lamina": 1},
+    {"nome": "b", "arquivo": "capa-b.png", "texto": "texto-b.png", "esboco": "esboco-b.png", "corte": 0.86},
+    {"nome": "c", "arquivo": "capa-c.png", "texto": "texto-c.png", "esboco": "esboco-c.png", "corte": 0.5}
+  ]
+}

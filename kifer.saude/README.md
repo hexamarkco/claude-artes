@@ -16,6 +16,8 @@ O que já foi falado, o que vem e o estado de cada post ficam no [histórico de 
 
 Capas e stories fixos dos destaques ficam em [destaques](destaques/).
 
+Sem data de publicação, [Consulta de pijama, três opções de capa](../andamento/consulta-de-pijama/tres-capas.jpg).
+
 Artes para o status do WhatsApp, que chamam para seguir o perfil, ficam em [divulgacao-instagram](divulgacao-instagram/README.md).
 
 Artes para amigos postarem no status deles e indicarem a Luiza ficam em [status-amigos](status-amigos/README.md).

@@ -1,0 +1,1 @@
+As três imagens de capa foram geradas com GPT Images em 01/01/2027 para esta ficha. A ilustração tem fundo transparente. As duas cenas fotográficas são sintéticas. As imagens das outras lâminas ficam para depois da escolha da capa.
