@@ -17,6 +17,8 @@ A graça é de quem já fez chamada de vídeo arrumado só na parte que aparece.
 
 A perna sai da capa, deitada, e vai esticando. Ela sobe e vira um arco em cima da receita. Desce e vira uma rede embaixo do exame. No slide 5 chega ao pé, que **pisa no chão**, porque emergência não é hora de ficar na cama. O texto sempre mora no espaço que a curva abre.
 
+Um elemento que cruza todos os slides já foi reprovado antes, no cordão de crachá. Aqui ele só se justifica porque é a própria piada e muda de função a cada slide. Não vire costume nos próximos posts.
+
 ## As três capas
 
 Mostre as três lado a lado e pare. Esboço em [esboco-capas.jpg](esboco-capas.jpg).
