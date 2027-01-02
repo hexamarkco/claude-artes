@@ -15,7 +15,7 @@ O estado de cada post do @kifer.saude, de dezembro de 2026 a dezembro de 2027, f
 | O quê | Perfil | O que falta |
 |---|---|---|
 | Jejum para exame de sangue | @kifer.saude | escolher data e horário para o [carrossel](kifer.saude/2027-01/jejum-exame-de-sangue/fonte/previa.jpg) em Rascunhos sem data no CRM |
-| 02/07, Consulta de pijama, tema aprovado | @kifer.saude | falta a marca KS e o acabamento nas [três capas](andamento/consulta-de-pijama/tres-capas.jpg), como manda o [CRIAR.md](.claude/skills/artes-instagram/CRIAR.md). Depois, escolher uma |
+| 02/07, Consulta de pijama, tema aprovado | @kifer.saude | escolher entre as [três novas capas](andamento/consulta-de-pijama-v2/tres-capas.jpg), com porta, lente ou bilhete |
 | 04/06, teto da coparticipação, capa nova | @kifer.saude | capa da girafa escolhida em 30/12. Falta o ok no [carrossel inteiro](kifer.saude/2027-06/teto-copart-v2/). Só depois ele entra no CRM no lugar da versão das moedas |
 | 30/12, compra de carência, texto novo na lâmina 2 | @kifer.saude | o clique deles no CRM antes das 19h de 30/12. A v2 agendada só é cancelada depois disso |
 | 04/01, ano novo, plano revisado, texto novo na lâmina 5 | @kifer.saude | o clique deles no CRM antes das 19h de 04/01. A v2 agendada só é cancelada depois disso |
@@ -48,6 +48,8 @@ O estado de cada post do @kifer.saude, de dezembro de 2026 a dezembro de 2027, f
 ## Diário
 
 Uma linha por entrega, a mais nova em cima.
+
+- 02/01/2027, [Consulta de pijama](andamento/consulta-de-pijama-v2/). Três propostas refeitas após a recusa da primeira rodada.
 
 - 02/01/2027: a Luiza aprovou os 79 temas do @kifer.saude de julho a dezembro. Nenhuma arte feita ainda.
 - 02/01/2027: temas do @kifer.saude de julho a dezembro propostos, um para cada segunda, quarta e sexta, com ideia de capa e o que conferir. Aguardando ok.

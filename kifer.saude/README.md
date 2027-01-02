@@ -16,7 +16,7 @@ O que já foi falado, o que vem e o estado de cada post ficam no [histórico de 
 
 Capas e stories fixos dos destaques ficam em [destaques](destaques/).
 
-Sem data de publicação, [Consulta de pijama, três opções de capa](../andamento/consulta-de-pijama/tres-capas.jpg).
+02/07, [Consulta de pijama, três novas opções de capa](../andamento/consulta-de-pijama-v2/). [Primeira rodada](../andamento/consulta-de-pijama/).
 
 Sem data de publicação, [Jejum para exame de sangue, carrossel com a capa B](2027-01/jejum-exame-de-sangue/). [Estudos de capa](../andamento/jejum-exame-de-sangue/).
 
