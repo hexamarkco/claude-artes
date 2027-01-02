@@ -16,7 +16,7 @@ O que já foi falado, o que vem e o estado de cada post ficam no [histórico de 
 
 Capas e stories fixos dos destaques ficam em [destaques](destaques/).
 
-02/07, [Consulta de pijama, três capas com GPT Images](../andamento/consulta-de-pijama-v3/). [Primeira rodada](../andamento/consulta-de-pijama/) e [segunda rodada](../andamento/consulta-de-pijama-v2/).
+02/07, [Consulta de pijama, três capas com ilustrações chapadas](../andamento/consulta-de-pijama-v4/). Rodadas anteriores [1](../andamento/consulta-de-pijama/), [2](../andamento/consulta-de-pijama-v2/) e [3](../andamento/consulta-de-pijama-v3/).
 
 Sem data de publicação, [Jejum para exame de sangue, carrossel com a capa B](2027-01/jejum-exame-de-sangue/). [Estudos de capa](../andamento/jejum-exame-de-sangue/).
 

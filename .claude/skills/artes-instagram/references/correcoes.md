@@ -24,7 +24,7 @@ Registro das decisões do Nick e da Luiza. **A mais recente vale sobre a antiga.
 
 Na Consulta de pijama, as três capas antigas foram recusadas por estarem fora do padrão atualizado. As propostas para escolha já precisam trazer a assinatura oficial da Kifer Saúde e o acabamento previsto em [CRIAR.md](../CRIAR.md).
 
-As ilustrações chapadas seguem bem-vindas. Quando o GPT Images estiver disponível, use-o também para criar ilustrações nesse estilo e gerar cenas, objetos e recortes. Aplique as fontes e a assinatura oficial na montagem.
+Prefira a estética chapada, com ilustração 2D. Use GPT Images quando ele puder melhorar um componente, como uma lente, um bilhete, um objeto ou uma cena. Formas simples e elementos que pedem precisão podem sair do código. Reserve o 3D para peças em que ele ajude a contar a ideia. Aplique as fontes e a assinatura oficial na montagem.
 
 | O que era | O que disseram ou por que caiu | O que fazer |
 |---|---|---|
